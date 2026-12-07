@@ -5,86 +5,114 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <meta name="theme-color" content="#0284c7" />
-  <title>东北 -30°C 极寒徒步｜40 项全装备装箱与出发打卡清单</title>
+  <meta name="theme-color" content="#0369a1" />
+  <meta name="description" content="2026 东北 -38°C 极寒徒步 25 天逆时针作战台与实战打卡清单：沈阳直营修机整备、辽东双峰、沈白高铁吉林、羊草山雪乡、哈尔滨冰雪大世界、漠河极北收官直飞太原。" />
+  <title>北境 25 天逆时针作战台｜2026 东北极寒徒步日程与打卡清单 v2.0</title>
   <style>
     :root {
-      --bg: #f1f5f9;
+      --bg: #f3f6fa;
+      --bg-subtle: #e9eff6;
       --card: #ffffff;
+      --card-elevated: #f8fafd;
       --fg: #0f172a;
-      --muted: #475569;
+      --fg-soft: #334155;
+      --muted: #64748b;
       --placeholder: #94a3b8;
-      --border: #e2e8f0;
-      --primary: #0284c7;
-      --primary-hover: #0369a1;
+      --border: #dde5ef;
+      --border-strong: #cbd5e1;
+      --primary: #0369a1;
+      --primary-hover: #075985;
+      --primary-soft: rgba(3, 105, 161, 0.09);
       --primary-fg: #ffffff;
-      --secondary: #f1f5f9;
+      --secondary: #edf2f7;
       --secondary-fg: #1e293b;
-      --hover-bg: #f8fafc;
-      --success: #16a34a;
-      --warning: #d97706;
-      --error: #dc2626;
-      --error-bg: rgba(220, 38, 38, 0.08);
-      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+      --success: #15803d;
+      --success-soft: rgba(21, 128, 61, 0.10);
+      --warning: #b45309;
+      --warning-soft: rgba(180, 83, 9, 0.10);
+      --error: #b91c1c;
+      --error-soft: rgba(185, 28, 28, 0.09);
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05), 0 1px 3px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 4px 14px rgba(15, 23, 42, 0.07), 0 1px 3px rgba(15, 23, 42, 0.04);
+      --radius-lg: 16px;
+      --radius-md: 11px;
+      --radius-sm: 7px;
+      --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, monospace;
     }
 
     @media (prefers-color-scheme: dark) {
       :root:not([data-theme="light"]) {
-        --bg: #0b1120;
-        --card: #111827;
+        --bg: #080d17;
+        --bg-subtle: #0f1726;
+        --card: #111a2b;
+        --card-elevated: #162238;
         --fg: #f1f5f9;
+        --fg-soft: #cbd5e1;
         --muted: #94a3b8;
         --placeholder: #64748b;
-        --border: #1f2937;
+        --border: #1e2d45;
+        --border-strong: #2b3f5e;
         --primary: #38bdf8;
-        --primary-hover: #0ea5e9;
-        --primary-fg: #082f49;
-        --secondary: #1e293b;
+        --primary-hover: #7dd3fc;
+        --primary-soft: rgba(56, 189, 248, 0.14);
+        --primary-fg: #062133;
+        --secondary: #1a273f;
         --secondary-fg: #e2e8f0;
-        --hover-bg: #172033;
         --success: #4ade80;
+        --success-soft: rgba(74, 222, 128, 0.14);
         --warning: #fbbf24;
+        --warning-soft: rgba(251, 191, 36, 0.14);
         --error: #f87171;
-        --error-bg: rgba(248, 113, 113, 0.12);
-        --shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+        --error-soft: rgba(248, 113, 113, 0.14);
+        --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+        --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.45);
       }
     }
 
     :root[data-theme="dark"] {
-      --bg: #0b1120;
-      --card: #111827;
+      --bg: #080d17;
+      --bg-subtle: #0f1726;
+      --card: #111a2b;
+      --card-elevated: #162238;
       --fg: #f1f5f9;
+      --fg-soft: #cbd5e1;
       --muted: #94a3b8;
       --placeholder: #64748b;
-      --border: #1f2937;
+      --border: #1e2d45;
+      --border-strong: #2b3f5e;
       --primary: #38bdf8;
-      --primary-hover: #0ea5e9;
-      --primary-fg: #082f49;
-      --secondary: #1e293b;
+      --primary-hover: #7dd3fc;
+      --primary-soft: rgba(56, 189, 248, 0.14);
+      --primary-fg: #062133;
+      --secondary: #1a273f;
       --secondary-fg: #e2e8f0;
-      --hover-bg: #172033;
       --success: #4ade80;
+      --success-soft: rgba(74, 222, 128, 0.14);
       --warning: #fbbf24;
+      --warning-soft: rgba(251, 191, 36, 0.14);
       --error: #f87171;
-      --error-bg: rgba(248, 113, 113, 0.12);
-      --shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+      --error-soft: rgba(248, 113, 113, 0.14);
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+      --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.45);
     }
 
     *, *::before, *::after { box-sizing: border-box; }
 
+    html { scroll-behavior: smooth; }
+
     body {
       margin: 0;
-      padding: env(safe-area-inset-top) env(safe-area-inset-right) calc(28px + env(safe-area-inset-bottom)) env(safe-area-inset-left);
+      padding: env(safe-area-inset-top) env(safe-area-inset-right) calc(36px + env(safe-area-inset-bottom)) env(safe-area-inset-left);
       background: var(--bg);
       color: var(--fg);
       font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
-      line-height: 1.5;
+      line-height: 1.55;
       -webkit-font-smoothing: antialiased;
       -webkit-tap-highlight-color: transparent;
     }
 
     .container {
-      max-width: 880px;
+      max-width: 920px;
       margin: 0 auto;
       padding: 14px 12px 24px;
       display: flex;
@@ -93,206 +121,660 @@
     }
 
     @media (min-width: 640px) {
-      .container { padding: 24px 20px 32px; gap: 16px; }
+      .container { padding: 24px 20px 36px; gap: 16px; }
     }
 
-    .card {
+    .surface {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      box-shadow: var(--shadow);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm);
     }
 
     /* Header */
-    .header { padding: 16px; display: flex; flex-direction: column; gap: 12px; }
-    .header-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
-    .title-wrap { min-width: 0; display: flex; flex-direction: column; gap: 4px; }
-    .badges { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
-    .badge-primary {
-      display: inline-flex; align-items: center;
-      padding: 2px 8px; border-radius: 6px;
-      font-size: 11px; font-weight: 700;
-      background: var(--primary); color: var(--primary-fg);
-    }
-    .subtitle { font-size: 12px; color: var(--muted); }
-    h1 { margin: 0; font-size: 18px; font-weight: 700; letter-spacing: -0.01em; line-height: 1.35; }
-    @media (min-width: 640px) { h1 { font-size: 21px; } }
-
-    .header-right { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
-    .pct-box { text-align: right; }
-    .pct-val { font-size: 24px; font-weight: 800; color: var(--primary); font-variant-numeric: tabular-nums; line-height: 1.1; }
-    .pct-cnt { font-size: 11px; color: var(--muted); font-variant-numeric: tabular-nums; margin-top: 2px; }
-
-    .theme-btn {
-      width: 34px; height: 34px; border-radius: 9px;
-      border: 1px solid var(--border); background: var(--secondary); color: var(--secondary-fg);
-      display: inline-flex; align-items: center; justify-content: center;
-      font-size: 15px; cursor: pointer; flex-shrink: 0;
+    .hero {
+      padding: 18px 16px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      background: linear-gradient(180deg, var(--card) 0%, var(--card-elevated) 100%);
     }
 
-    .progress-track { width: 100%; height: 10px; border-radius: 999px; background: var(--secondary); overflow: hidden; }
-    .progress-fill { height: 100%; border-radius: 999px; background: var(--primary); transition: width 0.25s ease; width: 0%; }
-
-    .stats-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
-    @media (min-width: 640px) { .stats-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-    .stat-pill {
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 8px 10px; border-radius: 9px;
-      border: 1px solid var(--border); background: var(--hover-bg);
-      font-size: 12px; cursor: pointer; transition: border-color 0.15s;
+    @media (min-width: 640px) {
+      .hero { padding: 22px 22px 18px; }
     }
-    .stat-pill:hover { border-color: var(--primary); }
-    .stat-label { color: var(--muted); }
-    .stat-num { font-weight: 700; font-variant-numeric: tabular-nums; }
-    .stat-num.done { color: var(--success); }
 
-    /* Sticky Nav */
-    .nav-card {
+    .hero-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .hero-titles { min-width: 0; display: flex; flex-direction: column; gap: 5px; }
+
+    .kicker {
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      color: var(--primary);
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+      color: var(--fg);
+    }
+
+    @media (min-width: 640px) {
+      h1 { font-size: 25px; }
+    }
+
+    .hero-sub {
+      margin: 0;
+      font-size: 12.5px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .hero-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .pct-wrap { text-align: right; }
+    .pct-num {
+      font-size: 25px;
+      font-weight: 800;
+      color: var(--primary);
+      font-variant-numeric: tabular-nums;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+    }
+    .pct-meta {
+      font-size: 11px;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+      margin-top: 2px;
+    }
+
+    .icon-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--fg-soft);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, transform 0.12s ease, background 0.15s ease;
+      flex-shrink: 0;
+    }
+
+    .icon-btn:hover { border-color: var(--primary); background: var(--primary-soft); }
+    .icon-btn:active { transform: scale(0.95); }
+
+    .progress-track {
+      width: 100%;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--bg-subtle);
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: var(--primary);
+      transition: width 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+      width: 0%;
+    }
+
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    @media (min-width: 640px) {
+      .stats-row { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+
+    .stat-tile {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 9px 12px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      background: var(--card);
+      cursor: pointer;
+      transition: border-color 0.15s ease, background 0.15s ease, transform 0.12s ease;
+    }
+
+    .stat-tile:hover { border-color: var(--primary); background: var(--primary-soft); }
+    .stat-tile:active { transform: translateY(1px); }
+    .stat-tile.active-tile { border-color: var(--primary); background: var(--primary-soft); }
+
+    .stat-label { font-size: 12px; font-weight: 600; color: var(--fg-soft); }
+    .stat-val {
+      font-family: var(--mono);
+      font-size: 12.5px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: var(--muted);
+    }
+    .stat-val.done { color: var(--success); }
+
+    /* Sticky Navigation */
+    .nav-dock {
       padding: 10px 12px;
-      display: flex; flex-direction: column; gap: 10px;
-      position: sticky; top: 8px; z-index: 20;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      position: sticky;
+      top: 8px;
+      z-index: 30;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: var(--shadow-md);
     }
 
     .tabs {
-      display: flex; align-items: center; gap: 6px;
-      overflow-x: auto; white-space: nowrap;
-      padding-bottom: 8px; border-bottom: 1px solid var(--border);
-      -ms-overflow-style: none; scrollbar-width: none;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      white-space: nowrap;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+      -ms-overflow-style: none;
+      scrollbar-width: none;
     }
     .tabs::-webkit-scrollbar { display: none; }
 
     .tab-btn {
-      padding: 7px 12px; border-radius: 8px;
-      border: none; background: transparent; color: var(--muted);
-      font: inherit; font-size: 13px; font-weight: 600;
-      cursor: pointer; transition: background 0.15s, color 0.15s;
+      padding: 8px 13px;
+      border-radius: 9px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--muted);
+      font: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
       flex-shrink: 0;
     }
+
     .tab-btn:hover { background: var(--secondary); color: var(--fg); }
-    .tab-btn.active { background: var(--primary); color: var(--primary-fg); }
+    .tab-btn.active {
+      background: var(--primary);
+      color: var(--primary-fg);
+    }
 
-    .controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
-    .filters { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .filters {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
     .filter-btn {
-      padding: 5px 10px; border-radius: 7px;
-      border: 1px solid var(--border); background: var(--hover-bg); color: var(--muted);
-      font: inherit; font-size: 12px; font-weight: 500; cursor: pointer;
+      padding: 5px 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--card-elevated);
+      color: var(--muted);
+      font: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.14s ease;
     }
-    .filter-btn.active { background: var(--primary); color: var(--primary-fg); border-color: var(--primary); }
 
-    .actions { display: flex; align-items: center; gap: 6px; flex: 1; justify-content: flex-end; min-width: 200px; }
-    .search-input {
-      flex: 1; min-width: 110px; max-width: 220px;
-      padding: 6px 10px; border-radius: 7px;
-      border: 1px solid var(--border); background: var(--hover-bg); color: var(--fg);
-      font: inherit; font-size: 12px; outline: none;
+    .filter-btn:hover { border-color: var(--border-strong); color: var(--fg); }
+    .filter-btn.active {
+      background: var(--primary);
+      color: var(--primary-fg);
+      border-color: var(--primary);
     }
+
+    .actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex: 1;
+      justify-content: flex-end;
+      min-width: 210px;
+    }
+
+    .search-input {
+      flex: 1;
+      min-width: 120px;
+      max-width: 240px;
+      padding: 6px 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--card-elevated);
+      color: var(--fg);
+      font: inherit;
+      font-size: 12.5px;
+      outline: none;
+      transition: border-color 0.15s ease;
+    }
+
     .search-input::placeholder { color: var(--placeholder); }
     .search-input:focus { border-color: var(--primary); }
 
     .btn-sm {
-      padding: 6px 10px; border-radius: 7px;
-      font: inherit; font-size: 12px; font-weight: 600;
-      cursor: pointer; flex-shrink: 0;
+      padding: 6px 10px;
+      border-radius: var(--radius-sm);
+      font: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: all 0.14s ease;
     }
-    .btn-secondary { border: none; background: var(--secondary); color: var(--secondary-fg); }
-    .btn-outline { border: 1px solid var(--border); background: transparent; color: var(--muted); }
-    .btn-outline:hover { color: var(--error); border-color: var(--error); }
 
-    /* Sections */
-    .main { display: flex; flex-direction: column; gap: 12px; }
-    .section { overflow: hidden; }
-    .sec-head {
-      padding: 12px 16px; border-bottom: 1px solid var(--border);
-      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    .btn-soft {
+      border: 1px solid var(--border);
+      background: var(--secondary);
+      color: var(--secondary-fg);
     }
-    .sec-title { margin: 0; font-size: 14px; font-weight: 700; }
-    .sec-desc { margin: 2px 0 0; font-size: 12px; color: var(--muted); }
+    .btn-soft:hover { border-color: var(--primary); color: var(--primary); }
+
+    .btn-ghost {
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+    }
+    .btn-ghost:hover { border-color: var(--error); color: var(--error); }
+
+    /* Alert / Alarm Strip */
+    .alarm-banner {
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      background: var(--card);
+    }
+
+    .alarm-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .alarm-title {
+      margin: 0;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--fg);
+    }
+
+    .alarm-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+
+    @media (min-width: 640px) {
+      .alarm-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+
+    .alarm-item {
+      padding: 10px 12px;
+      border-radius: var(--radius-md);
+      background: var(--card-elevated);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .alarm-k {
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--warning);
+    }
+
+    .alarm-k.urgent { color: var(--error); }
+    .alarm-k.info { color: var(--primary); }
+
+    .alarm-v {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--fg);
+      line-height: 1.4;
+    }
+
+    .alarm-s {
+      font-size: 11.5px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+
+    .tel-link {
+      color: var(--primary);
+      text-decoration: none;
+      font-family: var(--mono);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .tel-link:hover { text-decoration: underline; }
+
+    /* Main Sections */
+    .main {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .section { overflow: hidden; }
+
+    .sec-head {
+      padding: 13px 16px;
+      border-bottom: 1px solid var(--border);
+      background: var(--card-elevated);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .sec-title {
+      margin: 0;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--fg);
+    }
+
+    .sec-desc {
+      margin: 3px 0 0;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
     .sec-count {
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 12px; font-weight: 700; font-variant-numeric: tabular-nums;
-      padding: 3px 8px; border-radius: 6px;
-      background: var(--secondary); color: var(--secondary-fg); flex-shrink: 0;
+      font-family: var(--mono);
+      font-size: 12px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      padding: 3px 9px;
+      border-radius: var(--radius-sm);
+      background: var(--secondary);
+      color: var(--secondary-fg);
+      flex-shrink: 0;
     }
 
     .list { display: flex; flex-direction: column; }
+
     .item-row {
-      display: flex; align-items: flex-start; gap: 12px;
-      padding: 12px 16px; border-top: 1px solid var(--border);
-      cursor: pointer; user-select: none; transition: background 0.12s;
-    }
-    .item-row:first-child { border-top: none; }
-    .item-row:hover { background: var(--hover-bg); }
-    .item-row input[type="checkbox"] {
-      width: 18px; height: 18px; margin-top: 2px;
-      accent-color: var(--primary); flex-shrink: 0; cursor: pointer;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 13px 16px;
+      border-top: 1px solid var(--border);
+      cursor: pointer;
+      user-select: none;
+      transition: background 0.12s ease;
     }
 
-    .item-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
-    .item-top { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+    .item-row:first-child { border-top: none; }
+    .item-row:hover { background: var(--card-elevated); }
+
+    .item-row input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      margin: 2px 0 0;
+      accent-color: var(--primary);
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+
+    .item-body {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .item-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
     .code-tag {
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 11px; font-weight: 600;
-      padding: 1px 6px; border-radius: 5px;
-      background: var(--secondary); color: var(--secondary-fg); flex-shrink: 0;
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: var(--secondary);
+      color: var(--secondary-fg);
+      flex-shrink: 0;
     }
-    .item-name { font-size: 14px; font-weight: 600; color: var(--fg); }
-    .item-name.checked { text-decoration: line-through; color: var(--muted); font-weight: 500; }
-    .pill-tag {
-      font-size: 11px; padding: 1px 6px; border-radius: 5px;
-      border: 1px solid var(--border); color: var(--muted); flex-shrink: 0;
+
+    .item-name {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--fg);
+      line-height: 1.35;
     }
-    .pill-tag.critical {
-      border-color: var(--error); color: var(--error);
-      background: var(--error-bg); font-weight: 600;
+
+    .item-name.checked {
+      text-decoration: line-through;
+      color: var(--muted);
+      font-weight: 500;
     }
-    .item-note { margin: 0; font-size: 12.5px; color: var(--muted); line-height: 1.55; }
+
+    .pill {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: var(--secondary);
+      color: var(--muted);
+      flex-shrink: 0;
+    }
+
+    .pill.critical {
+      background: var(--error-soft);
+      color: var(--error);
+    }
+
+    .pill.warn {
+      background: var(--warning-soft);
+      color: var(--warning);
+    }
+
+    .pill.ok {
+      background: var(--success-soft);
+      color: var(--success);
+    }
+
+    .pill.info {
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .item-note {
+      margin: 0;
+      font-size: 12.5px;
+      color: var(--fg-soft);
+      line-height: 1.6;
+    }
+
     .item-note.checked { color: var(--placeholder); }
 
-    /* Dress Guide */
-    .dress-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
-    @media (min-width: 720px) { .dress-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-    .dress-card { padding: 16px; display: flex; flex-direction: column; gap: 10px; }
-    .dress-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
-    .dress-title { margin: 0; font-size: 14px; font-weight: 700; }
-    .dress-temp { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; padding: 2px 8px; border-radius: 6px; background: var(--secondary); color: var(--secondary-fg); flex-shrink: 0; }
-    .dress-rows { display: flex; flex-direction: column; gap: 5px; font-size: 12.5px; }
-    .dress-label { font-weight: 700; color: var(--muted); }
-    .dress-tip { padding: 10px 12px; border-radius: 9px; border: 1px solid var(--border); background: var(--hover-bg); font-size: 12px; color: var(--muted); line-height: 1.55; }
-    .dress-tip strong { color: var(--warning); }
+    .item-meta-line {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 12px;
+      margin-top: 2px;
+      font-size: 11.5px;
+      color: var(--muted);
+    }
 
-    .empty-box { padding: 32px 16px; text-align: center; font-size: 13px; color: var(--muted); }
+    /* Reference / Review Cards */
+    .ref-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
 
-    .footer-note { text-align: center; font-size: 11.5px; color: var(--placeholder); padding: 4px 0; }
+    @media (min-width: 720px) {
+      .ref-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    .ref-card {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .ref-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .ref-title { margin: 0; font-size: 14.5px; font-weight: 700; }
+
+    .ref-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 12.5px;
+      color: var(--fg-soft);
+      line-height: 1.55;
+    }
+
+    .ref-label { font-weight: 700; color: var(--fg); }
+
+    .ref-rule {
+      padding: 10px 12px;
+      border-radius: var(--radius-md);
+      background: var(--card-elevated);
+      border: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--fg-soft);
+      line-height: 1.55;
+    }
+
+    .ref-rule strong { color: var(--warning); }
+
+    /* Table for postmortem */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+      min-width: 600px;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 11px 14px;
+      border-top: 1px solid var(--border);
+      vertical-align: top;
+      line-height: 1.55;
+    }
+
+    th {
+      border-top: none;
+      background: var(--card-elevated);
+      color: var(--muted);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .empty-box {
+      padding: 36px 16px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .footer-note {
+      text-align: center;
+      font-size: 11.5px;
+      color: var(--placeholder);
+      padding: 6px 0;
+    }
 
     .toast {
-      position: fixed; bottom: calc(18px + env(safe-area-inset-bottom)); right: 16px;
-      padding: 9px 14px; border-radius: 10px;
-      font-size: 12.5px; font-weight: 600;
-      background: var(--primary); color: var(--primary-fg);
-      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
-      opacity: 0; pointer-events: none; transition: opacity 0.2s; z-index: 50;
+      position: fixed;
+      bottom: calc(20px + env(safe-area-inset-bottom));
+      right: 16px;
+      padding: 10px 15px;
+      border-radius: 10px;
+      font-size: 12.5px;
+      font-weight: 600;
+      background: var(--fg);
+      color: var(--bg);
+      box-shadow: var(--shadow-md);
+      opacity: 0;
+      transform: translateY(8px);
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 60;
     }
-    .toast.show { opacity: 1; }
+
+    .toast.show { opacity: 1; transform: translateY(0); }
   </style>
 </head>
 <body>
   <div class="container">
-    <header class="card header">
-      <div class="header-top">
-        <div class="title-wrap">
-          <div class="badges">
-            <span class="badge-primary">40 项封档 + 装箱补遗终版</span>
-            <span class="subtitle">2026 东北 -30°C 徒步 · 双镜摄影 · 隔天健身</span>
-          </div>
-          <h1>东北极寒徒步｜装箱与每日出发打卡清单</h1>
+    <header class="surface hero">
+      <div class="hero-top">
+        <div class="hero-titles">
+          <div class="kicker">2026.12 东北 -38°C 极寒独行 · v2.0 阿尔山复盘重构版</div>
+          <h1>北境 25 天逆时针作战台</h1>
+          <p class="hero-sub">已乘 V3566 软卧直发沈阳修机整备 → 辽东双峰 → 沈白高铁吉林 → 羊草山雪乡 → 哈尔滨冰雪大世界 → 漠河极北收官 → 轻装直飞太原</p>
         </div>
-        <div class="header-right">
-          <div class="pct-box">
-            <div id="globalPct" class="pct-val">0%</div>
-            <div id="globalCount" class="pct-cnt">已打卡 0 / 0</div>
+        <div class="hero-right">
+          <div class="pct-wrap">
+            <div id="globalPct" class="pct-num">0%</div>
+            <div id="globalCount" class="pct-meta">已完成 0 / 0</div>
           </div>
-          <button id="themeToggle" class="theme-btn" title="切换浅色/深色主题" aria-label="切换主题">🌓</button>
+          <button id="themeToggle" class="icon-btn" title="切换浅色/深色主题" aria-label="切换主题">🌓</button>
         </div>
       </div>
 
@@ -300,268 +782,295 @@
         <div id="globalBar" class="progress-fill"></div>
       </div>
 
-      <div class="stats-grid">
-        <div class="stat-pill" data-jump="pre"><span class="stat-label">今晚终检</span><span id="stat-pre" class="stat-num">0/0</span></div>
-        <div class="stat-pill" data-jump="airport"><span class="stat-label">机场装箱</span><span id="stat-airport" class="stat-num">0/0</span></div>
-        <div class="stat-pill" data-jump="pack"><span class="stat-label">38L分仓</span><span id="stat-pack" class="stat-num">0/0</span></div>
-        <div class="stat-pill" data-jump="daily"><span class="stat-label">每日SOP</span><span id="stat-daily" class="stat-num">0/0</span></div>
+      <div class="stats-row">
+        <div class="stat-tile" data-jump="route"><span class="stat-label">25天日程</span><span id="stat-route" class="stat-val">0/0</span></div>
+        <div class="stat-tile" data-jump="supply"><span class="stat-label">整备&amp;抢票</span><span id="stat-supply" class="stat-val">0/0</span></div>
+        <div class="stat-tile" data-jump="daily"><span class="stat-label">每日SOP</span><span id="stat-daily" class="stat-val">0/0</span></div>
+        <div class="stat-tile" data-jump="pack"><span class="stat-label">分仓&amp;转场</span><span id="stat-pack" class="stat-val">0/0</span></div>
       </div>
     </header>
 
-    <div class="card nav-card">
+    <nav class="surface nav-dock" aria-label="主导航">
       <div id="tabs" class="tabs">
-        <button data-tab="pre" class="tab-btn">🧪 今晚24h终检</button>
-        <button data-tab="airport" class="tab-btn">✈️ 机场随身 vs 托运</button>
-        <button data-tab="pack" class="tab-btn">🎒 MH500 38L分仓</button>
-        <button data-tab="daily" class="tab-btn">❄️ 每日出发 & 防冷凝</button>
-        <button data-tab="dress" class="tab-btn">🧥 穿衣与补遗速查</button>
+        <button data-tab="route" class="tab-btn">🗺️ 25天逆时针日程</button>
+        <button data-tab="supply" class="tab-btn">🛠️ 沈阳整备 &amp; 抢票</button>
+        <button data-tab="daily" class="tab-btn">❄️ 每日出发 &amp; 防冷凝SOP</button>
+        <button data-tab="pack" class="tab-btn">🎒 38L分仓 &amp; 飞太原减负</button>
+        <button data-tab="review" class="tab-btn">🧠 阿尔山复盘 &amp; 穿衣护眼</button>
       </div>
 
       <div id="controlsRow" class="controls">
         <div class="filters">
           <button data-filter="all" class="filter-btn">全部</button>
-          <button data-filter="todo" class="filter-btn">未打卡</button>
+          <button data-filter="todo" class="filter-btn">未完成</button>
           <button data-filter="critical" class="filter-btn">🔴 仅看红线</button>
         </div>
         <div class="actions">
-          <input id="searchInput" class="search-input" type="search" placeholder="搜编号/装备，如 洞洞鞋、肌酸..." />
-          <button id="copyTodoBtn" class="btn-sm btn-secondary">复制待办</button>
-          <button id="resetTabBtn" class="btn-sm btn-outline">重置本页</button>
+          <input id="searchInput" class="search-input" type="search" placeholder="搜车次/景点/装备，如 K7039、雪套..." />
+          <button id="copyTodoBtn" class="btn-sm btn-soft">复制待办</button>
+          <button id="resetTabBtn" class="btn-sm btn-ghost">重置本页</button>
         </div>
       </div>
-    </div>
+    </nav>
 
     <main id="content" class="main"></main>
 
-    <div class="footer-note">所有勾选进度自动保存在本机浏览器 · 支持添加到 iPhone 主屏幕离线打卡</div>
+    <div class="footer-note">零外部依赖 · 所有勾选进度离线保存在本机 · iPhone Safari 可点击「添加到主屏幕」离线作战</div>
   </div>
 
-  <div id="toast" class="toast"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
   <script>
-    const STORAGE_KEY = 'ne_winter_hike_checklist_v40_20261201';
+    const STORAGE_KEY = 'ne_winter_v2_reversed_20261207';
     const THEME_KEY = 'ne_winter_hike_theme_v1';
 
+    // Default completed items (D1-D5 Shanghai -> Ulanhot -> Arxan already completed on 2026-12-07)
+    const DEFAULT_CHECKED = {
+      'rt-d1': true,
+      'rt-d2': true,
+      'rt-d3': true,
+      'rt-d4': true,
+      'rt-d5': true,
+      'sp-0': true
+    };
+
     const SECTIONS = {
-      pre: [
+      route: [
         {
-          title: '今夜到货必测（实测通过再装箱）',
-          desc: '逐项排查出发前高风险环节，避免到东北零下 30°C 才发现故障',
+          title: '✅ 已完成路段（12/03 – 12/07 · D1–D5）',
+          desc: '大雪止损改铁路 + 一日刷完阿尔山森林公园四大精华 + 果断拿下 V3566 软卧反转大环线',
           items: [
-            { id: 'pre-1', code: '#35', name: '盯紧迪卡侬 20–40L 酸柠绿防雨罩物流时效', note: '若预计送达晚于出发时间，直接线下迪卡侬门店自提或拿厚垃圾袋做内衬兜底', tag: '物流红线', critical: true },
-            { id: 'pre-2', code: '#15/#37', name: '飞狮 7 号 AAA 锂铁 × NITECORE UT27 通电实测', note: '装入 3 节新电池测 LOW/MID/HIGH/TURBO 与红光均无闪烁；测完换回满电 HLB1500 并长按 W+Y 锁定', tag: '通电必测', critical: true },
-            { id: 'pre-3', code: '#40/#39', name: 'MH500 38L 左右肩带装夹试背（左右配平）', note: '右肩带夹 PGYTECH V2（避开胸带滑轨、拧紧防松板、挂相机腕带）挂 A6000+适马 30/1.4；左肩带绑 JJC 手机包并勾死顶部防滑扣', tag: '解决痛点1', critical: true },
-            { id: 'pre-4', code: '#34/#30', name: '索尼 E 70-350G 装入 AMBITFUL ZOOM P7 (M) 实测', note: '缩回 70 mm 并拨上 ZOOM LOCK，验证拉链顺滑及进出 MH500 38L 大拉链取放效率', tag: '尺寸核验', critical: false },
-            { id: 'pre-5', code: '#13', name: '挪客 NH17D017-D 外锁承重测试 + 外挂试甩', note: '先完全掰开扳手 → 顺拧调节螺丝 1/4–1/2 圈 → 扣紧，半数体重垂直压 10 次不缩杆；试挂 MH500 下端拧转锁尖 + 顶部压缩带', tag: '解决痛点2', critical: true },
-            { id: 'pre-6', code: '#31/#32', name: '波司登 B30142320 外披试穿 & 拓路者羽绒裤快穿演练', note: '确认波司登能否直接罩在 MH500 XL 硬壳外；演练不脱鞋 60 秒侧拉链套穿拓路者羽绒裤', tag: '解决痛点3', critical: false },
-            { id: 'pre-7', code: '全电源', name: '全部锂电池满充 + SD 卡清空备份', note: '酷态科 PB200、相机原电 + 绿联 NP-FW50 ×2、UT27 HLB1500、手机；确认 2 张 SD 卡留足空间', tag: '满电出发', critical: true },
-            { id: 'pre-8', code: '离线', name: '手机下载两步路/六只脚离线轨迹与地图', note: '库尔滨/漠河/羊草山部分谷地无信号，离线地图和离线版路书必须提前存本地', tag: '安全底线', critical: true }
+            { id: 'rt-d1', code: '12/03–04', name: '上海 → 乌兰浩特（大雪公路停运延误 1 天）', note: '收获第一条冬季铁律：跨城有铁路绝不赌大巴，公路段必须提前 48h 核实通车。', tag: '已完成', tone: 'ok', critical: false },
+            { id: 'rt-d2', code: '12/05', name: '改乘铁路北上进入阿尔山', note: '铁路无视大雪准点进山，稳住大盘。', tag: '已完成', tone: 'ok', critical: false },
+            { id: 'rt-d3', code: '12/06', name: '阿尔山森林公园精华四点一日全通', note: '一口气完成驼峰岭天池、阿尔山森林公园天池、不冻河、石塘林；暴露近视框镜起雾与外锁缩杆痛点。', tag: '已完成', tone: 'ok', critical: false },
+            { id: 'rt-d4', code: '12/07 上午', name: '阿尔山次日止损（放弃白狼峰凑车）+ 深雪林间徒步', note: '白狼峰强制越野车且单人需等凑人果断止损；下午齐膝深雪实战验证雪套+大雪托为保命刚需。', tag: '已完成', tone: 'ok', critical: false },
+            { id: 'rt-d5', code: '12/07 16:48', name: '登乘 V3566 软卧（阿尔山 → 沈阳 05:35+1）', note: '提前核实阿尔山→海拉尔班车已停运，果断拿下当日最后 3 张软卧，直接赚回 1 天假期！', tag: '软卧在途', tone: 'info', critical: true }
           ]
         },
         {
-          title: '楼下超市 / 家里顺手补齐（无需再等快递）',
-          desc: '5 分钟搞定的高性价比实用小件 + 洗漱防漏耗材',
+          title: '阶段一：沈阳超级整备 + 辽东花岗岩双险峰（12/08 – 12/12 · D6–D10）',
+          desc: '全高铁串联，修满血 iPhone 17 PM、补全装备、强制温泉隔开双硬山防小腿再爆',
           items: [
-            { id: 'pre-9', code: '小件', name: '魔术贴捆扎带 / 硅胶绑带 ×2–4 根', note: '用于加固 MH500 38L 外挂登山杖防晃，或外捆 20L 防水袋', tag: '防晃神器', critical: false },
-            { id: 'pre-10', code: '防漏', name: '保鲜膜 + 电工胶带/宽胶带 + 硅胶分装瓶（非按压泵）', note: '托运洗漱防漏核心：挤出空气 → 双层保鲜膜封瓶口拧死 → 胶带缠盖 → 双层 #26 密封袋隔离', tag: '防漏必备', critical: false },
-            { id: 'pre-11', code: '护肤', name: 'SPF50+ 防晒霜 + 防干裂润唇膏 + 护手霜 + 一次性浴帽 ×2', note: '雪面高紫外线护脸；加厚浴帽降雪时套在肩带相机上防雪水钻按键', tag: '必带', critical: false },
-            { id: 'pre-12', code: '路餐', name: '零下 30°C 不冻硬高蛋白路餐（或抵东北当地买）', note: '牛肉干（高蛋白且不冻硬！）、坚果、掰小块黑巧、软能量胶、电解质冲剂；蛋白棒仅放室内吃防冻成砖', tag: '防崩牙', critical: false }
+            { id: 'rt-d6', code: '12/08 周二 · D6', name: '沈阳 1 日超级整备（修机 + 迪卡侬 + 洗烘 + 西塔烤肉）', note: '05:35 抵沈阳站补觉 → 10:15 Apple 沈阳万象城直营店免费检换 17 PM 模组 → 迪卡侬买第 2 条软壳裤/DWR 喷雾 + 买镜片防雾剂 → 洗烘 SH500 污渍！🔔 今日 12306 开售 12/22 哈尔滨→漠河雪国列车软卧！', tag: '🔴整备+抢票', tone: 'critical', critical: true, meta: '沈阳万象城 400-617-1274 · 中街大悦城 400-617-1252' },
+            { id: 'rt-d7', code: '12/09 周三 · D7', name: '【进阶 A04】鞍山千山大环线（14 km / +920 m）', note: '沈阳早高铁 30 min 抵鞍山西 → 打车 35 min 抵正门，08:15 轻装穿 #10 19 齿冰爪 + 护膝纯徒五佛顶—天上天—仙人台（过夹扁石不背臃肿大包）；完赛直冲千山私汤温泉酒店彻底排酸！', tag: '🔴爬升天花板', tone: 'critical', critical: true, meta: '强制折返：13:30 前抵仙人台脚 · 14:45 前离开顶峰' },
+            { id: 'rt-d8', code: '12/10 周四 · D8', name: '千山泡汤缓肌 → 沈阳取件（如需）→ 高铁赴凤城', note: '严守不背靠背爬硬山铁律！上午温泉放松小腿 → 午后经沈阳（若苹果订件或京东快递需取正好顺手办）乘 1h10m 高铁抵凤城东，吃丹东海鲜焖子。🔔 顺手致电五女山 024-48196666 查 12/12 开放状态！', tag: '🟢强制恢复', tone: 'ok', critical: false },
+            { id: 'rt-d9', code: '12/11 周五 · D9', name: '【进阶 A05】丹东凤凰山绝壁大环线（9.5 km / +780 m）', note: '打车 15 min 抵山门，08:15 穿 19 齿冰爪纯徒西山—黑风口—官方安全绕避结冰老牛背—箭眼—攒云峰 836m；傍晚高铁返沈阳或宿凤城。🔔 今日 12306 开售 12/25 漠河→哈尔滨返程软卧！', tag: '🔴硬核+抢票', tone: 'critical', critical: true, meta: '严禁翻越老牛背冬季封控线 · 14:30 前离开主峰' },
+            { id: 'rt-d10', code: '12/12 周六 · D10', name: '【弹性】桓仁五女山（C05）或沈白高铁 1h53m 直抵长白山', note: '若 12/10 确认五女山未闭园则走 C05 再经通化乘沈白高铁 1h 抵长白山；若冬季闭园，上午沈阳休整逛吃，午后乘沈白高铁（G8157 等，仅 1h53m！）直抵长白山站（二道白河）泡火山温泉，白赚 1 天缓冲！', tag: '🟡弹性开关', tone: 'warn', critical: false, meta: '五女山咨询电话：024-48196666' }
+          ]
+        },
+        {
+          title: '阶段二：长白山脉 + 吉林高铁轻徒（12/13 – 12/17 · D11–D15）',
+          desc: '全包偏光近视套镜 + 大雪托 + 雪套满血实战，延吉干饭回血',
+          items: [
+            { id: 'rt-d11', code: '12/13 周日 · D11', name: '【经典 C03】长白山北坡全栈道（7.5 km / +260 m）', note: '早查「长白山」官方小程序天池公告：开放则乘 ¥80 倒站越野车冲顶（流水发车不卡单人），随后完整纯徒长白瀑布、聚龙温泉、绿渊潭、谷底森林；宿二道白河。', tag: '🟡景交+纯徒', tone: 'warn', critical: false, meta: '淡季 08:30–15:00 入园 · 14:30 停售' },
+            { id: 'rt-d12', code: '12/14 周一 · D12', name: '【经典 C04】和龙老里克湖齐膝粉雪（7 km / +180 m）→ 延吉', note: '提前约二道白河→老里克湖→延吉拼车，行李放车上；全副穿戴 #11 雪套 + 新配 85mm 大雪托纯徒 7km 粉雪林海（无需买雪地摩托），傍晚抵延吉吃参鸡汤/烤肉！🔔 今日电话核实拉法山 12/16 冬季开园状态。', tag: '🔴深雪满配', tone: 'critical', critical: true },
+            { id: 'rt-d13', code: '12/15 周二 · D13', name: '延吉干饭大休整 / 长白山天池二刷机动日', note: '逛延吉水上早市、彻底洗换两套美利奴打底恢复腿力；若 12/13 天池因大风关闭，可乘 1.3h 高铁回长白山二刷北坡。', tag: '🟢回血机动', tone: 'ok', critical: false },
+            { id: 'rt-d14', code: '12/16 周三 · D14', name: '【经典 C10】蛟河拉法山高山雾凇（6.5 km / +420 m）→ 长春', note: '早高铁 1.5h 抵蛟河西站，穿 19 齿冰爪纯徒拉法山穿心洞+悬崖冰瀑，傍晚高铁 45 min 抵长春（如核实冬季线未开园则直接高铁抵长春休整）。', tag: '🟡核实开园', tone: 'warn', critical: false },
+            { id: 'rt-d15', code: '12/17 周四 · D15', name: '【经典 C09】长春净月潭蓝冰黑松林（9.5 km / +150 m）→ 牡丹江', note: '轻轨 3 号线直达净月潭，轻松节奏走 9.5km 精华半环线（勿盲走北侧无补给段），午后/傍晚高铁直赴牡丹江。🔔 提前锁好明日雪谷拼车与漠河 3 日拼车小团！', tag: '🟢舒缓高铁', tone: 'ok', critical: false }
+          ]
+        },
+        {
+          title: '阶段三：镜泊湖 + 羊草山雪乡盛期 + 冰雪大世界（12/18 – 12/22 · D16–D20）',
+          desc: '12 月下旬雪蘑菇巅峰厚度 + 完美撞上第 28 届哈尔滨冰雪大世界正式开园',
+          items: [
+            { id: 'rt-d16', code: '12/18 周五 · D16', name: '【经典 C08】镜泊湖吊水楼蓝冰瀑（6 km / +110 m）→ 雪谷', note: '上午纯徒百米蓝冰瀑与熔岩冰岸，午后包车/拼车转赴中国雪谷（东升林场）；与客栈确认次日 #19 28 寸行李箱直托雪乡，仅留 #12 MH500 38L 轻装；头灯 UT27 满充并 W+Y 锁键。', tag: '🟡轻徒转场', tone: 'warn', critical: false },
+            { id: 'rt-d17', code: '12/19 周六 · D17', name: '【进阶 A01 · 王牌】雪谷 → 羊草山 → 雪乡（15 km / +740 m）', note: '08:00 Start Cold 出发，上坡穿 #24 摇粒绒 + #25 硬壳全开 29cm 腋下拉链控汗，垭口深雪加穿 #11 雪套与 #10 冰爪；14:00 抵雪乡领箱拍红灯笼蓝调雪蘑菇！', tag: '🔴王牌穿越', tone: 'critical', critical: true, meta: '允许单人纯徒 · 沿主雪径绝不切野林' },
+            { id: 'rt-d18', code: '12/20 周日 · D18', name: '雪乡晨炊 → 官方直通车返哈尔滨（约 5.5 h）', note: '上午慢拍雪乡晨景休整双腿，中午乘正规景区直通车返哈尔滨中央大街入住，洗烘整备衣物、品老式锅包肉与俄餐。', tag: '🟢转场回血', tone: 'ok', critical: false },
+            { id: 'rt-d19', code: '12/21 周一 · D19', name: '哈尔滨休整 + 第 28 届冰雪大世界盛期打卡', note: '白天逛索菲亚教堂/防洪纪念塔并补足极寒路餐与暖贴，15:00 入园看蓝调与亮灯的第 28 届冰雪大世界（此时正值开园盛期！）。', tag: '🟢盛期亮点', tone: 'info', critical: false },
+            { id: 'rt-d20', code: '12/22 周二 · D20', name: '哈尔滨机动休整 → 登雪国列车卧铺北上漠河！', note: '首选 K7039（哈尔滨东 15:02 → 次日 08:05 漠河）或 K7041（哈尔滨 20:27 → 次日 13:45 漠河）软/硬卧！若中途省出 2–3 天且拼到伊春同路车，也可在此前插走五营+库尔滨。', tag: '🔴雪国列车', tone: 'critical', critical: true, meta: 'K7039 次 08:05 到站最省白天日照' }
+          ]
+        },
+        {
+          title: '阶段四：漠河 -38°C 极北收官 → 哈尔滨寄重装 → 轻装直飞太原（12/23 – 12/27 · D21–D25）',
+          desc: '提前锁定漠河正规 4 人拼车小团防单人凑车难，收官极寒重装备顺丰寄回上海',
+          items: [
+            { id: 'rt-d21', code: '12/23 周三 · D21', name: '抵漠河站 → 正规拼车赴北红村拍银河星空', note: '08:05（乘 K7039）出站无缝接已订好的漠河 3 天 2 晚正规拼车小团 → 逛白桦林/九曲十八弯适应 -38℃ 极寒 → 夜宿原生态北红村火炕。', tag: '🟢适应极寒', tone: 'ok', critical: false },
+            { id: 'rt-d22', code: '12/24 周四 · D22', name: '【进阶 A03】龙江第一湾 998 冰阶 + 乌苏里浅滩（10 km / +360 m）', note: '全套极寒防护就位（19 齿冰爪 + 雪套 + 大雪托 + 羽绒闷子），登顶俯瞰 Ω 冰湾，联穿中国最北点乌苏里浅滩与卡伦白桦雪林（走踩实主道，严禁下黑龙江界江冰面！）；傍晚转住北极村。', tag: '🔴极寒压轴', tone: 'critical', critical: true, meta: '严禁光手摸金属栏杆 · 14:45 强制出林' },
+            { id: 'rt-d23', code: '12/25 周五 · D23', name: '【经典 C01】北极村找北环线（6–8 km）→ 乘 K7042 返哈尔滨', note: '09:00–13:00 轻松纯徒最北邮局—神州北极广场—北极沙洲（13:00 前出村车程 1.5h 赴漠河站）→ 登乘 K7042（15:58 漠河 → 次日 09:50 哈尔滨站）软/硬卧返程！', tag: '🟡平路+返程', tone: 'warn', critical: true, meta: '备选 V3040（13:55→06:28 哈尔滨东）' },
+            { id: 'rt-d24', code: '12/26 周六 · D24', name: '哈尔滨收官休整 + 极寒重装备顺丰直寄回上海！', note: '09:50 抵哈尔滨站；把去山西用不上的极寒重装备（#10 冰爪、#11 雪套、#32 鹅绒裤、多余暖脚贴、重雪地靴等）在哈尔滨直接顺丰寄回上海家，立减 10 斤行李！', tag: '🟢减负神器', tone: 'info', critical: false },
+            { id: 'rt-d25', code: '12/27 周日 · D25', name: '哈尔滨太平机场 → 直飞山西太原武宿机场', note: '约 2.5 小时直飞太原，圆满结束东北 25 天极寒徒步大环线，满血轻装开启山西古建之旅！', tag: '🎉完美收官', tone: 'ok', critical: false }
           ]
         }
       ],
 
-      airport: [
+      supply: [
         {
-          title: '🔴 民航强制随身登机（绝不可托运！进 MH500 38L 或贴身）',
-          desc: '所有含锂电池、一次性金属锂电池、精密相机镜头与证件必须随身过安检',
+          title: '🚆 今晚 V3566 软卧火车上必做（12/07 16:48 发车）',
+          desc: '躺平养小腿的同时，把明天沈阳整备与 12/22 漠河软卧抢票全部提前锁死',
           items: [
-            { id: 'air-1', code: '#16', name: '酷态科 PB200 移动电源（73.44 Wh）+ 标配 6A 快充线', note: '低于 100 Wh 免申报，严禁托运', tag: '🔴禁托运', critical: true },
-            { id: 'air-2', code: '#17', name: '绿联 NP-FW50 直充电池 ×2 + 双充底座 + 相机原装电池', note: '每颗 7.26 Wh，全部随身携带', tag: '🔴禁托运', critical: true },
-            { id: 'air-3', code: '#15', name: '奈特科尔 UT27 头灯 + HLB1500 锂电（含 USB-C 线）', note: '装箱前务必长按 W+Y 锁定防包内误触过热！', tag: '🔴禁托运', critical: true },
-            { id: 'air-4', code: '#37', name: '飞狮 Camelion 7 号 AAA 一次性锂铁电池（4 粒）', note: '保留独立塑料泡壳防短路，随身登机勿托运', tag: '🔴禁托运', critical: true },
-            { id: 'air-5', code: '机身', name: '索尼微单机身（A6000）+ SD 卡 ×2 + 相机腕带', note: '随身防摔防丢', tag: '精密光学', critical: true },
-            { id: 'air-6', code: '#33', name: '适马 SIGMA 30mm F1.4 DC DN（E 口 + 遮光罩）', note: '265 g 主力行进挂机镜', tag: '精密光学', critical: true },
-            { id: 'air-7', code: '#34', name: '索尼 E 70-350mm F4.5-6.3 G OSS（拨上 ZOOM LOCK）', note: '625 g 旗舰超长焦，装入 ZOOM P7 保护', tag: '精密光学', critical: true },
-            { id: 'air-8', code: '#30/#39/#40', name: 'AMBITFUL ZOOM P7 (M) + JJC 手机包 + PGYTECH 快挂 V2', note: '摄影携带三件套直接配好在 38L 包内外', tag: '摄影套件', critical: false },
-            { id: 'air-9', code: '证件', name: '身份证 + 手机 + 氮化镓多口充电头/线 + 银行卡/少量现金', note: '景区或偏远包车备少量现金', tag: '必带', critical: true }
+            { id: 'sp-0', code: '已锁定', name: '抢到今日 12/07 16:48 V3566 阿尔山 → 沈阳软卧', note: '已买妥出票，完美躲开海拉尔停班车、满归夜赌大巴与 12h 硬座，还白赚 1 天假期！', tag: '✅已搞定', tone: 'ok', critical: false },
+            { id: 'sp-1', code: '离店终检', name: '核对已带齐 #11 伯希和雪套、湿袜/打底、双杖、证件与充电器', note: '雪套直接塞进 MH500 前袋鼠兜不再进大箱，彻底杜绝再次忘在酒店！', tag: '🔴防遗漏', tone: 'critical', critical: true },
+            { id: 'sp-2', code: 'Apple预约', name: '「Apple 支持」App 锁定明天 12/08（周二）10:15 沈阳万象城', note: '注意是 8 日（周二）！备选中街大悦城 11:20。万象城电话 400-617-1274，明早可确认 17 PM 摄像头模组现货。', tag: '🔴立刻锁档', tone: 'critical', critical: true },
+            { id: 'sp-3', code: '沈阳住宿', name: '预订 12/08 沈阳带「自助洗烘机」的酒店（近地铁 1/2 号线）', note: '05:35 抵沈阳站，提前联系前台确认能否早入住或加半天钟点房补觉 2–3 小时。', tag: '回血刚需', tone: 'info', critical: false },
+            { id: 'sp-4', code: '京东直寄', name: '京东自营下单「挪客通用螺纹大号雪托 85mm ×4–6只」寄沈阳酒店', note: '提前 2 天送达沈阳酒店前台代收（即便 12/09 才送到，12/10 爬完千山经沈阳转凤城正好顺手拿走！）。', tag: '🔴解决陷杖', tone: 'critical', critical: true },
+            { id: 'sp-5', code: '12306预填', name: '预填 12/22 哈尔滨东→漠河 K7039（备选 K7041）软卧购票信息', note: '先在 12306「起售时间」查好哈尔滨东/哈尔滨站起售点，设好明天 12/08 开售前 3 分钟闹钟！', tag: '🔴抢票闹钟', tone: 'critical', critical: true }
           ]
         },
         {
-          title: '✈️ 登机随身穿戴 / 三双鞋随身位（省托运体积与重量）',
-          desc: '重靴穿脚上、洞洞鞋放 38L 前网兜上机秒换、长款波司登直接穿/抱登机',
+          title: '🏙️ 明日 12/08（周二）沈阳 1 日超级整备清单',
+          desc: '一天之内把手机黑点、近视防雾、单裤污渍、雪托固定和小腿排酸全部归零',
           items: [
-            { id: 'air-10', code: '#31', name: '波司登极寒 B30142320 过膝羽绒服（冰川白 180/100A）', note: '体积最大，穿或手抱登机最省 28 寸箱容积', tag: '省箱容', critical: false },
-            { id: 'air-11', code: '#25', name: '迪卡侬 MH500 3L 硬壳冲锋衣（荧光绿 XL）', note: '登机可穿着或放 38L 随身包', tag: '外层壳', critical: false },
-            { id: 'air-12', code: '#24/#03', name: '迪卡侬 MH500 摇粒绒 或 黑冰 F1106KH（穿 1 件）', note: '另一件放 28 寸托运箱', tag: '中层', critical: false },
-            { id: 'air-13', code: '#08/#09', name: '【鞋 1/3】脚穿 Merrell 45 码雪地靴 + 拓路者羊毛袜 1 双', note: '最重最占空间（~1.4 kg / 6–8 L），直接穿脚过安检且落地东北立刻抗寒；鞋带松一格防脚胀', tag: '鞋靴方案', critical: true },
-            { id: 'air-15', code: '洞洞鞋', name: '【鞋 2/3】飞机/酒店洞洞鞋装防尘袋塞 MH500 前网兜（或 S 扣外挂）', note: '登机落座 10 秒换穿洞洞鞋，脱下的雪地靴装大塑料袋塞前排座椅底下；东北室外切忌穿洞洞鞋！', tag: '上机秒换', critical: false },
-            { id: 'air-14', code: '#26/洗漱', name: '滑链密封袋先备 4 只 + ≤100 mL 软管洗面奶随身（可选）', note: '100 mL 以下软管洗面奶装 1 只密封袋随身登机，直接避开托运暴力摔箱；落地即备相机防冷凝', tag: '防冷凝/防漏', critical: false }
+            { id: 'sp-6', code: '10:15修机', name: 'Apple 沈阳万象城直营店检测/免费保修换 17 PM 后置摄像头模组', note: '仅走官方直营店（严禁野店拆机破 IP68 气密防水胶！）；若需订件 2–3 天，留单子 12/10 爬完千山回沈阳取机无缝衔接！', tag: '🔴保修直营', tone: 'critical', critical: true },
+            { id: 'sp-7', code: '12306开抢', name: '卡点秒抢 12/22 哈尔滨→漠河 K7039 / K7041 软卧！', note: '开售 1 秒若无票，立刻同时提交两趟车「软卧」候补 + 顺手买张硬卧占坑兜底（15 天前最早排队候补兑现率极高）。', tag: '🔴今日开售', tone: 'critical', critical: true },
+            { id: 'sp-8', code: '沈阳迪卡侬', name: '去沈阳迪卡侬补购「第 2 条防风软壳徒步裤 + DWR 喷雾」', note: '推荐：浑南天惠广场店（浑南西路 5 号 2F）或铁西建设中路店（建设中路 52 号）；彻底告别单条 SH500 脏了不敢洗的窘境！', tag: '🔴双裤轮换', tone: 'critical', critical: true },
+            { id: 'sp-9', code: '防雾+胶带', name: '买「近视镜防雾喷雾/蔡司防雾湿巾」+ 1 卷「电工胶带」', note: '防雾喷雾专给 20% 狂风天叠戴雪镜时涂近视框镜（晴天直接戴京东京造全包偏光套镜，绝不首次试隐形）；电工胶带用于雪托螺纹防反转脱落。', tag: '防雾防丢', tone: 'warn', critical: false },
+            { id: 'sp-10', code: '彻底洗烘', name: '酒店洗烘 #23 SH500 软壳裤去污 + 洗净美利奴内层/羊毛袜', note: 'SH500 支持 30℃ 轻柔机洗 + ≤60℃ 低温烘干（洗完喷 DWR）；美利奴打底 #21/#22/#01/#02 和羊毛袜 #09 严禁烘干，毛巾吸水后平铺阴干！', tag: '洗护红线', tone: 'warn', critical: false },
+            { id: 'sp-11', code: '小腿修复', name: '温水泡脚/淋浴冲小腿 15min + 靠墙拉伸 + 西塔烤肉补蛋白', note: '多喝 500–800 mL 温水与电解质，为明天千山 920m 大爬升蓄满双腿状态！', tag: '状态回血', tone: 'ok', critical: false }
           ]
         },
         {
-          title: '🔴 民航强制托运（进 #19 京东京造 28 寸铝框箱 JZ2759）',
-          desc: '金属尖锐器械、登山杖与超 100 mL 液体必须托运；提前设好双 TSA 密码锁',
+          title: '📞 中后段 48h 核验与抢票节点（绝不重演停运/闭园坑！）',
+          desc: '把原路书最容易踩雷的 5 个外部依赖全部前置 48 小时电话锁定',
           items: [
-            { id: 'chk-1', code: '#10', name: '挪客 19 齿不锈钢防滑冰爪 NH19HJ001（L 码）', note: '420 不锈钢尖齿，必须托运！装原收纳袋防划衣服', tag: '🔴必托运', critical: true },
-            { id: 'chk-2', code: '#13', name: '挪客 晴雪 Pro 外锁登山杖 NH17D017-D ×2 根 + PE 雪托', note: '缩至 61 cm 放 28 寸箱对角线，严禁随身登机！', tag: '🔴必托运', critical: true },
-            { id: 'chk-3', code: '#29', name: '伯希和铝合金 S 型挂扣（3 组共 6 只）', note: '建议放入托运箱，避免部分机场安检争议', tag: '建议托运', critical: false },
-            { id: 'chk-4', code: '#14', name: '膳魔师 FFX-901 900 mL 山专保温瓶（空瓶）', note: '硅胶环与底垫装牢，空瓶托运最省事；严禁用来摇蛋白粉防串味！', tag: '热饮核心', critical: false }
-          ]
-        },
-        {
-          title: '🧳 28 寸托运箱：第 3 双鞋、洗漱防漏、健身补给与全套服饰',
-          desc: '核对三双鞋封袋、洗漱四重防漏、肌酸分装与双套极寒服饰零遗漏',
-          items: [
-            { id: 'chk-17', code: '运动鞋', name: '【鞋 3/3】健身/室内运动鞋（鞋腔塞满袜子当鞋撑 + 套双层密封袋）', note: '鞋头对鞋跟呈“69”放 28 寸箱最靠轮子底端；袜子/内衣塞进鞋腔既省 3 L 空间又防压变形', tag: '鞋靴方案', critical: true },
-            { id: 'chk-18', code: '洗漱防漏', name: '洗面奶 & 沐浴露托运四重防漏封口（严禁带未封口大按压泵瓶！）', note: '① 优先换 100 mL 硅胶旋盖瓶；② 若带原瓶：挤出空气 → 双层保鲜膜封瓶口拧死 → 卡死泵头并缠胶带 → 各自装双层 #26 密封袋放箱子中央软衣区（远离羽绒裤）', tag: '🔴防漏铁律', critical: true },
-            { id: 'chk-19', code: '健身补给', name: '一水肌酸按 5 g×天数分装双层密封袋贴标签托运（放弃大桶蛋白粉！）', note: '大桶蛋白粉全舍弃，东北肉蛋奶轻松吃够蛋白（怕林区断档可额外装 5–7 勺小袋应急）；肌酸靠吃饭吃不够，100 g 放托运箱贴“运动营养粉”标签；服肌酸日多喝水 500 mL+', tag: '健身精简', critical: false },
-            { id: 'chk-5', code: '#21/#22', name: '迪卡侬 SIMOND 美利奴长袖 + MT500 紧身裤（L）', note: '86% 羊毛主力排汗套（严禁烘干）', tag: '贴身A套', critical: false },
-            { id: 'chk-6', code: '#01/#02', name: '伯希和美利奴保暖打底衣 + 打底裤（L）', note: '备用换洗排汗套', tag: '贴身B套', critical: false },
-            { id: 'chk-7', code: '#03/#24', name: '另一件中层抓绒（黑冰 F1106KH 或 MH500 摇粒绒）', note: '两件中层精准分工，全部带齐', tag: '中层', critical: false },
-            { id: 'chk-8', code: '#23/#32', name: '迪卡侬 SH500 软壳裤（48）+ 拓路者侧开拉链鹅绒裤（XL）', note: '动静双裤齐全，注意远离洗漱液体袋摆放', tag: '下装核心', critical: false },
-            { id: 'chk-9', code: '#11', name: '伯希和 CORDURA 耐磨防水雪套（脉冲绿 L）', note: '深雪防灌雪 + 护羽绒裤脚免被冰爪刮破', tag: '防雪防刮', critical: false },
-            { id: 'chk-10', code: '#09', name: '拓路者美利奴加厚羊毛袜其余 3 双（共 4 双）+ 健身速干衣裤 + 内衣', note: '多余干袜正好塞进运动鞋内腔省空间；徒步切忌两双厚袜叠穿挤鞋', tag: '足部/健身', critical: false },
-            { id: 'chk-11', code: '#20/#06/#38', name: '迪卡侬雷锋帽 + 洛克兄弟 LF7345 + 伯希和 Polartec 头巾 ×2', note: '1 帽 + 3 面罩轮换体系，彻底告别面部结冰壳', tag: '头面轮换', critical: false },
-            { id: 'chk-12', code: '#07', name: 'COPOZZ GOG-2181 磁吸双层防雾雪镜（装硬壳镜盒+镜袋）', note: '严禁干擦内镜片防雾层！', tag: '防雪盲', critical: false },
-            { id: 'chk-13', code: '#04/#05', name: '挪客美利奴防滑内层手套 + 迪卡侬羽绒闷子手套（L）', note: '确认闷子防丢腕绳完好，严禁水洗烘干', tag: '双层护手', critical: false },
-            { id: 'chk-14', code: '#35/#28', name: '迪卡侬 20–40L 酸柠绿防雨罩 + 挪客 20L 卷口防水袋', note: '外防暴雪冻死拉链，内防湿雪浸羽绒', tag: '防水双保险', critical: false },
-            { id: 'chk-15', code: '#26/#27/#36', name: '滑链密封袋其余 25+ 只 + 巨能暖 XL 30 片 + 小林暖脚贴 20 对', note: '极寒电子防冷凝与体温维持耗材库', tag: '极寒耗材', critical: false },
-            { id: 'chk-16', code: '#18/药品', name: 'DR.SETTIO 急救保温毯 ×2 + 常用药 + 镜头气吹/擦镜纸', note: '布洛芬、感冒药、防磨脚贴、创可贴、肠胃药', tag: '安全备急', critical: false }
-          ]
-        }
-      ],
-
-      pack: [
-        {
-          title: '🎯 左右肩带（黄金 2 秒盲取区 · 彻底解放脖子与胸带）',
-          desc: '左右配重平衡，不勒冲锋衣，戴手套直接操作',
-          items: [
-            { id: 'pk-1', code: '右肩带', name: '#40 PGYTECH 甲壳虫 V2 → 挂 A6000 + #33 适马 30/1.4', note: '仅 ~610 g 短筒极稳不晃；每半天摸一次快装板防松螺丝防低温微松', tag: '⚡秒拍位', critical: true },
-            { id: 'pk-2', code: '左肩带', name: '#39 JJC 手机包 → 手机 + 隔布暖贴 ×1 + 副袋 2 颗 #17 NP-FW50', note: '顶部防滑扣勾死织带环；暖贴与手机背板务必隔一层薄绒布/纸巾！', tag: '⚡保温快取', critical: true },
-            { id: 'pk-3', code: '肩带环', name: '#29 伯希和 S 扣 ×2 只（左右各 1）', note: '行进中临时挂摘下的手套、雷锋帽或拍照时临时勾登山杖腕带', tag: '顺手挂件', critical: false }
-          ]
-        },
-        {
-          title: '📦 MH500 38L 主仓（由底到顶 · 善用全开口大拉链）',
-          desc: '按取用频率分层，实现停步 15 秒外披波司登、30 秒快换 70-350G',
-          items: [
-            { id: 'pk-4', code: '主仓最顶', name: '#31 波司登 B30142320 过膝羽绒服（虚叠置顶不压死！）', note: '晴天干雪套轻薄防尘袋放最顶层，停步一把拽出直接外披在硬壳外！', tag: '⚡15秒秒取', critical: true },
-            { id: 'pk-5', code: '贴大拉链', name: '#30 AMBITFUL ZOOM P7 (M) → 内装 #34 索尼 E 70-350G', note: '必须缩至 70 mm 并锁死 ZOOM LOCK！拉开 MH500 大拉链即开即换', tag: '⚡大拉链位', critical: true },
-            { id: 'pk-6', code: '贴大拉链', name: '#32 拓路者侧开拉链鹅绒裤（卷成圆柱并放 P7 旁）', note: '若当天包内偏满，可装入 #28 20L 防水袋横捆在顶包下方外挂，立省 6 L', tag: '60秒快穿', critical: false },
-            { id: 'pk-7', code: '主仓中背', name: '#16 酷态科 PB200（用备用帽或绒布裹紧防冻）', note: '491 g 贴背放重心最稳，绝不揣衣服兜坠得难受', tag: '防冻稳重心', critical: false },
-            { id: 'pk-8', code: '主仓最底', name: '#10 挪客 19 齿冰爪（硬袋）+ 备用干袜 1 双 + #18 急救毯 ×1', note: '防冰爪刺破羽绒与防水袋，沉重低频件压底', tag: '防刺压底', critical: false }
-          ]
-        },
-        {
-          title: '🧩 顶包 / 前网兜 / 侧袋 / 腰带袋分工',
-          desc: '把高频小件和水壶全部放到免开主仓的黄金外围仓',
-          items: [
-            { id: 'pk-9', code: '顶包外袋', name: '#07 雪镜(硬盒) + #15 UT27(已锁W+Y) + #37 飞狮AAA×3 + #38 备用干面罩', note: '顺手放 #26 密封袋(大×2中小×2)、#18 急救毯×1、防晒唇膏、浴帽×2', tag: '高频救援区', critical: true },
-            { id: 'pk-10', code: '前袋鼠兜', name: '#35 酸柠绿防雨罩 + 暂脱的 #25 硬壳/#03 黑冰 + 湿雪 #11 雪套', note: '爬坡脱外层 3 秒塞这里；降雪立刻拉出防雨罩盖住主仓拉链防冻死', tag: '3秒抽插', critical: false },
-            { id: 'pk-11', code: '左侧网袋', name: '#14 膳魔师 FFX-901 900 mL（满装 95°C 预热热饮）', note: '务必把左侧压缩带套在瓶身上半段，防弯腰滑出摔坏真空层', tag: '命脉热饮', critical: true },
-            { id: 'pk-12', code: '右侧外挂', name: '#13 挪客登山杖（不用时：下端拧转锁尖 + 上端压缩带 + S扣防丢）', note: '配魔术贴扎带捆死两杖贴紧包身，雪地临时拍照直接插雪堆即可', tag: '稳固不松', critical: false },
-            { id: 'pk-13', code: '腰带双袋', name: '随手不冻硬路餐（牛肉干/坚果/黑巧/能量胶）+ 纸巾/垃圾袋', note: '边走边补能，防止低血糖诱发失温', tag: '即时供能', critical: false }
+            { id: 'sp-12', code: '12/10核验', name: '致电桓仁五女山（024-48196666）核实 12/12 冬季开放状态', note: '11 月下旬曾发临时闭园通知；若闭园果断跳过，12/12 直接沈阳北坐沈白高铁 1h53m 直抵长白山！', tag: '🔴防闭园', tone: 'critical', critical: true },
+            { id: 'sp-13', code: '12/11开抢', name: '卡点抢 12/25 漠河 → 哈尔滨 K7042（15:58→09:50）软卧', note: '备选 V3040（13:55→06:28 哈尔滨东）；同样先预填、开售秒抢 + 双车次候补。', tag: '🔴返程软卧', tone: 'critical', critical: true },
+            { id: 'sp-14', code: '12/14核验', name: '提前 48h 核实蛟河拉法山冬季登山线 12/16 开园状态', note: '同时确认 12/14 二道白河→老里克湖→延吉拼车，避免单人临时抓瞎。', tag: '防扑空', tone: 'warn', critical: false },
+            { id: 'sp-15', code: '12/17约车', name: '提前敲定雪谷直通车 + 漠河 3 天 2 晚正规 4 人拼车小团', note: '漠河景点分散超 160km 无公交，提前订好正规拼车（人均 ¥400–600/3天），绝不到景区门口再凑人！', tag: '🔴防白狼峰坑', tone: 'critical', critical: true },
+            { id: 'sp-16', code: '12/26减负', name: '哈尔滨顺丰把极寒重装备寄回上海 → 预订 12/27 哈尔滨→太原机票', note: '寄走冰爪、雪套、加厚鹅绒裤、多余暖贴和重靴，只带轻冬徒步装与摄影器材飞太原，爽度翻倍！', tag: '轻装进晋', tone: 'info', critical: false }
           ]
         }
       ],
 
       daily: [
         {
-          title: '🌅 每日出门前 60 秒自检（在温暖室内完成！）',
-          desc: '把需要裸手操作和吸氧预热的动作全部在进寒风前做完',
+          title: '🌅 每日出门前 90 秒红线自检（阿尔山复盘升级版 · 室内完成）',
+          desc: '每一条都是阿尔山实战交过学费的硬纪律，出门前逐项打钩（支持每日一键重置）',
           items: [
-            { id: 'dy-1', code: '足部预热', name: '出门前 5–10 分钟在室内贴好 #36 小林暖脚贴（贴羊毛袜外！）', note: '待充分吸氧开始发温再穿进 Merrell 防水靴；严禁直贴皮肤！雪套调节扣朝外侧', tag: '防缺氧熄火', critical: true },
-            { id: 'dy-2', code: 'Start Cold', name: '起步保持“微冷”原则，严禁黑冰 F1106KH 套在 MH500 硬壳里爬坡！', note: '无大风穿打底+黑冰单穿；大风垭口穿打底+MH500 摇粒绒+硬壳，一爬坡立刻全开 29 cm 腋下拉链', tag: '🔴防爆汗失温', critical: true },
-            { id: 'dy-3', code: '热饮灌装', name: 'FFX-901 先加少量开水摇晃预热 1 分钟倒掉，再满灌至止水口下 1 cm', note: '拧紧内外中栓后倒立检查 3 秒确认零滴漏', tag: '6h ≥80°C', critical: true },
-            { id: 'dy-4', code: '手机/相机', name: '确认 SD 卡、满电、挂机 30/1.4、70-350G 锁死 ZOOM LOCK、JJC 袋隔布暖贴已热', note: '极寒雪景拍冰川白羽绒记得加 +0.7~+1.0 EV 曝光补偿防欠曝发灰', tag: '出片保障', critical: false },
-            { id: 'dy-5', code: '停步纪律', name: '行进停下第 1 分钟即趁热外披 #31 波司登 + 喝 2 口热水', note: '穿波司登移步必拉开两侧下摆开衩拉链；穿冰爪走动时严禁羽绒裤脚裸露在冰齿内侧（必套雪套外护）', tag: '防失温防刮', critical: true }
+            { id: 'dy-1', code: '雪套绑定', name: '确认 #11 伯希和雪套已套脚或挂在 MH500 前网兜！', note: '叠穿铁律：SH500 裤脚必须罩在雪地靴帮外并把金属防雪钩挂靴前 D 环（严禁塞进靴筒！）；雪套套在最外层（连羽绒裤脚一起包住防冰爪刮破），调节扣朝外侧！', tag: '🔴阿尔山教训', tone: 'critical', critical: true },
+            { id: 'dy-2', code: '外锁冷压', name: '#13 挪客登山杖：室外冷透调外锁 + 垂直猛压 3 次 + 查大雪托！', note: '室内外 50℃ 温差会导致外锁变松缩杆！必须先完全掰开扳手 → 顺拧螺丝 1/4–1/2 圈 → 扣紧至需掌力压平；确认 85mm 大雪托拧死并缠电工胶带限位；严禁拉超 STOP 线！', tag: '🔴防缩杆陷雪', tone: 'critical', critical: true },
+            { id: 'dy-3', code: '护眼分工', name: '晴天 80% 戴「近视镜 + 京东京造全包偏光套镜」，狂风才换雪镜！', note: '偏光套镜遮光强于白框银片且开放通风零起雾（-30℃ 室外勿反复硬折铰链）；遇狂风吹雪换 #07 雪镜前，温暖室内给近视框镜双面涂防雾剂，头套/头巾绝不塞进雪镜海绵下方，露鼻向下呼气！', tag: '🔴治框镜起雾', tone: 'critical', critical: true },
+            { id: 'dy-4', code: '足部预热', name: '出门前 5–10 分钟室内贴好 #36 小林暖脚贴（贴羊毛袜外）', note: '充分吸氧发温后再穿进 Merrell 防水靴；严禁直贴皮肤防低温烫伤，单次只穿 1 双厚羊毛袜切勿叠穿挤脚。', tag: '防缺氧熄火', tone: 'critical', critical: true },
+            { id: 'dy-5', code: 'Start Cold', name: '起步保持“微冷”，严禁黑冰 #03 闷在硬壳 #25 内爬坡！', note: '爬坡穿美利奴 + 摇粒绒 #24 + 硬壳全开 29cm 腋下拉链；严守踩实主雪径，不单人切入齐膝无人野雪破雪消耗 3 倍体能。', tag: '🔴防爆汗失温', tone: 'critical', critical: true },
+            { id: 'dy-6', code: '热饮与双镜', name: 'FFX-901 预热 1 分钟满灌 95℃ 滚水 + 相机/手机暖贴就位', note: 'A6000+30/1.4 挂右肩带甲壳虫 V2，iPhone 17 PM+隔布暖贴+2 块备电进左肩带 JJC 包，70-350G 缩 70mm 锁死 ZOOM LOCK；停步第 1 分钟即外披波司登喝 2 口热水。', tag: '补温出片', tone: 'info', critical: false }
           ]
         },
         {
-          title: '🏠 返程进温暖室内/车厢前（🔴 相机与主板防冷凝铁律）',
-          desc: '-30°C 直接进 +22°C 暖气房会瞬间结露烧主板、镜头起雾发霉',
+          title: '🚗 上暖车 & 进温暖室内前（🔴 防雪化结冰 + 全电子防冷凝铁律）',
+          desc: '从 -35℃ 进 +22℃ 暖车/暖气房的头 5 分钟最毁装备与主板',
           items: [
-            { id: 'dy-6', code: '室外封装', name: '进门前 5–10 分钟，在室外寒风中将机身、30/1.4、70-350G、手机与电池装入 #26 滑链密封袋', note: '排空气捏死滑链（70-350G 体积大建议套双层大号密封袋）', tag: '🔴室外必做', critical: true },
-            { id: 'dy-7', code: '静置回温', name: '入室静置 1–2 小时（70-350G 至少 2 小时）至完全不冰凉再开袋开机', note: '水汽只会凝结在塑料袋外表面，切忌心急提前开袋看片或插电！', tag: '🔴防烧主板', critical: true },
-            { id: 'dy-8', code: '装备养护', name: '鞋靴塞报纸阴干（禁烤暖气）、羽绒闷子敞口阴干（禁洗烘）、登山杖抽开三节擦干内管', note: 'FFX-901 拆硅胶环与底垫分别擦干防生锈；雪镜内片绝不干擦；服肌酸日回房补水 500 mL+', tag: '延长寿命', critical: false }
+            { id: 'dy-7', code: '上车拍雪', name: '进暖车前戴手套彻底拍净鞋帮、靴舌、裤脚上的干雪！', note: '彻底杜绝阿尔山血泪重演：绝不带着积雪进暖车融化渗进袜口，否则再下车秒结硬冰壳！', tag: '🔴防鞋帮结冰', tone: 'critical', critical: true },
+            { id: 'dy-8', code: '室外密封', name: '入室前 5–10 分钟，在室外将相机、双镜与冷透的手机全装 #26 密封袋！', note: '排空气捏死滑链（70-350G 套双层大号袋）；冷透的 iPhone 17 PM 同样密封回温，严防镜头模组内部起雾结露！', tag: '🔴防烧主板/起雾', tone: 'critical', critical: true },
+            { id: 'dy-9', code: '静置回温', name: '入室静置 1–2 小时（70-350G 至少 2 小时）完全不冰凉再开袋', note: '水汽只凝结在密封袋外表面，切忌心急提前开袋导片或插电充电。', tag: '🔴耐心回温', tone: 'critical', critical: true },
+            { id: 'dy-10', code: '晚间养护', name: '靴塞干纸阴干（禁烤）+ 登山杖抽三节擦干内管 + 小腿拉伸补水', note: '登山杖不擦干内管次日极易管内结冰打滑或冻死；FFX-901 拆硅胶环晾干；每晚靠墙弓步拉伸小腿 + 额外补水 500 mL（吃肌酸日必补水防抽筋）。', tag: '护装备护腿', tone: 'ok', critical: false }
+          ]
+        }
+      ],
+
+      pack: [
+        {
+          title: '🎯 MH500 38L 升级分仓（整合偏光套镜、雪套常驻位与防雾耗材）',
+          desc: '左右配平、15 秒外披波司登、30 秒快换 70-350G、雪套永不离包',
+          items: [
+            { id: 'pk-1', code: '右肩带', name: '#40 PGYTECH 甲壳虫 V2 → 挂 A6000 + #33 适马 30/1.4', note: '仅 ~610 g 短筒不晃；每半天摸一次快装板防松螺丝防低温微松。', tag: '⚡秒拍位', tone: 'critical', critical: true },
+            { id: 'pk-2', code: '左肩带', name: '#39 JJC 手机包 → iPhone 17 PM + 隔布暖贴 ×1 + 2 颗 NP-FW50', note: '顶部防滑扣勾死织带环；暖贴与手机背板必须隔一层薄绒布/纸巾！', tag: '⚡保温快取', tone: 'critical', critical: true },
+            { id: 'pk-3', code: '主仓最顶', name: '#31 波司登过膝羽绒服（虚叠置顶）+ #30 P7 包内装 70-350G', note: '停步 15 秒一把拽出波司登外披；70-350G 贴大拉链放置，缩至 70mm 锁死 ZOOM LOCK！', tag: '⚡15秒秒取', tone: 'critical', critical: true },
+            { id: 'pk-4', code: '主仓中底', name: '#32 鹅绒裤 + #16 PB200 裹绒贴背 + #10 19齿冰爪压底 + 护膝×2', note: '冰爪装硬收纳袋压底防刺破羽绒；高下坡日（千山/凤凰山/龙江第一湾）把护膝拿出来戴上！', tag: '重心与防刺', tone: 'info', critical: false },
+            { id: 'pk-5', code: '顶包外袋', name: '京东京造全包偏光套镜 + #07 雪镜盒 + 防雾剂 + 电工胶带 + UT27(锁键)', note: '顺手放飞狮 AAA 锂铁备电、#38 备用干头巾、#26 密封袋(大×2中×2)、急救毯、唇膏浴帽。', tag: '🔴高频急救区', tone: 'critical', critical: true },
+            { id: 'pk-6', code: '前袋鼠兜', name: '#11 伯希和雪套（常驻！）+ #35 酸柠绿防雨罩 + 暂脱硬壳/黑冰', note: '雪套从此常驻前网兜不回行李箱，只要背包出门就绝不会忘！', tag: '🔴永不遗忘', tone: 'critical', critical: true },
+            { id: 'pk-7', code: '左右侧/腰带', name: '左 #14 FFX-901(压缩带套死) · 右 #13 双杖(大雪托+扎带) · 腰带不冻路餐', note: '腰带袋放牛肉干、坚果、掰块黑巧、软能量胶，边走边补防低血糖。', tag: '供能稳挂', tone: 'ok', critical: false }
+          ]
+        },
+        {
+          title: '✈️ 12/26–27 哈尔滨 → 太原减负分装（顺丰寄家 vs 随身登机 vs 托运）',
+          desc: '结束东北极寒后把 10 斤极寒专装顺丰寄回上海，轻装飞太原并严守民航红线',
+          items: [
+            { id: 'tf-1', code: '顺丰寄上海', name: '#10 冰爪 + #11 雪套 + #32 鹅绒裤 + 剩余暖脚贴 + #08 重雪地靴(可选)', note: '12/26 回哈尔滨直接顺丰标快寄回上海家，山西古建行程行李立刻轻一半！', tag: '减负 10 斤', tone: 'info', critical: false },
+            { id: 'tf-2', code: '🔴禁托运', name: '全部锂电池随身登机：#16 PB200、#17 NP-FW50×3、#15 UT27、#37 飞狮AAA', note: '含一次性金属锂铁电池及相机镜头（A6000、30/1.4、70-350G）、iPhone 17 PM 全部随身过安检！', tag: '🔴民航红线', tone: 'critical', critical: true },
+            { id: 'tf-3', code: '🔴必托运', name: '#13 挪客登山杖（若带去山西）+ 超 100 mL 洗漱液四重防漏封口', note: '若带登山杖去山西爬山务必托运；洗漱液遵循“挤气 + 双层保鲜膜封口 + 胶带缠盖 + 双层密封袋”防漏。', tag: '🔴民航红线', tone: 'critical', critical: true },
+            { id: 'tf-4', code: '随身留晋', name: '两套美利奴打底 + 摇粒绒/黑冰 + 双软壳裤 + 硬壳/波司登 + 运动鞋/洞洞鞋', note: '山西 12 月底 -10℃~3℃ 干冷有风，留这套轻冬叠穿刚好无缝适配！', tag: '晋冬刚好', tone: 'ok', critical: false }
           ]
         }
       ]
     };
 
-    const DRESS_CARDS = [
+    const POSTMORTEM_ROWS = [
       {
-        scene: '🌲 林海爬坡 / 无大风动态行进',
-        temp: '-10°C ~ -25°C',
-        rows: [
-          ['上身', '美利奴打底 (#21/#01) + 黑冰 F1106KH 单穿 (#03)'],
-          ['下身', '美利奴打底裤 (#22/#02) + 迪卡侬 SH500 软壳裤 (#23) + 雪套 (#11)'],
-          ['头手', '伯希和 Polartec 魔术头巾 (#38) + 挪客美利奴内层手套 (#04)']
-        ],
-        tip: 'MH500 硬壳收进前网兜！20D 防风面足够抗林风且透气十倍；微热即拉下面罩、鼻呼吸匀速慢摇绝不暴汗。'
+        issue: '乌兰浩特→阿尔山大雪停运；阿尔山→海拉尔冬季班车早停运',
+        cause: '冬季东北公路客运极脆弱且攻略/前台未及时告知停班实况',
+        fix: '跨城 100% 优先铁路（卧铺/高铁）；公路段提前 48h 致电客运站核实；今日已借 V3566 软卧反转大环线彻底绕开海拉尔/满归盲盒。'
       },
       {
-        scene: '🌬️ 大风垭口 / 暴雪强风行进',
-        temp: '-20°C ~ -35°C',
-        rows: [
-          ['上身', '美利奴打底 + 迪卡侬 MH500 摇粒绒 (#24) + MH500 3L 硬壳 (#25)'],
-          ['下身', '美利奴打底裤 + SH500 软壳裤 + 雪套 + 19 齿冰爪 (#10)'],
-          ['头手', '雷锋帽 (#20) + 洛克兄弟面罩 (#06) + 雪镜 (#07) + 羊毛内手套 + 羽绒闷子 (#05)']
-        ],
-        tip: '严禁把黑冰闷在硬壳里面！裸抓绒 (RET=3) 导湿最佳；只要开始爬坡立刻全开 29 cm 腋下拉链散热！面罩结冰即换包顶干头巾。'
+        issue: '白狼峰强制越野车且单人等凑人；原 A02 把南北两线硬塞一天',
+        cause: '淡季独行 + 景区垄断交通，原路书低估 90km 冰雪跨度与单人包车成本',
+        fix: '后续高风险景区全部提前 48h 核实（五女山 024-48196666、拉法山开园、漠河提前约正规 4 人拼车小团），绝不到景区门口再凑人。'
       },
       {
-        scene: '📸 观景短停（10–20 分钟换镜/喝水）',
-        temp: '-15°C ~ -35°C',
-        rows: [
-          ['上身', '原装不脱 + 15 秒从包顶拽出波司登 B30142320 (#31) 直接外披'],
-          ['下身', '保持原装（波司登过膝大长款直接护住臀部与大腿）'],
-          ['头手', '换干面罩；按快门时脱闷子（腕绳挂手腕）仅戴羊毛内层手套操作']
-        ],
-        tip: '停步第 1 分钟趁热披上，立刻喝 2 口 FFX-901 滚烫热饮；走动务必拉开波司登下摆两侧开衩拉链！'
+        issue: '雪地微刺眼；雪镜内「近视框镜」反复起雾，拆磁吸片擦镜极折磨',
+        cause: '白框银片 VLT ~17% 偏亮；单层冰冷框镜闷在雪镜气囊里遇呼气秒结雾',
+        fix: '晴天 80% 主力换「京东京造全包偏光近视套镜」（UV400+99% 偏光，通风零起雾）；20% 狂风叠戴雪镜前给框镜涂防雾剂 + 露鼻呼气；严禁极寒首次试戴隐形。'
       },
       {
-        scene: '🌅 清晨雾凇 / 日落定点长蹲（>30 分钟）',
-        temp: '-25°C ~ -35°C',
-        rows: [
-          ['上身', '美利奴 + 抓绒 + 硬壳 + 外披波司登 B30142320 (#31)'],
-          ['下身', '免脱靴 60 秒全开侧拉链外穿拓路者鹅绒裤 (#32) + 小林暖脚贴 (#36)'],
-          ['头手', '全副护耳帽+面罩+羽绒闷子；脚趾与 JJC 手机包均提前激活暖贴']
-        ],
-        tip: '若穿冰爪移动，务必把雪套套在羽绒裤脚外或拉开底端 5 cm 避开钢齿！长焦 70-350G 拍完进屋前务必室外双层密封回温 2 小时。'
+        issue: '登山杖外锁承压缩杆 + PE 雪托丢失深雪陷杖',
+        cause: '50℃ 温差致铝管/外锁热胀冷缩变松、内管结冰；螺纹雪托未限位反转脱落',
+        fix: '室外冷透掰开扳手顺拧 1/4–1/2 圈 + 起步猛压 3 次；每晚抽三节擦干内管；京东寄 4–6 只 85mm 大雪托到沈阳，拧死后缠电工胶带限位。'
       },
       {
-        scene: '👟 三双鞋打包 & 洗漱防漏速查',
-        temp: '机场装箱',
-        rows: [
-          ['三双鞋', '脚穿 Merrell 雪地靴过安检；洞洞鞋装袋塞 38L 前网兜上机秒换；运动鞋腔塞满袜子当鞋撑、双层密封袋放 28 寸箱轮底'],
-          ['洗漱液', '≤100 mL 洗面奶软管直接随身；大瓶换硅胶旋盖瓶，或“挤气 + 双层保鲜膜封口拧死 + 卡死泵头缠胶带 + 双层 #26 密封袋”放箱中央软衣区']
-        ],
-        tip: '高空货舱失压会让瓶内残余空气膨胀把液体硬挤出来，因此“挤出空气 + 保鲜膜封螺纹口”比只锁泵头可靠十倍！'
+        issue: '雪套忘酒店 → 深雪灌鞋 → 暖车化水湿袜/内层 + 鞋帮结冰',
+        cause: '雪套留在房内 + 裤脚靴帮缝隙未封口 + 带干雪进暖车融化再遇冷结冰',
+        fix: '雪套常驻 38L 前网兜；SH500 裤脚罩靴帮外并挂金属防雪钩 → 雪套罩最外侧；上暖车前务必拍净鞋帮裤脚干雪！'
       },
       {
-        scene: '💪 隔天健身：蛋白粉 vs 肌酸速查',
-        temp: '80 kg 营养',
-        rows: [
-          ['蛋白粉', '❌ 别背大桶！东北铁锅炖/烤肉/酱大骨/早点鸡蛋牛奶/路餐牛肉干轻松吃到 120–150 g/天；怕林区断档只带 5–7 勺小袋应急'],
-          ['肌酸', '✅ 建议带！1 kg 生牛肉才含 4–5 g 肌酸且高温流失，靠吃肉不够。按 5 g×天数分装双层密封袋贴标签托运（~100 g）']
-        ],
-        tip: '严禁用 FFX-901 保温瓶摇蛋白粉（留腥味洗不掉）；极寒干燥+吃肌酸必须每天多喝 500–800 mL 温水/电解质水防抽筋！'
+        issue: '单条 SH500 污渍不好洗 + 次日小腿酸痛 + 17 PM 长焦黑点',
+        cause: '只有一条外穿裤；一日刷双天池台阶 + 深雪拔腿离心负荷过载；镜头模组进灰',
+        fix: '12/08 沈阳一天全解决：Apple 沈阳万象城直营店免费检换模组 + 迪卡侬补第 2 条软壳裤 + 洗烘 SH500；后程绝不背靠背排 700m+ 硬山（千山与凤凰山中间强制插温泉休整日）！'
       }
     ];
 
-    let state = { checked: {}, tab: 'airport', filter: 'all', query: '' };
+    const REFERENCE_CARDS = [
+      {
+        title: '🕶️ 近视党极寒护眼分工卡（零起雾方案）',
+        badge: '核心升级',
+        rows: [
+          ['80% 晴天/爬坡', '近视框镜 + 京东京造全包偏光近视套镜（UV400 / 99% 偏光）+ #38 魔术头巾拉至鼻尖下'],
+          ['20% 狂风/暴雪', '近视框镜（温暖室内双面涂防雾凝胶/湿巾）+ #07 COPOZZ 雪镜 + 面罩压海绵外侧绝不塞入'],
+          ['绝对禁忌', '❌ 不在 -35℃ 首次尝试隐形眼镜；❌ 不在 -30℃ 室外暴力折合塑料套镜铰链；❌ 不干擦雪镜内片']
+        ],
+        rule: '全包偏光套镜的滤雪面眩光能力甚至优于白框银片（VLT ~17%），还能彻底解放你的双手不用再拆磁吸镜片！'
+      },
+      {
+        title: '🌲 林海爬坡 / 动态行进穿衣',
+        badge: '-10°C ~ -25°C',
+        rows: [
+          ['上身', '美利奴打底 (#21/#01) + 黑冰 F1106KH (#03) 单穿（无大风）或 摇粒绒 (#24) + 硬壳 (#25) 全开腋下拉链'],
+          ['下身', '美利奴打底裤 (#22/#02) + 软壳裤 (#23 或沈阳新购备裤，裤脚罩靴外钩鞋带) + #11 雪套'],
+          ['手足', '挪客美利奴内层手套 (#04) + 单双拓路者厚羊毛袜 (#09) + 19 齿冰爪 (#10 冰阶必穿)']
+        ],
+        rule: '严禁把黑冰闷在硬壳里爬坡！保持起步微冷、鼻吸匀速、踩实主雪径，绝不暴汗。'
+      },
+      {
+        title: '🌅 观景停顿 & -38°C 极北定点拍摄',
+        badge: '-25°C ~ -40°C',
+        rows: [
+          ['短停 10–20m', '原装不脱，停步第 1 分钟立刻从包顶拽出 #31 波司登过膝鹅绒服外披 + 喝 2 口 FFX-901 滚水'],
+          ['长蹲 >30m', '免脱靴 60 秒全开侧拉链套穿 #32 拓路者鹅绒裤（穿冰爪移步时务必雪套外护或底拉链留 5cm 防钢齿刮破）'],
+          ['摄影护手', '迪卡侬羽绒闷子 (#05) 套防丢腕绳，调参数按快门脱闷子仅戴羊毛内手套；严禁光手碰金属栏杆/脚架']
+        ],
+        rule: '极寒雪景拍冰川白羽绒服加 +0.7~+1.0 EV 曝光补偿防发灰；长焦大片优先 A6000 + 70-350G。'
+      },
+      {
+        title: '💪 80kg 体能保护 & 肌肉恢复速查',
+        badge: '防爆腿纪律',
+        rows: [
+          ['强度间隔', '千山 (+920m) 与 凤凰山 (+780m) 中间强制插 1 天温泉休整日；羊草山 (+740m) 后接车程休整'],
+          ['每晚排酸', '温水冲淋/泡脚 15 分钟 + 靠墙弓步拉伸小腿（直膝腓肠肌 + 屈膝比目鱼肌各 30s×3 组）'],
+          ['饮食补水', '东北烤肉/铁锅炖/手把肉/牛肉干轻松吃够蛋白；若持续服一水肌酸，极寒干燥每天必额外补水 500–800 mL 防抽筋']
+        ],
+        rule: '严禁用 FFX-901 摇蛋白粉留腥味；陡下坡路段（千山/凤凰山/龙江第一湾 998 冰阶）把购杖附赠的护膝戴上！'
+      }
+    ];
+
+    let state = { checked: { ...DEFAULT_CHECKED }, tab: 'route', filter: 'all', query: '' };
     try {
-      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
       if (saved && typeof saved === 'object') {
-        state.checked = saved.checked || {};
-        if (saved.tab && ['pre', 'airport', 'pack', 'daily', 'dress'].includes(saved.tab)) {
+        state.checked = saved.checked && typeof saved.checked === 'object' ? saved.checked : { ...DEFAULT_CHECKED };
+        if (saved.tab && ['route', 'supply', 'daily', 'pack', 'review'].includes(saved.tab)) {
           state.tab = saved.tab;
         }
       }
     } catch (e) {}
 
-    // Theme init
+    // Theme handling
     function applyTheme(t) {
       if (t === 'dark' || t === 'light') {
         document.documentElement.setAttribute('data-theme', t);
@@ -571,6 +1080,7 @@
       const isDark = t === 'dark' || (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
       document.getElementById('themeToggle').textContent = isDark ? '☀️' : '🌙';
     }
+
     let curTheme = '';
     try { curTheme = localStorage.getItem(THEME_KEY) || ''; } catch (e) {}
     applyTheme(curTheme);
@@ -584,7 +1094,9 @@
     });
 
     function save() {
-      try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ checked: state.checked, tab: state.tab })); } catch (e) {}
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({ checked: state.checked, tab: state.tab }));
+      } catch (e) {}
     }
 
     function showToast(msg) {
@@ -592,7 +1104,7 @@
       el.textContent = msg;
       el.classList.add('show');
       clearTimeout(window.__toastTimer);
-      window.__toastTimer = setTimeout(() => el.classList.remove('show'), 1800);
+      window.__toastTimer = setTimeout(() => el.classList.remove('show'), 2100);
     }
 
     function countTab(tabKey) {
@@ -604,19 +1116,24 @@
 
     function updateStats() {
       let gDone = 0, gTotal = 0;
-      ['pre', 'airport', 'pack', 'daily'].forEach(k => {
+      ['route', 'supply', 'daily', 'pack'].forEach(k => {
         const c = countTab(k);
-        gDone += c.done; gTotal += c.total;
+        gDone += c.done;
+        gTotal += c.total;
         const el = document.getElementById('stat-' + k);
         if (el) {
           el.textContent = `${c.done}/${c.total}`;
-          el.className = 'stat-num' + (c.done === c.total && c.total > 0 ? ' done' : '');
+          el.className = 'stat-val' + (c.done === c.total && c.total > 0 ? ' done' : '');
         }
       });
       const pct = gTotal ? Math.round((gDone / gTotal) * 100) : 0;
       document.getElementById('globalPct').textContent = pct + '%';
-      document.getElementById('globalCount').textContent = `已打卡 ${gDone} / ${gTotal} 项`;
+      document.getElementById('globalCount').textContent = `已完成 ${gDone} / ${gTotal} 项`;
       document.getElementById('globalBar').style.width = pct + '%';
+
+      document.querySelectorAll('.stat-tile').forEach(tile => {
+        tile.classList.toggle('active-tile', tile.dataset.jump === state.tab);
+      });
     }
 
     function renderControls() {
@@ -626,32 +1143,104 @@
       document.querySelectorAll('.filter-btn').forEach(btn => {
         btn.classList.toggle('active', btn.dataset.filter === state.filter);
       });
-      document.getElementById('controlsRow').style.display = state.tab === 'dress' ? 'none' : 'flex';
+      document.getElementById('controlsRow').style.display = state.tab === 'review' ? 'none' : 'flex';
+      document.getElementById('resetTabBtn').textContent = state.tab === 'daily' ? '重置今日SOP' : '重置本页';
+    }
+
+    function linkifyPhones(text) {
+      return text.replace(/(400-\d{3}-\d{4}|0\d{2,3}-\d{7,8})/g, '<a class="tel-link" href="tel:$1" onclick="event.stopPropagation()">$1</a>');
+    }
+
+    function renderAlarmBanner() {
+      const box = document.createElement('section');
+      box.className = 'surface alarm-banner';
+      box.innerHTML = `
+        <div class="alarm-head">
+          <h2 class="alarm-title">🔔 未来 48 小时 &amp; 关键抢票红线看板</h2>
+          <span class="pill info">逆时针满血版 · 12/07 更新</span>
+        </div>
+        <div class="alarm-grid">
+          <div class="alarm-item">
+            <div class="alarm-k urgent">明早 12/08 周二 · 沈阳修机</div>
+            <div class="alarm-v">10:15 Apple 沈阳万象城直营店</div>
+            <div class="alarm-s">电话确认 17 PM 后摄模组现货：<a class="tel-link" href="tel:400-617-1274">400-617-1274</a>（备选中街大悦城 <a class="tel-link" href="tel:400-617-1252">400-617-1252</a>）</div>
+          </div>
+          <div class="alarm-item">
+            <div class="alarm-k urgent">12/08 &amp; 12/11 · 12306 抢软卧</div>
+            <div class="alarm-v">明抢 12/22 K7039 · 11日抢 12/25 K7042</div>
+            <div class="alarm-s">提前在 12306 预填信息，开售秒抢哈尔滨↔漠河软卧 + 秒开双车次候补。</div>
+          </div>
+          <div class="alarm-item">
+            <div class="alarm-k info">48h 景区核验 · 绝不再扑空</div>
+            <div class="alarm-v">五女山 &amp; 拉法山提前电话确认</div>
+            <div class="alarm-s">12/10 致电五女山 <a class="tel-link" href="tel:024-48196666">024-48196666</a>（闭园即沈白高铁 1h53m 直抵长白山）。</div>
+          </div>
+        </div>
+      `;
+      return box;
     }
 
     function renderContent() {
       const container = document.getElementById('content');
       container.innerHTML = '';
 
-      if (state.tab === 'dress') {
-        const grid = document.createElement('div');
-        grid.className = 'dress-grid';
-        DRESS_CARDS.forEach(c => {
-          const card = document.createElement('section');
-          card.className = 'card dress-card';
-          const rowsHtml = c.rows.map(([k, v]) => `<div><span class="dress-label">${k}：</span><span>${v}</span></div>`).join('');
-          card.innerHTML = `
-            <div class="dress-head">
-              <h2 class="dress-title">${c.scene}</h2>
-              <span class="dress-temp">${c.temp}</span>
+      if (state.tab === 'review') {
+        const pmSec = document.createElement('section');
+        pmSec.className = 'surface section';
+        pmSec.innerHTML = `
+          <div class="sec-head">
+            <div style="min-width:0">
+              <h2 class="sec-title">📋 上海—乌兰浩特—阿尔山实战复盘对照表</h2>
+              <p class="sec-desc">把前 5 天交过的学费全部固化成后 20 天的防踩坑铁律</p>
             </div>
-            <div class="dress-rows">${rowsHtml}</div>
-            <div class="dress-tip"><strong>实战铁律：</strong>${c.tip}</div>
+            <span class="sec-count">6 项闭环</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th style="width:27%">实战暴露问题</th>
+                  <th style="width:28%">根本原因</th>
+                  <th style="width:45%">已落地的根治方案</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${POSTMORTEM_ROWS.map(r => `
+                  <tr>
+                    <td><strong>${r.issue}</strong></td>
+                    <td>${r.cause}</td>
+                    <td>${linkifyPhones(r.fix)}</td>
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table>
+          </div>
+        `;
+        container.appendChild(pmSec);
+
+        const grid = document.createElement('div');
+        grid.className = 'ref-grid';
+        REFERENCE_CARDS.forEach(c => {
+          const card = document.createElement('section');
+          card.className = 'surface ref-card';
+          card.innerHTML = `
+            <div class="ref-head">
+              <h2 class="ref-title">${c.title}</h2>
+              <span class="code-tag">${c.badge}</span>
+            </div>
+            <div class="ref-rows">
+              ${c.rows.map(([k, v]) => `<div><span class="ref-label">${k}：</span><span>${v}</span></div>`).join('')}
+            </div>
+            <div class="ref-rule"><strong>实战铁律：</strong>${c.rule}</div>
           `;
           grid.appendChild(card);
         });
         container.appendChild(grid);
         return;
+      }
+
+      if (state.tab === 'route' && !state.query.trim() && state.filter === 'all') {
+        container.appendChild(renderAlarmBanner());
       }
 
       const groups = SECTIONS[state.tab] || [];
@@ -664,7 +1253,7 @@
           if (state.filter === 'todo' && isDone) return false;
           if (state.filter === 'critical' && !it.critical) return false;
           if (q) {
-            const hay = `${it.code} ${it.name} ${it.note} ${it.tag}`.toLowerCase();
+            const hay = `${it.code} ${it.name} ${it.note} ${it.tag} ${it.meta || ''}`.toLowerCase();
             if (!hay.includes(q)) return false;
           }
           return true;
@@ -675,7 +1264,7 @@
 
         const gDone = group.items.filter(i => state.checked[i.id]).length;
         const sec = document.createElement('section');
-        sec.className = 'card section';
+        sec.className = 'surface section';
 
         const head = document.createElement('div');
         head.className = 'sec-head';
@@ -693,6 +1282,7 @@
 
         filtered.forEach(it => {
           const checked = !!state.checked[it.id];
+          const toneClass = it.tone || (it.critical ? 'critical' : '');
           const row = document.createElement('label');
           row.className = 'item-row';
           row.innerHTML = `
@@ -701,9 +1291,10 @@
               <div class="item-top">
                 <span class="code-tag">${it.code}</span>
                 <span class="item-name ${checked ? 'checked' : ''}">${it.name}</span>
-                <span class="pill-tag ${it.critical ? 'critical' : ''}">${it.tag}</span>
+                <span class="pill ${toneClass}">${it.tag}</span>
               </div>
-              <p class="item-note ${checked ? 'checked' : ''}">${it.note}</p>
+              <p class="item-note ${checked ? 'checked' : ''}">${linkifyPhones(it.note)}</p>
+              ${it.meta ? `<div class="item-meta-line"><span>📌 ${linkifyPhones(it.meta)}</span></div>` : ''}
             </div>
           `;
           row.querySelector('input').addEventListener('change', (e) => {
@@ -721,8 +1312,10 @@
 
       if (renderedCount === 0) {
         const empty = document.createElement('div');
-        empty.className = 'card empty-box';
-        empty.textContent = state.filter === 'todo' ? '🎉 本页所有打卡项已全部完成！' : '没有匹配的装备条目，请清空搜索词或切换筛选条件。';
+        empty.className = 'surface empty-box';
+        empty.textContent = state.filter === 'todo'
+          ? '🎉 本页所有任务已全部完成！'
+          : '没有匹配条目，请清空搜索词或切换筛选条件。';
         container.appendChild(empty);
       }
     }
@@ -731,15 +1324,17 @@
       btn.addEventListener('click', () => {
         state.tab = btn.dataset.tab;
         save();
+        updateStats();
         renderControls();
         renderContent();
       });
     });
 
-    document.querySelectorAll('.stat-pill').forEach(pill => {
-      pill.addEventListener('click', () => {
-        state.tab = pill.dataset.jump;
+    document.querySelectorAll('.stat-tile').forEach(tile => {
+      tile.addEventListener('click', () => {
+        state.tab = tile.dataset.jump;
         save();
+        updateStats();
         renderControls();
         renderContent();
       });
@@ -759,13 +1354,16 @@
     });
 
     document.getElementById('resetTabBtn').addEventListener('click', () => {
-      if (!confirm('确定要清空本页所有已勾选记录吗？')) return;
+      const msg = state.tab === 'daily'
+        ? '确定重置今日 SOP 勾选，准备开始新的一天徒步吗？'
+        : '确定要清空本页所有已勾选记录吗？';
+      if (!confirm(msg)) return;
       const groups = SECTIONS[state.tab] || [];
       groups.forEach(g => g.items.forEach(it => delete state.checked[it.id]));
       save();
       updateStats();
       renderContent();
-      showToast('已重置本页打卡记录');
+      showToast(state.tab === 'daily' ? '已重置今日 SOP，祝今日徒步顺利！' : '已重置本页记录');
     });
 
     document.getElementById('copyTodoBtn').addEventListener('click', async () => {
@@ -778,7 +1376,7 @@
           undone.forEach(it => lines.push(`- [ ] [${it.code}] ${it.name}（${it.tag}）`));
         }
       });
-      const text = lines.length ? lines.join('\n') : '本页全部装备已打卡完成！';
+      const text = lines.length ? lines.join('\n') : '本页全部任务已打卡完成！';
       try {
         await navigator.clipboard.writeText(text);
         showToast(lines.length ? `已复制 ${lines.filter(l => l.startsWith('-')).length} 条待办` : '本页已全部完成！');
