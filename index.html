@@ -6,34 +6,34 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="theme-color" content="#0369a1" />
-  <meta name="description" content="2026 东北 -38°C 极寒徒步 25 天逆时针作战台与实战打卡清单：沈阳直营修机整备、辽东双峰、沈白高铁吉林、羊草山雪乡、哈尔滨冰雪大世界、漠河极北收官直飞太原。" />
-  <title>北境 25 天逆时针作战台｜2026 东北极寒徒步日程与打卡清单 v2.0</title>
+  <meta name="description" content="2026 东北 -38°C 极寒独行 25 天终极定版作战台与随身路书 v3.0：沈阳休整止损、长春净月潭恢复、吉林雾凇、南航 CZ6267 直飞漠河、冰雪大世界盛期、镜泊湖与羊草山雪乡、老里克湖与长白山北坡、二道白河顺丰减负、龙嘉直飞太原。" />
+  <title>北境 25 天终极作战台与随身路书｜2026 东北极寒独行 v3.0</title>
   <style>
     :root {
-      --bg: #f3f6fa;
-      --bg-subtle: #e9eff6;
+      --bg: #f2f5fa;
+      --bg-subtle: #e6edf6;
       --card: #ffffff;
-      --card-elevated: #f8fafd;
+      --card-elevated: #f7fafd;
       --fg: #0f172a;
       --fg-soft: #334155;
       --muted: #64748b;
       --placeholder: #94a3b8;
-      --border: #dde5ef;
-      --border-strong: #cbd5e1;
+      --border: #dce5f0;
+      --border-strong: #c5d3e3;
       --primary: #0369a1;
       --primary-hover: #075985;
       --primary-soft: rgba(3, 105, 161, 0.09);
       --primary-fg: #ffffff;
-      --secondary: #edf2f7;
+      --secondary: #edf2f8;
       --secondary-fg: #1e293b;
       --success: #15803d;
       --success-soft: rgba(21, 128, 61, 0.10);
       --warning: #b45309;
-      --warning-soft: rgba(180, 83, 9, 0.10);
+      --warning-soft: rgba(180, 83, 9, 0.11);
       --error: #b91c1c;
-      --error-soft: rgba(185, 28, 28, 0.09);
+      --error-soft: rgba(185, 28, 28, 0.10);
       --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05), 0 1px 3px rgba(15, 23, 42, 0.04);
-      --shadow-md: 0 4px 14px rgba(15, 23, 42, 0.07), 0 1px 3px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 6px 18px rgba(15, 23, 42, 0.08), 0 2px 5px rgba(15, 23, 42, 0.04);
       --radius-lg: 16px;
       --radius-md: 11px;
       --radius-sm: 7px;
@@ -42,9 +42,9 @@
 
     @media (prefers-color-scheme: dark) {
       :root:not([data-theme="light"]) {
-        --bg: #080d17;
+        --bg: #070c15;
         --bg-subtle: #0f1726;
-        --card: #111a2b;
+        --card: #10192a;
         --card-elevated: #162238;
         --fg: #f1f5f9;
         --fg-soft: #cbd5e1;
@@ -70,9 +70,9 @@
     }
 
     :root[data-theme="dark"] {
-      --bg: #080d17;
+      --bg: #070c15;
       --bg-subtle: #0f1726;
-      --card: #111a2b;
+      --card: #10192a;
       --card-elevated: #162238;
       --fg: #f1f5f9;
       --fg-soft: #cbd5e1;
@@ -97,22 +97,21 @@
     }
 
     *, *::before, *::after { box-sizing: border-box; }
-
     html { scroll-behavior: smooth; }
 
     body {
       margin: 0;
-      padding: env(safe-area-inset-top) env(safe-area-inset-right) calc(36px + env(safe-area-inset-bottom)) env(safe-area-inset-left);
+      padding: env(safe-area-inset-top) env(safe-area-inset-right) calc(40px + env(safe-area-inset-bottom)) env(safe-area-inset-left);
       background: var(--bg);
       color: var(--fg);
       font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
-      line-height: 1.55;
+      line-height: 1.56;
       -webkit-font-smoothing: antialiased;
       -webkit-tap-highlight-color: transparent;
     }
 
     .container {
-      max-width: 920px;
+      max-width: 960px;
       margin: 0 auto;
       padding: 14px 12px 24px;
       display: flex;
@@ -121,7 +120,7 @@
     }
 
     @media (min-width: 640px) {
-      .container { padding: 24px 20px 36px; gap: 16px; }
+      .container { padding: 24px 20px 40px; gap: 16px; }
     }
 
     .surface {
@@ -131,7 +130,7 @@
       box-shadow: var(--shadow-sm);
     }
 
-    /* Header */
+    /* Hero */
     .hero {
       padding: 18px 16px 16px;
       display: flex;
@@ -155,10 +154,9 @@
 
     .kicker {
       font-size: 11.5px;
-      font-weight: 600;
+      font-weight: 700;
       letter-spacing: 0.03em;
       color: var(--primary);
-      text-transform: uppercase;
     }
 
     h1 {
@@ -178,7 +176,7 @@
       margin: 0;
       font-size: 12.5px;
       color: var(--muted);
-      line-height: 1.5;
+      line-height: 1.55;
     }
 
     .hero-right {
@@ -219,9 +217,59 @@
       transition: border-color 0.15s ease, transform 0.12s ease, background 0.15s ease;
       flex-shrink: 0;
     }
-
     .icon-btn:hover { border-color: var(--primary); background: var(--primary-soft); }
     .icon-btn:active { transform: scale(0.95); }
+
+    /* Single Locked Track Strip */
+    .track-strip {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      padding: 10px 12px;
+      border-radius: var(--radius-md);
+      background: var(--card);
+      border: 1px solid var(--border);
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    .track-strip::-webkit-scrollbar { display: none; }
+
+    .node {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 9px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 600;
+      white-space: nowrap;
+      flex-shrink: 0;
+      border: 1px solid var(--border);
+      background: var(--card-elevated);
+      color: var(--fg-soft);
+    }
+    .node.done {
+      background: var(--success-soft);
+      border-color: transparent;
+      color: var(--success);
+    }
+    .node.now {
+      background: var(--warning-soft);
+      border-color: transparent;
+      color: var(--warning);
+      font-weight: 700;
+    }
+    .node.next {
+      background: var(--primary-soft);
+      border-color: transparent;
+      color: var(--primary);
+    }
+    .node-arrow {
+      color: var(--placeholder);
+      font-size: 11px;
+      flex-shrink: 0;
+    }
 
     .progress-track {
       width: 100%;
@@ -230,7 +278,6 @@
       background: var(--bg-subtle);
       overflow: hidden;
     }
-
     .progress-fill {
       height: 100%;
       border-radius: 999px;
@@ -244,7 +291,6 @@
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 8px;
     }
-
     @media (min-width: 640px) {
       .stats-row { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     }
@@ -261,11 +307,9 @@
       cursor: pointer;
       transition: border-color 0.15s ease, background 0.15s ease, transform 0.12s ease;
     }
-
     .stat-tile:hover { border-color: var(--primary); background: var(--primary-soft); }
     .stat-tile:active { transform: translateY(1px); }
     .stat-tile.active-tile { border-color: var(--primary); background: var(--primary-soft); }
-
     .stat-label { font-size: 12px; font-weight: 600; color: var(--fg-soft); }
     .stat-val {
       font-family: var(--mono);
@@ -316,7 +360,6 @@
       transition: background 0.15s ease, color 0.15s ease;
       flex-shrink: 0;
     }
-
     .tab-btn:hover { background: var(--secondary); color: var(--fg); }
     .tab-btn.active {
       background: var(--primary);
@@ -350,7 +393,6 @@
       cursor: pointer;
       transition: all 0.14s ease;
     }
-
     .filter-btn:hover { border-color: var(--border-strong); color: var(--fg); }
     .filter-btn.active {
       background: var(--primary);
@@ -370,7 +412,7 @@
     .search-input {
       flex: 1;
       min-width: 120px;
-      max-width: 240px;
+      max-width: 250px;
       padding: 6px 10px;
       border-radius: var(--radius-sm);
       border: 1px solid var(--border);
@@ -381,7 +423,6 @@
       outline: none;
       transition: border-color 0.15s ease;
     }
-
     .search-input::placeholder { color: var(--placeholder); }
     .search-input:focus { border-color: var(--primary); }
 
@@ -395,14 +436,12 @@
       flex-shrink: 0;
       transition: all 0.14s ease;
     }
-
     .btn-soft {
       border: 1px solid var(--border);
       background: var(--secondary);
       color: var(--secondary-fg);
     }
     .btn-soft:hover { border-color: var(--primary); color: var(--primary); }
-
     .btn-ghost {
       border: 1px solid var(--border);
       background: transparent;
@@ -410,7 +449,7 @@
     }
     .btn-ghost:hover { border-color: var(--error); color: var(--error); }
 
-    /* Alert / Alarm Strip */
+    /* Alarm / Urgent Strip */
     .alarm-banner {
       padding: 14px 16px;
       display: flex;
@@ -418,7 +457,6 @@
       gap: 10px;
       background: var(--card);
     }
-
     .alarm-head {
       display: flex;
       align-items: center;
@@ -426,24 +464,15 @@
       gap: 10px;
       flex-wrap: wrap;
     }
-
-    .alarm-title {
-      margin: 0;
-      font-size: 14px;
-      font-weight: 700;
-      color: var(--fg);
-    }
-
+    .alarm-title { margin: 0; font-size: 14px; font-weight: 700; color: var(--fg); }
     .alarm-grid {
       display: grid;
       grid-template-columns: 1fr;
       gap: 8px;
     }
-
     @media (min-width: 640px) {
       .alarm-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     }
-
     .alarm-item {
       padding: 10px 12px;
       border-radius: var(--radius-md);
@@ -453,29 +482,12 @@
       flex-direction: column;
       gap: 4px;
     }
-
-    .alarm-k {
-      font-family: var(--mono);
-      font-size: 11px;
-      font-weight: 700;
-      color: var(--warning);
-    }
-
+    .alarm-k { font-family: var(--mono); font-size: 11px; font-weight: 700; color: var(--warning); }
     .alarm-k.urgent { color: var(--error); }
     .alarm-k.info { color: var(--primary); }
-
-    .alarm-v {
-      font-size: 12.5px;
-      font-weight: 600;
-      color: var(--fg);
-      line-height: 1.4;
-    }
-
-    .alarm-s {
-      font-size: 11.5px;
-      color: var(--muted);
-      line-height: 1.45;
-    }
+    .alarm-k.ok { color: var(--success); }
+    .alarm-v { font-size: 12.5px; font-weight: 700; color: var(--fg); line-height: 1.4; }
+    .alarm-s { font-size: 11.5px; color: var(--muted); line-height: 1.45; }
 
     .tel-link {
       color: var(--primary);
@@ -487,12 +499,7 @@
     .tel-link:hover { text-decoration: underline; }
 
     /* Main Sections */
-    .main {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
+    .main { display: flex; flex-direction: column; gap: 12px; }
     .section { overflow: hidden; }
 
     .sec-head {
@@ -504,20 +511,8 @@
       justify-content: space-between;
       gap: 10px;
     }
-
-    .sec-title {
-      margin: 0;
-      font-size: 14.5px;
-      font-weight: 700;
-      color: var(--fg);
-    }
-
-    .sec-desc {
-      margin: 3px 0 0;
-      font-size: 12px;
-      color: var(--muted);
-    }
-
+    .sec-title { margin: 0; font-size: 14.5px; font-weight: 700; color: var(--fg); }
+    .sec-desc { margin: 3px 0 0; font-size: 12px; color: var(--muted); }
     .sec-count {
       font-family: var(--mono);
       font-size: 12px;
@@ -542,7 +537,6 @@
       user-select: none;
       transition: background 0.12s ease;
     }
-
     .item-row:first-child { border-top: none; }
     .item-row:hover { background: var(--card-elevated); }
 
@@ -562,14 +556,12 @@
       flex-direction: column;
       gap: 5px;
     }
-
     .item-top {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       gap: 6px;
     }
-
     .code-tag {
       font-family: var(--mono);
       font-size: 11px;
@@ -580,14 +572,12 @@
       color: var(--secondary-fg);
       flex-shrink: 0;
     }
-
     .item-name {
       font-size: 14px;
       font-weight: 700;
       color: var(--fg);
       line-height: 1.35;
     }
-
     .item-name.checked {
       text-decoration: line-through;
       color: var(--muted);
@@ -603,26 +593,10 @@
       color: var(--muted);
       flex-shrink: 0;
     }
-
-    .pill.critical {
-      background: var(--error-soft);
-      color: var(--error);
-    }
-
-    .pill.warn {
-      background: var(--warning-soft);
-      color: var(--warning);
-    }
-
-    .pill.ok {
-      background: var(--success-soft);
-      color: var(--success);
-    }
-
-    .pill.info {
-      background: var(--primary-soft);
-      color: var(--primary);
-    }
+    .pill.critical { background: var(--error-soft); color: var(--error); }
+    .pill.warn { background: var(--warning-soft); color: var(--warning); }
+    .pill.ok { background: var(--success-soft); color: var(--success); }
+    .pill.info { background: var(--primary-soft); color: var(--primary); }
 
     .item-note {
       margin: 0;
@@ -630,16 +604,209 @@
       color: var(--fg-soft);
       line-height: 1.6;
     }
-
     .item-note.checked { color: var(--placeholder); }
 
     .item-meta-line {
       display: flex;
       flex-wrap: wrap;
+      align-items: center;
       gap: 6px 12px;
       margin-top: 2px;
       font-size: 11.5px;
       color: var(--muted);
+    }
+
+    .jump-guide-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 8px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .jump-guide-btn:hover { background: var(--primary); color: var(--primary-fg); }
+
+    /* Roadbook Guide Cards */
+    .guide-jumps {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 12px 14px;
+    }
+    .guide-jump-pill {
+      padding: 6px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--card-elevated);
+      color: var(--fg-soft);
+      font-size: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.14s ease;
+    }
+    .guide-jump-pill:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .rb-card {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      scroll-margin-top: 125px;
+    }
+    @media (min-width: 640px) {
+      .rb-card { padding: 18px 20px; }
+    }
+
+    .rb-header {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+    .rb-top-tags {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .rb-title {
+      margin: 0;
+      font-size: 16.5px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      color: var(--fg);
+      line-height: 1.3;
+    }
+    .rb-sub {
+      margin: 0;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .rb-metrics {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+    @media (min-width: 640px) {
+      .rb-metrics { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+    .rb-metric {
+      padding: 9px 11px;
+      border-radius: var(--radius-md);
+      background: var(--card-elevated);
+      border: 1px solid var(--border);
+    }
+    .rb-mk { font-size: 11px; color: var(--muted); font-weight: 600; }
+    .rb-mv {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--fg);
+      margin-top: 2px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .rb-cutoff {
+      padding: 10px 12px;
+      border-radius: var(--radius-md);
+      background: var(--error-soft);
+      color: var(--error);
+      font-size: 12.5px;
+      font-weight: 700;
+      line-height: 1.5;
+    }
+
+    .rb-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    @media (min-width: 680px) {
+      .rb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    .rb-box {
+      padding: 11px 13px;
+      border-radius: var(--radius-md);
+      background: var(--card-elevated);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-size: 12.5px;
+      color: var(--fg-soft);
+      line-height: 1.58;
+    }
+    .rb-box-title {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--fg);
+      margin-bottom: 2px;
+    }
+
+    .rb-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .rb-step {
+      display: grid;
+      grid-template-columns: 62px 1fr;
+      gap: 8px;
+      padding: 7px 10px;
+      border-radius: var(--radius-sm);
+      background: var(--card-elevated);
+      border: 1px solid var(--border);
+      font-size: 12px;
+      line-height: 1.5;
+    }
+    .rb-step-time {
+      font-family: var(--mono);
+      font-weight: 700;
+      color: var(--primary);
+      font-variant-numeric: tabular-nums;
+    }
+    .rb-step-body strong { color: var(--fg); }
+
+    .poi-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .poi-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 12px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--card-elevated);
+      color: var(--fg);
+      font-size: 12px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.14s ease;
+    }
+    .poi-btn:hover {
+      border-color: var(--primary);
+      background: var(--primary);
+      color: var(--primary-fg);
+    }
+    .poi-btn .poi-sub {
+      font-weight: 500;
+      opacity: 0.8;
+      font-size: 11px;
     }
 
     /* Reference / Review Cards */
@@ -648,7 +815,6 @@
       grid-template-columns: 1fr;
       gap: 12px;
     }
-
     @media (min-width: 720px) {
       .ref-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
@@ -659,7 +825,6 @@
       flex-direction: column;
       gap: 10px;
     }
-
     .ref-head {
       display: flex;
       align-items: center;
@@ -668,9 +833,7 @@
       padding-bottom: 8px;
       border-bottom: 1px solid var(--border);
     }
-
     .ref-title { margin: 0; font-size: 14.5px; font-weight: 700; }
-
     .ref-rows {
       display: flex;
       flex-direction: column;
@@ -679,9 +842,7 @@
       color: var(--fg-soft);
       line-height: 1.55;
     }
-
     .ref-label { font-weight: 700; color: var(--fg); }
-
     .ref-rule {
       padding: 10px 12px;
       border-radius: var(--radius-md);
@@ -691,23 +852,11 @@
       color: var(--fg-soft);
       line-height: 1.55;
     }
-
     .ref-rule strong { color: var(--warning); }
 
     /* Table for postmortem */
-    .table-wrap {
-      width: 100%;
-      overflow-x: auto;
-      -webkit-overflow-scrolling: touch;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 12.5px;
-      min-width: 600px;
-    }
-
+    .table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    table { width: 100%; border-collapse: collapse; font-size: 12.5px; min-width: 620px; }
     th, td {
       text-align: left;
       padding: 11px 14px;
@@ -715,7 +864,6 @@
       vertical-align: top;
       line-height: 1.55;
     }
-
     th {
       border-top: none;
       background: var(--card-elevated);
@@ -756,7 +904,6 @@
       transition: opacity 0.2s ease, transform 0.2s ease;
       z-index: 60;
     }
-
     .toast.show { opacity: 1; transform: translateY(0); }
   </style>
 </head>
@@ -765,9 +912,9 @@
     <header class="surface hero">
       <div class="hero-top">
         <div class="hero-titles">
-          <div class="kicker">2026.12 东北 -38°C 极寒独行 · v2.0 阿尔山复盘重构版</div>
-          <h1>北境 25 天逆时针作战台</h1>
-          <p class="hero-sub">已乘 V3566 软卧直发沈阳修机整备 → 辽东双峰 → 沈白高铁吉林 → 羊草山雪乡 → 哈尔滨冰雪大世界 → 漠河极北收官 → 轻装直飞太原</p>
+          <div class="kicker">2026.12 东北 -38°C 极寒独行 · v3.0 沈阳定版唯一路书（护膝直飞漠河版）</div>
+          <h1>北境 25 天终极作战台与随身路书</h1>
+          <p class="hero-sub">已砍高落差硬石阶山（凤凰山/五女山），锁定单一路线零纠结：沈阳休整 2 日 → 长春净月潭恢复 → 吉林雾凇平路 → 哈尔滨 → 南航 CZ6267 直飞漠河 → 冰雪大世界盛期 → 镜泊湖与羊草山雪乡 → 老里克湖与长白山北坡 → 二道白河顺丰减负、龙嘉直飞太原。</p>
         </div>
         <div class="hero-right">
           <div class="pct-wrap">
@@ -778,25 +925,48 @@
         </div>
       </div>
 
+      <div class="track-strip" aria-label="25天唯一锁定动线">
+        <span class="node done">✓ 上海→阿尔山</span>
+        <span class="node-arrow">→</span>
+        <span class="node done">✓ 千山五佛顶</span>
+        <span class="node-arrow">→</span>
+        <span class="node now">● 沈阳休整止损 (12/11–12)</span>
+        <span class="node-arrow">→</span>
+        <span class="node next">长春净月潭 (12/13)</span>
+        <span class="node-arrow">→</span>
+        <span class="node next">吉林雾凇→哈 (12/14–15)</span>
+        <span class="node-arrow">→</span>
+        <span class="node next">✈ CZ6267 漠河 (12/16–19)</span>
+        <span class="node-arrow">→</span>
+        <span class="node next">冰雪大世界 (12/20)</span>
+        <span class="node-arrow">→</span>
+        <span class="node next">镜泊湖→羊草山雪乡 (12/21–22)</span>
+        <span class="node-arrow">→</span>
+        <span class="node next">延吉→老里克湖→长白山 (12/23–26)</span>
+        <span class="node-arrow">→</span>
+        <span class="node next">✈ 龙嘉→太原 (12/27)</span>
+      </div>
+
       <div class="progress-track">
         <div id="globalBar" class="progress-fill"></div>
       </div>
 
       <div class="stats-row">
-        <div class="stat-tile" data-jump="route"><span class="stat-label">25天日程</span><span id="stat-route" class="stat-val">0/0</span></div>
-        <div class="stat-tile" data-jump="supply"><span class="stat-label">整备&amp;抢票</span><span id="stat-supply" class="stat-val">0/0</span></div>
+        <div class="stat-tile" data-jump="route"><span class="stat-label">25天定版日程</span><span id="stat-route" class="stat-val">0/0</span></div>
+        <div class="stat-tile" data-jump="supply"><span class="stat-label">止损&amp;抢票</span><span id="stat-supply" class="stat-val">0/0</span></div>
         <div class="stat-tile" data-jump="daily"><span class="stat-label">每日SOP</span><span id="stat-daily" class="stat-val">0/0</span></div>
-        <div class="stat-tile" data-jump="pack"><span class="stat-label">分仓&amp;转场</span><span id="stat-pack" class="stat-val">0/0</span></div>
+        <div class="stat-tile" data-jump="pack"><span class="stat-label">分仓&amp;减负</span><span id="stat-pack" class="stat-val">0/0</span></div>
       </div>
     </header>
 
     <nav class="surface nav-dock" aria-label="主导航">
       <div id="tabs" class="tabs">
-        <button data-tab="route" class="tab-btn">🗺️ 25天逆时针日程</button>
-        <button data-tab="supply" class="tab-btn">🛠️ 沈阳整备 &amp; 抢票</button>
-        <button data-tab="daily" class="tab-btn">❄️ 每日出发 &amp; 防冷凝SOP</button>
-        <button data-tab="pack" class="tab-btn">🎒 38L分仓 &amp; 飞太原减负</button>
-        <button data-tab="review" class="tab-btn">🧠 阿尔山复盘 &amp; 穿衣护眼</button>
+        <button data-tab="route" class="tab-btn">🗺️ 25天定版日程</button>
+        <button data-tab="guide" class="tab-btn">📍 后续路书 &amp; 导航</button>
+        <button data-tab="supply" class="tab-btn">🛠️ 沈阳止损 &amp; 抢票</button>
+        <button data-tab="daily" class="tab-btn">❄️ 每日SOP &amp; 调校</button>
+        <button data-tab="pack" class="tab-btn">🎒 分仓路餐 &amp; 减负</button>
+        <button data-tab="review" class="tab-btn">🧠 全量复盘 &amp; 养伤</button>
       </div>
 
       <div id="controlsRow" class="controls">
@@ -806,7 +976,7 @@
           <button data-filter="critical" class="filter-btn">🔴 仅看红线</button>
         </div>
         <div class="actions">
-          <input id="searchInput" class="search-input" type="search" placeholder="搜车次/景点/装备，如 K7039、雪套..." />
+          <input id="searchInput" class="search-input" type="search" placeholder="搜航班/车次/景点/装备，如 CZ6267、冰爪..." />
           <button id="copyTodoBtn" class="btn-sm btn-soft">复制待办</button>
           <button id="resetTabBtn" class="btn-sm btn-ghost">重置本页</button>
         </div>
@@ -815,247 +985,526 @@
 
     <main id="content" class="main"></main>
 
-    <div class="footer-note">零外部依赖 · 所有勾选进度离线保存在本机 · iPhone Safari 可点击「添加到主屏幕」离线作战</div>
+    <div class="footer-note">零外部依赖 · 所有勾选进度离线保存在本机 · iPhone Safari 可「添加到主屏幕」离线作战 · Apple Maps 卡片直连官方 Place ID</div>
   </div>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
   <script>
-    const STORAGE_KEY = 'ne_winter_v2_reversed_20261207';
+    const STORAGE_KEY = 'ne_winter_v3_locked_20261211';
     const THEME_KEY = 'ne_winter_hike_theme_v1';
 
-    // Default completed items (D1-D5 Shanghai -> Ulanhot -> Arxan already completed on 2026-12-07)
+    // Default completed items up to 2026-12-11 10:00 Shenyang
     const DEFAULT_CHECKED = {
       'rt-d1': true,
       'rt-d2': true,
       'rt-d3': true,
       'rt-d4': true,
       'rt-d5': true,
-      'sp-0': true
+      'rt-d6': true,
+      'rt-d7': true,
+      'rt-d8': true,
+      'sp-done-1': true,
+      'sp-done-2': true,
+      'sp-done-3': true,
+      'sp-done-4': true,
+      'sp-done-5': true,
+      'sp-done-6': true,
+      'sp-done-7': true,
+      'sp-done-8': true
     };
 
     const SECTIONS = {
       route: [
         {
-          title: '✅ 已完成路段（12/03 – 12/07 · D1–D5）',
-          desc: '大雪止损改铁路 + 一日刷完阿尔山森林公园四大精华 + 果断拿下 V3566 软卧反转大环线',
+          title: '✅ 已完成战绩（12/03 – 12/10 · D1–D8）',
+          desc: '阿尔山深雪首战 + V3566 反转抵沈阳修机整备 + 千山五佛顶日落止损平安撤出',
           items: [
-            { id: 'rt-d1', code: '12/03–04', name: '上海 → 乌兰浩特（大雪公路停运延误 1 天）', note: '收获第一条冬季铁律：跨城有铁路绝不赌大巴，公路段必须提前 48h 核实通车。', tag: '已完成', tone: 'ok', critical: false },
-            { id: 'rt-d2', code: '12/05', name: '改乘铁路北上进入阿尔山', note: '铁路无视大雪准点进山，稳住大盘。', tag: '已完成', tone: 'ok', critical: false },
-            { id: 'rt-d3', code: '12/06', name: '阿尔山森林公园精华四点一日全通', note: '一口气完成驼峰岭天池、阿尔山森林公园天池、不冻河、石塘林；暴露近视框镜起雾与外锁缩杆痛点。', tag: '已完成', tone: 'ok', critical: false },
-            { id: 'rt-d4', code: '12/07 上午', name: '阿尔山次日止损（放弃白狼峰凑车）+ 深雪林间徒步', note: '白狼峰强制越野车且单人需等凑人果断止损；下午齐膝深雪实战验证雪套+大雪托为保命刚需。', tag: '已完成', tone: 'ok', critical: false },
-            { id: 'rt-d5', code: '12/07 16:48', name: '登乘 V3566 软卧（阿尔山 → 沈阳 05:35+1）', note: '提前核实阿尔山→海拉尔班车已停运，果断拿下当日最后 3 张软卧，直接赚回 1 天假期！', tag: '软卧在途', tone: 'info', critical: true }
+            { id: 'rt-d1', code: '12/03–04 · D1–D2', name: '上海 → 乌兰浩特（大雪公路停运延误 1 天）', note: '确立冬季铁律：跨城 100% 优先铁路/航班，绝不赌冬季公路班车。', tag: '已完成', tone: 'ok', critical: false },
+            { id: 'rt-d2', code: '12/05 · D3', name: '改乘铁路北上进入阿尔山', note: '铁路无视大雪准点进山。', tag: '已完成', tone: 'ok', critical: false },
+            { id: 'rt-d3', code: '12/06 · D4', name: '阿尔山森林公园四点一日全通', note: '完成驼峰岭天池、阿尔山天池、不冻河、石塘林；暴露近视框镜起雾与外锁缩杆痛点。', tag: '已完成', tone: 'ok', critical: false },
+            { id: 'rt-d4', code: '12/07 · D5', name: '白狼峰止损 + 深雪实战 → 乘 V3566 软卧直发沈阳', note: '确认阿尔山→海拉尔冬停后抢下 V3566 软卧反转大环线，抢回 1 天假期。', tag: '已完成', tone: 'ok', critical: false },
+            { id: 'rt-d5', code: '12/08 · D6', name: '沈阳 Apple 直营店修满血 iPhone 17 PM + 城市地标打卡', note: '万象城官方保修解决长焦黑点；打卡早市、西塔烤肉、少帅府、沈阳故宫。', tag: '已完成', tone: 'ok', critical: false },
+            { id: 'rt-d6', code: '12/09 · D7', name: '沈阳城市补给（MUJI 上衣/单肩包 + 网购风盾 C26 & Thule 27L）', note: '康莱德 88 层回血；锁定 12/20 V3040 漠河返哈保底上铺，挂 12/19 软卧候补。', tag: '已完成', tone: 'ok', critical: false },
+            { id: 'rt-d7', code: '12/10 · D8', name: '鞍山千山实战（正门—一线天—五佛顶—桃花溪谷—正门）', note: '10:20 进门、15:30 抵五佛顶果断放弃大环线安全撤出（头灯立功，21:00 返沈阳）。暴露冰爪断链、A6000 摔毁、雪镜外挂丢失、扣具卡滞与肩腿劳损，直接拍板取消凤凰山/五女山！', tag: '已完成·大复盘', tone: 'warn', critical: true },
+            { id: 'rt-d8', code: '12/11 早 · 已锁票', name: '已出票 12/16 南航 CZ6267 哈尔滨→漠河直飞（¥550 含 20KG）', note: '正式封盘单一路线，零分支零纠结！', tag: '✅路线封盘', tone: 'ok', critical: false }
           ]
         },
         {
-          title: '阶段一：沈阳超级整备 + 辽东花岗岩双险峰（12/08 – 12/12 · D6–D10）',
-          desc: '全高铁串联，修满血 iPhone 17 PM、补全装备、强制温泉隔开双硬山防小腿再爆',
+          title: '🩺 阶段一：沈阳 2 日绝对休整 + 装备止损换代（12/11 – 12/12 · D9–D10）',
+          desc: '砍掉高落差硬石阶山（凤凰山/五女山），专心养好肩袖与膝腿、在太原街酒店收齐升级装备并蹲 13:55 退票潮',
           items: [
-            { id: 'rt-d6', code: '12/08 周二 · D6', name: '沈阳 1 日超级整备（修机 + 迪卡侬 + 洗烘 + 西塔烤肉）', note: '05:35 抵沈阳站补觉 → 10:15 Apple 沈阳万象城直营店免费检换 17 PM 模组 → 迪卡侬买第 2 条软壳裤/DWR 喷雾 + 买镜片防雾剂 → 洗烘 SH500 污渍！🔔 今日 12306 开售 12/22 哈尔滨→漠河雪国列车软卧！', tag: '🔴整备+抢票', tone: 'critical', critical: true, meta: '沈阳万象城 400-617-1274 · 中街大悦城 400-617-1252' },
-            { id: 'rt-d7', code: '12/09 周三 · D7', name: '【进阶 A04】鞍山千山大环线（14 km / +920 m）', note: '沈阳早高铁 30 min 抵鞍山西 → 打车 35 min 抵正门，08:15 轻装穿 #10 19 齿冰爪 + 护膝纯徒五佛顶—天上天—仙人台（过夹扁石不背臃肿大包）；完赛直冲千山私汤温泉酒店彻底排酸！', tag: '🔴爬升天花板', tone: 'critical', critical: true, meta: '强制折返：13:30 前抵仙人台脚 · 14:45 前离开顶峰' },
-            { id: 'rt-d8', code: '12/10 周四 · D8', name: '千山泡汤缓肌 → 沈阳取件（如需）→ 高铁赴凤城', note: '严守不背靠背爬硬山铁律！上午温泉放松小腿 → 午后经沈阳（若苹果订件或京东快递需取正好顺手办）乘 1h10m 高铁抵凤城东，吃丹东海鲜焖子。🔔 顺手致电五女山 024-48196666 查 12/12 开放状态！', tag: '🟢强制恢复', tone: 'ok', critical: false },
-            { id: 'rt-d9', code: '12/11 周五 · D9', name: '【进阶 A05】丹东凤凰山绝壁大环线（9.5 km / +780 m）', note: '打车 15 min 抵山门，08:15 穿 19 齿冰爪纯徒西山—黑风口—官方安全绕避结冰老牛背—箭眼—攒云峰 836m；傍晚高铁返沈阳或宿凤城。🔔 今日 12306 开售 12/25 漠河→哈尔滨返程软卧！', tag: '🔴硬核+抢票', tone: 'critical', critical: true, meta: '严禁翻越老牛背冬季封控线 · 14:30 前离开主峰' },
-            { id: 'rt-d10', code: '12/12 周六 · D10', name: '【弹性】桓仁五女山（C05）或沈白高铁 1h53m 直抵长白山', note: '若 12/10 确认五女山未闭园则走 C05 再经通化乘沈白高铁 1h 抵长白山；若冬季闭园，上午沈阳休整逛吃，午后乘沈白高铁（G8157 等，仅 1h53m！）直抵长白山站（二道白河）泡火山温泉，白赚 1 天缓冲！', tag: '🟡弹性开关', tone: 'warn', critical: false, meta: '五女山咨询电话：024-48196666' }
+            { id: 'rt-d9', code: '12/11 周五 · D9', name: '沈阳全天躺平养伤 + 零出门补齐装备 + 13:55 蹲退票潮', note: '严禁出门暴走/背重包/试侧平举！美团买药送扶他林或氟比洛芬凝胶贴膏 + 露得清挪威配方护手霜；前台收伯希和风盾 C26 XL 与防雾湿巾；京东次日达补齐 XL 码 304 焊接链冰爪、通用大雪托、OTG 防雾雪镜、极寒不冻路餐及 Sony α6700 换代机身+FZ100 备电。🔔 13:50–14:05 紧盯 12/19 V3040 免费退票潮！', tag: '🔴今日核心', tone: 'critical', critical: true, meta: '酒店收件：丽橙·轻雅酒店（沈阳火车站太原街店）前台' },
+            { id: 'rt-d10', code: '12/12 周六 · D10', name: '沈阳 DOMS 峰值洗浴排酸 + 收齐快递 + 装备 10 分钟调校', note: '签收 Thule 27L、XL 冰爪、大雪托、新机身并拧上 30/1.4 与 70-350G 验镜；顺丰寄回坏 A6000（先拔卡拆快装板）、旧 NP-FW50 双充与多余 200 片湿巾；去正规洗浴温和泡汤（膝盖不热不肿再泡、禁掰脖子）；晚间调校登山杖、雪地靴外科医生结锁跟、MH500 背长调 L 档！🔔 13:55 盯 12/20 V3040 退票潮。', tag: '🟢排酸收尾', tone: 'ok', critical: true, meta: '顺手买 12/13 早沈阳→长春高铁票' }
           ]
         },
         {
-          title: '阶段二：长白山脉 + 吉林高铁轻徒（12/13 – 12/17 · D11–D15）',
-          desc: '全包偏光近视套镜 + 大雪托 + 雪套满血实战，延吉干饭回血',
+          title: '🌲 阶段二：长春净月潭恢复 + 吉林雾凇平路 + 哈尔滨整备（12/13 – 12/15 · D11–D13）',
+          desc: '连续 3 天零陡台阶柔和雪路，检验全部新装备并让膝腿与肩袖彻底满血',
           items: [
-            { id: 'rt-d11', code: '12/13 周日 · D11', name: '【经典 C03】长白山北坡全栈道（7.5 km / +260 m）', note: '早查「长白山」官方小程序天池公告：开放则乘 ¥80 倒站越野车冲顶（流水发车不卡单人），随后完整纯徒长白瀑布、聚龙温泉、绿渊潭、谷底森林；宿二道白河。', tag: '🟡景交+纯徒', tone: 'warn', critical: false, meta: '淡季 08:30–15:00 入园 · 14:30 停售' },
-            { id: 'rt-d12', code: '12/14 周一 · D12', name: '【经典 C04】和龙老里克湖齐膝粉雪（7 km / +180 m）→ 延吉', note: '提前约二道白河→老里克湖→延吉拼车，行李放车上；全副穿戴 #11 雪套 + 新配 85mm 大雪托纯徒 7km 粉雪林海（无需买雪地摩托），傍晚抵延吉吃参鸡汤/烤肉！🔔 今日电话核实拉法山 12/16 冬季开园状态。', tag: '🔴深雪满配', tone: 'critical', critical: true },
-            { id: 'rt-d13', code: '12/15 周二 · D13', name: '延吉干饭大休整 / 长白山天池二刷机动日', note: '逛延吉水上早市、彻底洗换两套美利奴打底恢复腿力；若 12/13 天池因大风关闭，可乘 1.3h 高铁回长白山二刷北坡。', tag: '🟢回血机动', tone: 'ok', critical: false },
-            { id: 'rt-d14', code: '12/16 周三 · D14', name: '【经典 C10】蛟河拉法山高山雾凇（6.5 km / +420 m）→ 长春', note: '早高铁 1.5h 抵蛟河西站，穿 19 齿冰爪纯徒拉法山穿心洞+悬崖冰瀑，傍晚高铁 45 min 抵长春（如核实冬季线未开园则直接高铁抵长春休整）。', tag: '🟡核实开园', tone: 'warn', critical: false },
-            { id: 'rt-d15', code: '12/17 周四 · D15', name: '【经典 C09】长春净月潭蓝冰黑松林（9.5 km / +150 m）→ 牡丹江', note: '轻轨 3 号线直达净月潭，轻松节奏走 9.5km 精华半环线（勿盲走北侧无补给段），午后/傍晚高铁直赴牡丹江。🔔 提前锁好明日雪谷拼车与漠河 3 日拼车小团！', tag: '🟢舒缓高铁', tone: 'ok', critical: false }
+            { id: 'rt-d11', code: '12/13 周日 · D11', name: '沈阳早高铁 1.5h 抵长春 → 【C09】净月潭蓝冰黑松林（9.5 km / +150 m）', note: '轻轨 3 号线直达正门，买 ¥20 环潭观光车手环随时兜底！只走前半段精华（正门—坝西蓝冰—朝夕水岸—黑松林—净月雪世界），严禁硬走 18.5km 偏远后段；15:00 前乘观光车返正门。傍晚动车 40 min 赴吉林市入住。', tag: '🟢护膝恢复', tone: 'ok', critical: false, meta: '强制折返：15:00 前抵雪世界乘观光车', guideId: 'rb-c09' },
+            { id: 'rt-d12', code: '12/14 周一 · D12', name: '吉林市松花江雾凇平路漫步（零爬升）→ 午后高铁 1.5h 赴哈尔滨', note: '彻底跳过陡峭拉法山！清晨平路赏吉林松花江雾凇长廊 / 阿什哈达雾凇（查「吉林市行」当日雾凇晨报），无台阶零伤膝；午后从容高铁直达哈尔滨，住中央大街周边吃锅包肉回血。', tag: '🟢零爬升大片', tone: 'ok', critical: false, meta: '高回报平路过渡 · 零回头路', guideId: 'rb-jilin' },
+            { id: 'rt-d13', code: '12/15 周二 · D13', name: '哈尔滨城市休整 + 洗烘衣物 + 锁漠河拼车 + 打包航空托运', note: '用 Thule 27L 或 MUJI 13L 轻逛索菲亚教堂/防洪纪念塔；酒店洗烘美利奴与双软壳裤；敲定明日 16:00 漠河古莲机场接机及 3 天正规 4 人拼车小团；把 XL 新冰爪 + #13 登山杖装入 28 寸托运箱（严禁随身过安检）。', tag: '🟡飞前整备', tone: 'warn', critical: true, meta: '全锂电池与新相机/双镜 100% 随身登机' }
           ]
         },
         {
-          title: '阶段三：镜泊湖 + 羊草山雪乡盛期 + 冰雪大世界（12/18 – 12/22 · D16–D20）',
-          desc: '12 月下旬雪蘑菇巅峰厚度 + 完美撞上第 28 届哈尔滨冰雪大世界正式开园',
+          title: '❄️ 阶段三：南航直飞漠河 -38°C 极北错峰核心（12/16 – 12/19 · D14–D17）',
+          desc: '完美错开圣诞涨价潮，距千山已整整休满 6 天，满血迎接中国最北极寒大考',
           items: [
-            { id: 'rt-d16', code: '12/18 周五 · D16', name: '【经典 C08】镜泊湖吊水楼蓝冰瀑（6 km / +110 m）→ 雪谷', note: '上午纯徒百米蓝冰瀑与熔岩冰岸，午后包车/拼车转赴中国雪谷（东升林场）；与客栈确认次日 #19 28 寸行李箱直托雪乡，仅留 #12 MH500 38L 轻装；头灯 UT27 满充并 W+Y 锁键。', tag: '🟡轻徒转场', tone: 'warn', critical: false },
-            { id: 'rt-d17', code: '12/19 周六 · D17', name: '【进阶 A01 · 王牌】雪谷 → 羊草山 → 雪乡（15 km / +740 m）', note: '08:00 Start Cold 出发，上坡穿 #24 摇粒绒 + #25 硬壳全开 29cm 腋下拉链控汗，垭口深雪加穿 #11 雪套与 #10 冰爪；14:00 抵雪乡领箱拍红灯笼蓝调雪蘑菇！', tag: '🔴王牌穿越', tone: 'critical', critical: true, meta: '允许单人纯徒 · 沿主雪径绝不切野林' },
-            { id: 'rt-d18', code: '12/20 周日 · D18', name: '雪乡晨炊 → 官方直通车返哈尔滨（约 5.5 h）', note: '上午慢拍雪乡晨景休整双腿，中午乘正规景区直通车返哈尔滨中央大街入住，洗烘整备衣物、品老式锅包肉与俄餐。', tag: '🟢转场回血', tone: 'ok', critical: false },
-            { id: 'rt-d19', code: '12/21 周一 · D19', name: '哈尔滨休整 + 第 28 届冰雪大世界盛期打卡', note: '白天逛索菲亚教堂/防洪纪念塔并补足极寒路餐与暖贴，15:00 入园看蓝调与亮灯的第 28 届冰雪大世界（此时正值开园盛期！）。', tag: '🟢盛期亮点', tone: 'info', critical: false },
-            { id: 'rt-d20', code: '12/22 周二 · D20', name: '哈尔滨机动休整 → 登雪国列车卧铺北上漠河！', note: '首选 K7039（哈尔滨东 15:02 → 次日 08:05 漠河）或 K7041（哈尔滨 20:27 → 次日 13:45 漠河）软/硬卧！若中途省出 2–3 天且拼到伊春同路车，也可在此前插走五营+库尔滨。', tag: '🔴雪国列车', tone: 'critical', critical: true, meta: 'K7039 次 08:05 到站最省白天日照' }
+            { id: 'rt-d14', code: '12/16 周三 · D14', name: '✈️ 南航 CZ6267（哈尔滨太平 T2 14:05 → 漠河古莲 16:00）', note: '已出票 ¥550 含 20KG 免费托运！注意 13:25 截止办理值机且机上无餐，12:00 前到 T2 吃饱午饭再登机。16:00 落地后无缝接已约正规拼车，赴漠河县城或北红村适应 -35℃ 极寒、夜拍银河星空。', tag: '🔴已出票直飞', tone: 'critical', critical: true, meta: '值机柜台 A11–A20 · 13:25 截办 · 无机餐' },
+            { id: 'rt-d15', code: '12/17 周四 · D15', name: '【A03 · 极寒压轴】龙江第一湾 998 冰阶 + 乌苏里浅滩—卡伦雪林（10 km / +360 m）', note: '08:30 准时出发！戴护膝 + XL 304 焊接链冰爪 + 大雪托 + 雪套 + OTG 雪镜 + 羽绒闷子 + 内袋贴暖贴。登顶拍 30km Ω 冰河大弯 → 接驳乌苏里浅滩中国陆地最北点 → 穿卡伦小镇原始白桦雪林；严禁光手碰金属栏杆与踏入黑龙江界江冰面！傍晚转住北极村地暖民宿。', tag: '🔴极寒大考', tone: 'critical', critical: true, meta: '强制折返：14:45 结束林线 · 15:15 驶离红旗岭', guideId: 'rb-a03' },
+            { id: 'rt-d16', code: '12/18 周五 · D16', name: '【C01】北极村—神州北极广场—北极沙洲找北环线（8.5 km / +55 m 平路）', note: '09:30 出发避开黎明 -40℃ 谷底，全平路串联最北邮局、神州北极广场、吊桥入北极沙洲、金鸡之冠、138 界碑与最北哨所远眺，13:30 完赛进村吃铁锅炖回暖，傍晚拍蓝调与泼水成冰。🔔 今日务必在「长白山」官方小程序提前 7 天实名预约 12/25 北景区门票！', tag: '🟢平路找北+约票', tone: 'info', critical: true, meta: '强制折返：14:30 离开北极沙洲 · 提前7天约长白山', guideId: 'rb-c01' },
+            { id: 'rt-d17', code: '12/19 周六 · D17', name: '北极村慢逛 → 漠河站登雪国列车卧铺返哈尔滨', note: '上午慢拍北极村晨炊或白桦林，11:30 前出村（车程 1.5h）抵漠河站，乘已候补的 12/19 V3040（13:55→次日 06:28 哈尔滨东）或 V3042（15:58→次日 09:50 哈尔滨站）返哈！若未候补到 12/19，则多玩半日圣诞村/驯鹿园，乘已锁定保底的 12/20 13:55 V3040 返哈（次日顺延跳过镜泊湖即可无缝接轨 12/22 羊草山）。', tag: '🔴雪国卧铺', tone: 'critical', critical: true, meta: '上铺防燥热穿健身短袖睡 · 上车首分钟问车长补软卧' }
           ]
         },
         {
-          title: '阶段四：漠河 -38°C 极北收官 → 哈尔滨寄重装 → 轻装直飞太原（12/23 – 12/27 · D21–D25）',
-          desc: '提前锁定漠河正规 4 人拼车小团防单人凑车难，收官极寒重装备顺丰寄回上海',
+          title: '🧊 阶段四：冰雪大世界盛期 + 镜泊湖 + 羊草山雪乡巅峰期（12/20 – 12/23 · D18–D21）',
+          desc: '12 月下旬最厚雪蘑菇 + 第 28 届冰雪大世界刚开园最透亮盛期',
           items: [
-            { id: 'rt-d21', code: '12/23 周三 · D21', name: '抵漠河站 → 正规拼车赴北红村拍银河星空', note: '08:05（乘 K7039）出站无缝接已订好的漠河 3 天 2 晚正规拼车小团 → 逛白桦林/九曲十八弯适应 -38℃ 极寒 → 夜宿原生态北红村火炕。', tag: '🟢适应极寒', tone: 'ok', critical: false },
-            { id: 'rt-d22', code: '12/24 周四 · D22', name: '【进阶 A03】龙江第一湾 998 冰阶 + 乌苏里浅滩（10 km / +360 m）', note: '全套极寒防护就位（19 齿冰爪 + 雪套 + 大雪托 + 羽绒闷子），登顶俯瞰 Ω 冰湾，联穿中国最北点乌苏里浅滩与卡伦白桦雪林（走踩实主道，严禁下黑龙江界江冰面！）；傍晚转住北极村。', tag: '🔴极寒压轴', tone: 'critical', critical: true, meta: '严禁光手摸金属栏杆 · 14:45 强制出林' },
-            { id: 'rt-d23', code: '12/25 周五 · D23', name: '【经典 C01】北极村找北环线（6–8 km）→ 乘 K7042 返哈尔滨', note: '09:00–13:00 轻松纯徒最北邮局—神州北极广场—北极沙洲（13:00 前出村车程 1.5h 赴漠河站）→ 登乘 K7042（15:58 漠河 → 次日 09:50 哈尔滨站）软/硬卧返程！', tag: '🟡平路+返程', tone: 'warn', critical: true, meta: '备选 V3040（13:55→06:28 哈尔滨东）' },
-            { id: 'rt-d24', code: '12/26 周六 · D24', name: '哈尔滨收官休整 + 极寒重装备顺丰直寄回上海！', note: '09:50 抵哈尔滨站；把去山西用不上的极寒重装备（#10 冰爪、#11 雪套、#32 鹅绒裤、多余暖脚贴、重雪地靴等）在哈尔滨直接顺丰寄回上海家，立减 10 斤行李！', tag: '🟢减负神器', tone: 'info', critical: false },
-            { id: 'rt-d25', code: '12/27 周日 · D25', name: '哈尔滨太平机场 → 直飞山西太原武宿机场', note: '约 2.5 小时直飞太原，圆满结束东北 25 天极寒徒步大环线，满血轻装开启山西古建之旅！', tag: '🎉完美收官', tone: 'ok', critical: false }
+            { id: 'rt-d18', code: '12/20 周日 · D18', name: '晨抵哈尔滨休整洗烘 → 第 28 届哈尔滨冰雪大世界盛期打卡！', note: '上午酒店补觉洗烘衣服，15:00 入园拍蓝调与万灯齐亮！用城市单裤进园、随包带 #32 侧开拉链鹅绒裤 60 秒外穿抗 -25℃；新机身防抖 + 适马 30/1.4 拍冰雕夜景封神。', tag: '🌟盛期亮点', tone: 'info', critical: false, meta: '入室前 5 分钟室外用 #26 密封袋封严相机镜头' },
+            { id: 'rt-d19', code: '12/21 周一 · D19', name: '哈尔滨高铁 1.5h 抵牡丹江 → 【C08】镜泊湖蓝冰瀑（6 km / +110 m）→ 雪谷', note: '上午纯徒吊水楼百米幽蓝火山冰瀑、黑龙潭跳水与熔岩冰湖（⚠️火山口地下森林已冬闭勿去！），15:00 前出园拼车转赴中国雪谷（东升林场）入住；当晚办妥次日 28 寸大箱客栈直托雪乡（¥50/件），UT27 头灯满充并 W+Y 锁键。', tag: '🟡冰瀑转场', tone: 'warn', critical: false, meta: '强制折返：15:00 出镜泊湖北门 · 若 12/20 返哈则直赴雪谷', guideId: 'rb-c08' },
+            { id: 'rt-d20', code: '12/22 周二 · D20', name: '【A01 · 全程王牌】雪谷 → 羊草山（1235m）→ 雪乡 15 km 正穿（+740 m）', note: '08:00 轻装出发（大箱已托运直达雪乡）！戴护膝 + XL 304 焊接冰爪 + 雪套 + 大雪托；上坡 Start Cold 全开腋下拉链控汗，远避雪地摩托道；11:45 登顶 1235m 垭口立刻秒套 #31 波司登外披；14:00 缓坡下抵雪乡领箱，16:30 登棒槌山免费木栈道拍红灯笼雪蘑菇蓝调夜景！', tag: '🔴王牌穿越', tone: 'critical', critical: true, meta: '强制折返：12:30 未达 950m 原路退雪谷 · 14:00 必须离顶', guideId: 'rb-a01' },
+            { id: 'rt-d21', code: '12/23 周三 · D21', name: '雪乡晨炊拍雪蘑菇 → 经牡丹江/亚布力西高铁赴延吉干饭回血', note: '上午慢拍清晨无人雪韵大街，中午乘正规景区直通车赴牡丹江站/亚布力西站转高铁抵延吉（拒乘长途无保障野拼车）；晚上吃参鸡汤/延边烤肉彻底回血，洗换两套美利奴内层。', tag: '🟢转场干饭', tone: 'ok', critical: false, meta: '提前锁好明日延吉→老里克湖→二道白河顺风拼车' }
+          ]
+        },
+        {
+          title: '🏔️ 阶段五：老里克湖粉雪 + 长白山北坡 → 二道白河顺丰减负直飞太原（12/24 – 12/27 · D22–D25）',
+          desc: '全程柔和粉雪与 5A 栈道完美收官，顺丰甩掉 10 斤极寒重装，C1305 无缝直插龙嘉机场飞太原',
+          items: [
+            { id: 'rt-d22', code: '12/24 周四 · D22', name: '【C04】和龙老里克湖齐膝粉雪（7 km / +180 m）→ 二道白河泡温泉', note: '早乘预约拼车由延吉赴老里克湖（大箱放车上），穿 #11 雪套 + 大雪托纯徒 7km 原始冷杉雾凇走廊与高山湖心天然雪蘑菇（省下 ¥298 雪地摩托！）；14:00 从湖心折返，15:15 出园直抵二道白河镇（长白山站）泡真火山温泉！', tag: '🔴粉雪秘境', tone: 'critical', critical: true, meta: '强制折返：14:00 离湖心 · 15:15 出园上车', guideId: 'rb-c04' },
+            { id: 'rt-d23', code: '12/25 周五 · D23', name: '【C03】长白山北景区全栈道雪林线（7.5 km / +260 m）', note: '07:00 刷「长白山」小程序看天池主峰公告：开放则 08:30 先抢 ¥80 倒站车冲顶看冰封天池，随后依次纯徒聚龙 83℃ 沸泉群（穿冰爪防蒸汽暗冰）、68m 长白瀑布冰瀑、绿渊潭、3km 谷底森林原始红松雪林；14:40 必须从谷底森林折返赶 15:30 环保车出园！', tag: '🟡圣山收官', tone: 'warn', critical: true, meta: '强制折返：14:40 离谷底森林 · 15:30 末班环保车', guideId: 'rb-c03' },
+            { id: 'rt-d24', code: '12/26 周六 · D24', name: '长白山天池二刷机动 / 火山温泉收官 + 二道白河顺丰寄重装回上海！', note: '若 12/25 天池因大风未开今日可二刷；下午在二道白河顺丰把去山西用不上的极寒重装（XL 冰爪、#11 雪套、#32 鹅绒裤、大雪托、多余暖脚贴、重雪地靴可选）一键寄回上海家，立减 10 斤！', tag: '🟢减负 10 斤', tone: 'info', critical: true, meta: '预订明日 12/27 长春龙嘉 → 太原直飞航班' },
+            { id: 'rt-d25', code: '12/27 周日 · D25', name: '🚄 长白山站 C1305（2h12m 直达龙嘉站）→ ✈️ 直飞山西太原！', note: '高铁直插长春龙嘉国际机场地下航站楼零折腾，严守全锂电池与相机镜头随身登机红线，2.5 小时直飞太原武宿机场，圆满封神东北 25 天极寒大环线！', tag: '🎉圆满收官', tone: 'ok', critical: false, meta: '零回头路无缝转场山西古建之旅' }
           ]
         }
       ],
 
       supply: [
         {
-          title: '🚆 今晚 V3566 软卧火车上必做（12/07 16:48 发车）',
-          desc: '躺平养小腿的同时，把明天沈阳整备与 12/22 漠河软卧抢票全部提前锁死',
+          title: '✅ 已搞定 / 在途锁定项（截至 12/11 10:00 沈阳）',
+          desc: '前段采购与最核心大交通已全部稳稳落袋，无需再操心',
           items: [
-            { id: 'sp-0', code: '已锁定', name: '抢到今日 12/07 16:48 V3566 阿尔山 → 沈阳软卧', note: '已买妥出票，完美躲开海拉尔停班车、满归夜赌大巴与 12h 硬座，还白赚 1 天假期！', tag: '✅已搞定', tone: 'ok', critical: false },
-            { id: 'sp-1', code: '离店终检', name: '核对已带齐 #11 伯希和雪套、湿袜/打底、双杖、证件与充电器', note: '雪套直接塞进 MH500 前袋鼠兜不再进大箱，彻底杜绝再次忘在酒店！', tag: '🔴防遗漏', tone: 'critical', critical: true },
-            { id: 'sp-2', code: 'Apple预约', name: '「Apple 支持」App 锁定明天 12/08（周二）10:15 沈阳万象城', note: '注意是 8 日（周二）！备选中街大悦城 11:20。万象城电话 400-617-1274，明早可确认 17 PM 摄像头模组现货。', tag: '🔴立刻锁档', tone: 'critical', critical: true },
-            { id: 'sp-3', code: '沈阳住宿', name: '预订 12/08 沈阳带「自助洗烘机」的酒店（近地铁 1/2 号线）', note: '05:35 抵沈阳站，提前联系前台确认能否早入住或加半天钟点房补觉 2–3 小时。', tag: '回血刚需', tone: 'info', critical: false },
-            { id: 'sp-4', code: '京东直寄', name: '京东自营下单「挪客通用螺纹大号雪托 85mm ×4–6只」寄沈阳酒店', note: '提前 2 天送达沈阳酒店前台代收（即便 12/09 才送到，12/10 爬完千山经沈阳转凤城正好顺手拿走！）。', tag: '🔴解决陷杖', tone: 'critical', critical: true },
-            { id: 'sp-5', code: '12306预填', name: '预填 12/22 哈尔滨东→漠河 K7039（备选 K7041）软卧购票信息', note: '先在 12306「起售时间」查好哈尔滨东/哈尔滨站起售点，设好明天 12/08 开售前 3 分钟闹钟！', tag: '🔴抢票闹钟', tone: 'critical', critical: true }
+            { id: 'sp-done-1', code: '12/08 已修', name: 'Apple 沈阳万象城直营店官方保修解决 iPhone 17 PM 长焦黑点', note: '满血状态，保底主摄/夜景与极寒快拍无忧。', tag: '✅已搞定', tone: 'ok', critical: false },
+            { id: 'sp-done-2', code: '12/09 已购', name: 'MUJI 粗华夫格可单穿城市长袖 + MUJI 黑色 2WAY 单肩包（13L，¥120）', note: '已彻底解决东北城市进馆脱波司登单穿与日常逛街痛点。', tag: '✅已搞定', tone: 'ok', critical: false },
+            { id: 'sp-done-3', code: '12/09 已购', name: '伯希和【风盾 C26】加绒软壳裤 XL 漫暮黑（¥401.48，今日太原街派送）', note: '单号 3707492004304385，已抵中通沈阳太原街分部，今日到酒店前台；与 #23 SH500 实现双裤轮换。', tag: '✅今日送达', tone: 'ok', critical: false },
+            { id: 'sp-done-4', code: '12/09 已购', name: 'Thule 拓乐 Subterra 2 代 27L 蓝灰电脑双肩包（¥1,390，在途）', note: '单号 3707492004323455，完美解决 17 寸电脑与城市转场背负，不伤单侧斜方肌。', tag: '✅在途待收', tone: 'ok', critical: false },
+            { id: 'sp-done-5', code: '12/11 已锁票', name: '✈️ 南航 CZ6267（12/16 14:05 哈尔滨太平 T2 → 16:00 漠河古莲，¥550 含 20KG）', note: '大航司含托运稳拿底价，注意 13:25 截办值机且机上无餐。', tag: '✅已出票', tone: 'ok', critical: false },
+            { id: 'sp-done-6', code: '12/11 已购', name: '伯希和户外战术腰带 165033002（黑 3.8cm×115cm，¥45）+ FIT MOMENT 防雾湿巾 300 片（¥28.51）', note: '塑料自动翻盖夹扣根治千山提裤卡扣痛点；防雾湿巾今日 18:00 前送达，仅留 40–50 片随身、其余 2 盒寄回上海（仅擦近视框镜，禁擦相机/雪镜内片）。', tag: '✅今日送达', tone: 'ok', critical: false },
+            { id: 'sp-done-7', code: '自有自带', name: '京东京造 JZ0857 近视可戴可折叠偏光套镜（已随身）', note: '80% 晴天与林海徒步零起雾主力护眼方案。', tag: '✅已就位', tone: 'ok', critical: false },
+            { id: 'sp-done-8', code: '已保底+候补', name: '12/20 V3040 上铺保底 + 12/19 漠河→哈尔滨软卧候补 + 断冰爪售后换新寄家', note: '退路已锁死，坏冰爪已走店家换新直寄上海零损失。', tag: '✅已搞定', tone: 'ok', critical: false }
           ]
         },
         {
-          title: '🏙️ 明日 12/08（周二）沈阳 1 日超级整备清单',
-          desc: '一天之内把手机黑点、近视防雾、单裤污渍、雪托固定和小腿排酸全部归零',
+          title: '🔴 今日 12/11（周五）沈阳酒店躺平必办清单（尽量零出门）',
+          desc: '肩袖发炎 + 腿 DOMS 爬坡期，能美团/京东送上门的绝不自己出门暴走！',
           items: [
-            { id: 'sp-6', code: '10:15修机', name: 'Apple 沈阳万象城直营店检测/免费保修换 17 PM 后置摄像头模组', note: '仅走官方直营店（严禁野店拆机破 IP68 气密防水胶！）；若需订件 2–3 天，留单子 12/10 爬完千山回沈阳取机无缝衔接！', tag: '🔴保修直营', tone: 'critical', critical: true },
-            { id: 'sp-7', code: '12306开抢', name: '卡点秒抢 12/22 哈尔滨→漠河 K7039 / K7041 软卧！', note: '开售 1 秒若无票，立刻同时提交两趟车「软卧」候补 + 顺手买张硬卧占坑兜底（15 天前最早排队候补兑现率极高）。', tag: '🔴今日开售', tone: 'critical', critical: true },
-            { id: 'sp-8', code: '沈阳迪卡侬', name: '去沈阳迪卡侬补购「第 2 条防风软壳徒步裤 + DWR 喷雾」', note: '推荐：浑南天惠广场店（浑南西路 5 号 2F）或铁西建设中路店（建设中路 52 号）；彻底告别单条 SH500 脏了不敢洗的窘境！', tag: '🔴双裤轮换', tone: 'critical', critical: true },
-            { id: 'sp-9', code: '防雾+胶带', name: '买「近视镜防雾喷雾/蔡司防雾湿巾」+ 1 卷「电工胶带」', note: '防雾喷雾专给 20% 狂风天叠戴雪镜时涂近视框镜（晴天直接戴京东京造全包偏光套镜，绝不首次试隐形）；电工胶带用于雪托螺纹防反转脱落。', tag: '防雾防丢', tone: 'warn', critical: false },
-            { id: 'sp-10', code: '彻底洗烘', name: '酒店洗烘 #23 SH500 软壳裤去污 + 洗净美利奴内层/羊毛袜', note: 'SH500 支持 30℃ 轻柔机洗 + ≤60℃ 低温烘干（洗完喷 DWR）；美利奴打底 #21/#22/#01/#02 和羊毛袜 #09 严禁烘干，毛巾吸水后平铺阴干！', tag: '洗护红线', tone: 'warn', critical: false },
-            { id: 'sp-11', code: '小腿修复', name: '温水泡脚/淋浴冲小腿 15min + 靠墙拉伸 + 西塔烤肉补蛋白', note: '多喝 500–800 mL 温水与电解质，为明天千山 920m 大爬升蓄满双腿状态！', tag: '状态回血', tone: 'ok', critical: false }
+            { id: 'sp-1', code: '美团30m达', name: '美团买药：氟比洛芬凝胶贴膏（得百安/泽普思）或扶他林 + 露得清挪威配方护手霜（无香 56g）', note: '理肤泉仅全球购直接弃选！露得清挪威配方（或适乐肤修护手霜）国内现货、成膜快不油屏；药膏专治肩袖侧平举痛与膝周劳损（贴药处不同时叠暖贴）。', tag: '🔴立刻下单', tone: 'critical', critical: true },
+            { id: 'sp-2', code: '🔔13:50闹钟', name: '13:50–14:05 蹲守 12/19 V3040 发车前 8 天免费退票潮！', note: '13:55 为免费退票截止点，核对软卧候补同时手动刷两眼 V3040/V3042 软卧及硬卧下铺，刷到直接免费改签。', tag: '🔴今日13:55', tone: 'critical', critical: true },
+            { id: 'sp-3', code: '京东次日达', name: '补买升级版冰爪：XL 码 304 不锈钢/锰钢「全焊接链条」款（严禁再买 201 细链！）', note: '你的 Merrell 靴是 45 码厚外底（外围≈46–47 码），务必选 XL 码防过紧拉断链环！搜「304 焊接链条 冰爪 XL」或 Snowline Chainsen Pro，或明日体能恢复后去沈阳迪卡侬买 SH500/SH900（避开平地 SH100）。', tag: '🔴刚需保命', tone: 'critical', critical: true },
+            { id: 'sp-4', code: '京东次日达', name: '补买：通用登山杖大雪托 + OTG 大框防雾雪镜 + 厚缓震鞋垫 + 电工胶带', note: '别搜“挪客雪托”，直接搜「登山杖 大雪托 通用」（或迪卡侬货号 8503857 阻陷板）；雪镜选支持套戴近视框镜的 OTG 款（装软袋进顶包永不外挂）；鞋垫同时锁后跟+护膝。', tag: '🔴补齐缺口', tone: 'critical', critical: true },
+            { id: 'sp-5', code: '相机换代', name: '拍板并下单 Sony α6700 单机 + 1 颗 Type-C 直充 NP-FZ100 备电', note: '五轴机身防抖直接救活适马 30/1.4，AI 对焦释放 70-350G，FZ100 大电池容量 ×2.2 倍 + USB-C 直连酷态科 PB200！京东自营次日达太原街酒店（看国补）或明日状态好后带两支镜头去沈阳官方授权店现场试镜验国行（避开全画幅与无 EVF 的 ZV-E10）。', tag: '🔴换代升级', tone: 'critical', critical: true },
+            { id: 'sp-6', code: '极寒路餐', name: '凑齐零下 35℃ 不冻硬路餐（沙琪玛、威化、每日坚果、低水猪肉脯、士力架、电解质粉）', note: '彻底拉黑普通软面包、卤蛋、火腿肠、玻璃罐酱！想吃花生酱搜「四季宝/森宝 挤挤装便携袋」；电解质冲剂（宝矿力/外星人粉）冲进 FFX-901 热水防抽筋。', tag: '不崩牙供能', tone: 'warn', critical: false }
           ]
         },
         {
-          title: '📞 中后段 48h 核验与抢票节点（绝不重演停运/闭园坑！）',
-          desc: '把原路书最容易踩雷的 5 个外部依赖全部前置 48 小时电话锁定',
+          title: '📦 明日 12/12 沈阳收尾 & 后程关键预约节点',
+          desc: '清掉一切多余负重，把后半程外部依赖全部提前锁死',
           items: [
-            { id: 'sp-12', code: '12/10核验', name: '致电桓仁五女山（024-48196666）核实 12/12 冬季开放状态', note: '11 月下旬曾发临时闭园通知；若闭园果断跳过，12/12 直接沈阳北坐沈白高铁 1h53m 直抵长白山！', tag: '🔴防闭园', tone: 'critical', critical: true },
-            { id: 'sp-13', code: '12/11开抢', name: '卡点抢 12/25 漠河 → 哈尔滨 K7042（15:58→09:50）软卧', note: '备选 V3040（13:55→06:28 哈尔滨东）；同样先预填、开售秒抢 + 双车次候补。', tag: '🔴返程软卧', tone: 'critical', critical: true },
-            { id: 'sp-14', code: '12/14核验', name: '提前 48h 核实蛟河拉法山冬季登山线 12/16 开园状态', note: '同时确认 12/14 二道白河→老里克湖→延吉拼车，避免单人临时抓瞎。', tag: '防扑空', tone: 'warn', critical: false },
-            { id: 'sp-15', code: '12/17约车', name: '提前敲定雪谷直通车 + 漠河 3 天 2 晚正规 4 人拼车小团', note: '漠河景点分散超 160km 无公交，提前订好正规拼车（人均 ¥400–600/3天），绝不到景区门口再凑人！', tag: '🔴防白狼峰坑', tone: 'critical', critical: true },
-            { id: 'sp-16', code: '12/26减负', name: '哈尔滨顺丰把极寒重装备寄回上海 → 预订 12/27 哈尔滨→太原机票', note: '寄走冰爪、雪套、加厚鹅绒裤、多余暖贴和重靴，只带轻冬徒步装与摄影器材飞太原，爽度翻倍！', tag: '轻装进晋', tone: 'info', critical: false }
+            { id: 'sp-7', code: '12/12 顺丰', name: '在沈阳酒店顺丰寄回上海：坏 A6000 残机 + 旧 NP-FW50 双充套装 + 多余 200 片湿巾', note: '寄前确认：① 坏 A6000 已拔出 SD 卡；② 已拆下底部黑色 PGYTECH 阿卡快装板留给新机用！', tag: '🔴减负防误寄', tone: 'critical', critical: true },
+            { id: 'sp-8', code: '12/12 13:55', name: '再蹲一波 12/20 V3040 发车前 8 天退票潮 + 订 12/13 沈阳→长春高铁', note: '若 12/19 仍未兑现，盯紧 12/20 软卧/下铺改签窗口；顺手买明早沈阳站→长春高铁。', tag: '交通衔接', tone: 'warn', critical: false },
+            { id: 'sp-9', code: '12/15 锁车', name: '哈尔滨敲定 12/16 漠河古莲接机 + 漠河 3 天 2 晚正规 4 人拼车小团', note: '漠河龙江第一湾距县城 160km 无公交，提前敲定正规拼车（人均 ¥400–600/3天），绝不到门口凑人。', tag: '🔴防白狼峰坑', tone: 'critical', critical: true },
+            { id: 'sp-10', code: '12/18 约票', name: '提前 7 天在「长白山」官方小程序实名预约 12/25 北景区门票', note: '旺季分时实名预约，同时在 12/23 前锁好 12/24 延吉→老里克湖→二道白河拼车。', tag: '🔴提前7天', tone: 'critical', critical: true },
+            { id: 'sp-11', code: '12/26 减负', name: '二道白河顺丰将极寒重装寄回上海 → 订 12/27 龙嘉→太原机票 + C1305 动车票', note: '寄走 XL 冰爪、雪套、鹅绒裤、大雪托与多余暖脚贴，次日 2h12m 直达龙嘉机场轻装飞太原！', tag: '轻装进晋', tone: 'info', critical: false }
           ]
         }
       ],
 
       daily: [
         {
-          title: '🌅 每日出门前 90 秒红线自检（阿尔山复盘升级版 · 室内完成）',
-          desc: '每一条都是阿尔山实战交过学费的硬纪律，出门前逐项打钩（支持每日一键重置）',
+          title: '🔧 沈阳酒店 10 分钟一次性装备调校（12/12 晚完成，根治千山全部坑！）',
+          desc: '只需在出发前调校一次，整个后半程 15 天告别缩杆、磨脚、压肩与扣具卡死',
           items: [
-            { id: 'dy-1', code: '雪套绑定', name: '确认 #11 伯希和雪套已套脚或挂在 MH500 前网兜！', note: '叠穿铁律：SH500 裤脚必须罩在雪地靴帮外并把金属防雪钩挂靴前 D 环（严禁塞进靴筒！）；雪套套在最外层（连羽绒裤脚一起包住防冰爪刮破），调节扣朝外侧！', tag: '🔴阿尔山教训', tone: 'critical', critical: true },
-            { id: 'dy-2', code: '外锁冷压', name: '#13 挪客登山杖：室外冷透调外锁 + 垂直猛压 3 次 + 查大雪托！', note: '室内外 50℃ 温差会导致外锁变松缩杆！必须先完全掰开扳手 → 顺拧螺丝 1/4–1/2 圈 → 扣紧至需掌力压平；确认 85mm 大雪托拧死并缠电工胶带限位；严禁拉超 STOP 线！', tag: '🔴防缩杆陷雪', tone: 'critical', critical: true },
-            { id: 'dy-3', code: '护眼分工', name: '晴天 80% 戴「近视镜 + 京东京造全包偏光套镜」，狂风才换雪镜！', note: '偏光套镜遮光强于白框银片且开放通风零起雾（-30℃ 室外勿反复硬折铰链）；遇狂风吹雪换 #07 雪镜前，温暖室内给近视框镜双面涂防雾剂，头套/头巾绝不塞进雪镜海绵下方，露鼻向下呼气！', tag: '🔴治框镜起雾', tone: 'critical', critical: true },
-            { id: 'dy-4', code: '足部预热', name: '出门前 5–10 分钟室内贴好 #36 小林暖脚贴（贴羊毛袜外）', note: '充分吸氧发温后再穿进 Merrell 防水靴；严禁直贴皮肤防低温烫伤，单次只穿 1 双厚羊毛袜切勿叠穿挤脚。', tag: '防缺氧熄火', tone: 'critical', critical: true },
-            { id: 'dy-5', code: 'Start Cold', name: '起步保持“微冷”，严禁黑冰 #03 闷在硬壳 #25 内爬坡！', note: '爬坡穿美利奴 + 摇粒绒 #24 + 硬壳全开 29cm 腋下拉链；严守踩实主雪径，不单人切入齐膝无人野雪破雪消耗 3 倍体能。', tag: '🔴防爆汗失温', tone: 'critical', critical: true },
-            { id: 'dy-6', code: '热饮与双镜', name: 'FFX-901 预热 1 分钟满灌 95℃ 滚水 + 相机/手机暖贴就位', note: 'A6000+30/1.4 挂右肩带甲壳虫 V2，iPhone 17 PM+隔布暖贴+2 块备电进左肩带 JJC 包，70-350G 缩 70mm 锁死 ZOOM LOCK；停步第 1 分钟即外披波司登喝 2 口热水。', tag: '补温出片', tone: 'info', critical: false }
+            { id: 'dy-fix-1', code: '背包背长L', name: '把 #12 MH500 38L 背板高度滑扣调到 L 档（适配 180 cm）+ 腰带 D 环拴细绳拉环', note: '千山肩袖发炎头号元凶就是背长过短+腰带没吃力！以后每次先扣腰带压实胯骨（承重 70%）再拉肩带；放松腰带必须把黑 D 环掰起 90° 再拉长，卸包前趁手热顺手先放长 15cm！', tag: '🔴治肩袖痛', tone: 'critical', critical: true },
+            { id: 'dy-fix-2', code: '登山杖大检', name: '#13 挪客登山杖三节全抽干 + 酒精擦管身去油 + 拧紧外锁垂直猛压 5 次！', note: '两根杖 4 个外锁全检：掰开扳手顺拧螺丝，扣合须用掌根明显发力；立酒店地毯上压 40+ kg 半身重量猛压 5 次不得回缩 1mm（若仍下滑果断在沈阳迪卡侬换新杖）；装上新大雪托并在螺纹下沿缠 2 圈电工胶带限位！', tag: '🔴治缩杆陷杖', tone: 'critical', critical: true },
+            { id: 'dy-fix-3', code: '靴子锁跟结', name: '#08 Merrell 45 码雪地靴重系「外科医生结 + 金属挂钩反绕」+ 垫厚缓震鞋垫', note: '脚跟磕实后杯 → 脚背转脚踝的第一对挂钩下方那对孔交叉绕「两圈」（外科医生结）锁死张力 → 上方挂钩改为从上往下反绕交叉！彻底根治脚后跟上下滑动与下坡伤膝！', tag: '🔴治后跟打滑', tone: 'critical', critical: true },
+            { id: 'dy-fix-4', code: '裤带替换', name: '给 #23 SH500 换上新购的伯希和自动翻盖快拆战术腰带（165033002）', note: '彻底淘汰原装反人类扁塑料勾扣，戴手套单手掀盖 1 秒松开，再也不会寒风里双手扯裤腰！', tag: '单手快拆', tone: 'ok', critical: false }
           ]
         },
         {
-          title: '🚗 上暖车 & 进温暖室内前（🔴 防雪化结冰 + 全电子防冷凝铁律）',
-          desc: '从 -35℃ 进 +22℃ 暖车/暖气房的头 5 分钟最毁装备与主板',
+          title: '🌅 每日徒步出门前 90 秒红线自检（阿尔山 + 千山双战终极版）',
+          desc: '支持点击右上角「重置今日SOP」每天清零打卡',
           items: [
-            { id: 'dy-7', code: '上车拍雪', name: '进暖车前戴手套彻底拍净鞋帮、靴舌、裤脚上的干雪！', note: '彻底杜绝阿尔山血泪重演：绝不带着积雪进暖车融化渗进袜口，否则再下车秒结硬冰壳！', tag: '🔴防鞋帮结冰', tone: 'critical', critical: true },
-            { id: 'dy-8', code: '室外密封', name: '入室前 5–10 分钟，在室外将相机、双镜与冷透的手机全装 #26 密封袋！', note: '排空气捏死滑链（70-350G 套双层大号袋）；冷透的 iPhone 17 PM 同样密封回温，严防镜头模组内部起雾结露！', tag: '🔴防烧主板/起雾', tone: 'critical', critical: true },
-            { id: 'dy-9', code: '静置回温', name: '入室静置 1–2 小时（70-350G 至少 2 小时）完全不冰凉再开袋', note: '水汽只凝结在密封袋外表面，切忌心急提前开袋导片或插电充电。', tag: '🔴耐心回温', tone: 'critical', critical: true },
-            { id: 'dy-10', code: '晚间养护', name: '靴塞干纸阴干（禁烤）+ 登山杖抽三节擦干内管 + 小腿拉伸补水', note: '登山杖不擦干内管次日极易管内结冰打滑或冻死；FFX-901 拆硅胶环晾干；每晚靠墙弓步拉伸小腿 + 额外补水 500 mL（吃肌酸日必补水防抽筋）。', tag: '护装备护腿', tone: 'ok', critical: false }
+            { id: 'dy-1', code: '时间红线', name: '凡 ≥5 km 或有爬升山线：08:30 前进山门，14:30 强制离开顶峰！', note: '东北 12 月 16:00–16:15 日落、16:40 全黑，严守早进早出彻底告别千山摸黑下坡！头灯 UT27 满充锁键随身。', tag: '🔴防摸黑', tone: 'critical', critical: true },
+            { id: 'dy-2', code: '相机零悬空', name: '卸包、穿脱衣、提裤子、钻窄岩前，必须先手取相机装入 #30 P7 包或放平！', note: '千山 A6000 血泪教训：严禁挂在肩上/背包肩带快挂上弯腰提裤或甩包！挂回 #40 甲壳虫 V2 必听咔哒声 + 锁保险 + 加细防丢绳二次绑肩带环。', tag: '🔴血泪铁律', tone: 'critical', critical: true },
+            { id: 'dy-3', code: '光学绝不外挂', name: '新 OTG 雪镜、套镜、头灯、备电 100% 装进顶包/主仓，绝不用镜盒挂钩外挂！', note: '千山 COPOZZ 丢镜教训：低温下廉价织带耳扣一碰岩壁即脆断，包外侧只挂登山杖（带捆扎带+S扣双保险）。', tag: '🔴防丢镜', tone: 'critical', critical: true },
+            { id: 'dy-4', code: '雪套+护膝', name: '确认 #11 雪套在包前网兜、护膝就位、XL 304 冰爪压底（干石阶提前脱爪）', note: '裤脚罩靴帮外挂金属防雪钩 → 雪套罩最外层（调节扣朝外防冰爪勾绊）；遇连续裸露干花岗岩/水泥阶提前脱冰爪防断链。', tag: '🔴护腿护爪', tone: 'critical', critical: true },
+            { id: 'dy-5', code: '护眼80/20', name: '80% 晴天戴「近视镜 + 京造 JZ0857 套镜」；20% 狂风换涂了防雾湿巾的框镜 + OTG 雪镜', note: 'FIT MOMENT 防雾湿巾在温暖室内仅擦近视框镜，禁擦相机镜头与雪镜内片；面罩绝不塞进雪镜海绵下方。', tag: '零起雾', tone: 'info', critical: false },
+            { id: 'dy-6', code: '暖贴封闭用', name: '暖贴只放封闭保暖层内（#36 暖脚贴出门前 10m 室内贴袜外；#27 贴内衣/塞 JJC 包隔布）', note: '外露冷风中风冷散热＞产热会熄火；鼓包属正常气压/热胀，勿扎破勿死压。士力架/挤挤花生酱揣贴身内袋防冻硬！', tag: '🔴物理铁律', tone: 'critical', critical: true }
+          ]
+        },
+        {
+          title: '🚗 上暖车 & 进温暖室内前（防鞋帮结冰 + 新相机/手机防冷凝）',
+          desc: '从 -35℃ 进 +22℃ 暖车/民宿的头 5 分钟最毁新机身与镜组',
+          items: [
+            { id: 'dy-7', code: '上车拍雪', name: '进暖车前戴手套彻底拍净靴帮、靴舌、裤脚上的干雪！', note: '绝不带积雪进暖车融化渗袜，防下车秒结硬冰壳。', tag: '🔴防湿袜结冰', tone: 'critical', critical: true },
+            { id: 'dy-8', code: '室外密封', name: '入室前 5–10 分钟，在室外将新 A6700、双镜、冷透的 17 PM 全封入 #26 滑链密封袋！', note: '排空气捏死滑链（70-350G 套双层大号袋），入室静置 1–2 小时完全不冰手再开袋导片充电。', tag: '🔴保护新机身', tone: 'critical', critical: true },
+            { id: 'dy-9', code: '晚间养护', name: '靴塞干纸室温阴干（禁烤）+ 登山杖抽三节擦干内管 + 拉伸补水', note: '服肌酸日额外补水 500–800 mL + 电解质；肩颈热敷、膝周不热不肿才温水泡脚。', tag: '长效养护', tone: 'ok', critical: false }
           ]
         }
       ],
 
       pack: [
         {
-          title: '🎯 MH500 38L 升级分仓（整合偏光套镜、雪套常驻位与防雾耗材）',
-          desc: '左右配平、15 秒外披波司登、30 秒快换 70-350G、雪套永不离包',
+          title: '🎯 双模背负分仓（山地 #12 MH500 38L vs 城市 Thule 27L / MUJI 13L）',
+          desc: '把全部新购与升级装备归位，实现肩零压痛、15 秒外披波司登、零外挂丢件',
           items: [
-            { id: 'pk-1', code: '右肩带', name: '#40 PGYTECH 甲壳虫 V2 → 挂 A6000 + #33 适马 30/1.4', note: '仅 ~610 g 短筒不晃；每半天摸一次快装板防松螺丝防低温微松。', tag: '⚡秒拍位', tone: 'critical', critical: true },
-            { id: 'pk-2', code: '左肩带', name: '#39 JJC 手机包 → iPhone 17 PM + 隔布暖贴 ×1 + 2 颗 NP-FW50', note: '顶部防滑扣勾死织带环；暖贴与手机背板必须隔一层薄绒布/纸巾！', tag: '⚡保温快取', tone: 'critical', critical: true },
-            { id: 'pk-3', code: '主仓最顶', name: '#31 波司登过膝羽绒服（虚叠置顶）+ #30 P7 包内装 70-350G', note: '停步 15 秒一把拽出波司登外披；70-350G 贴大拉链放置，缩至 70mm 锁死 ZOOM LOCK！', tag: '⚡15秒秒取', tone: 'critical', critical: true },
-            { id: 'pk-4', code: '主仓中底', name: '#32 鹅绒裤 + #16 PB200 裹绒贴背 + #10 19齿冰爪压底 + 护膝×2', note: '冰爪装硬收纳袋压底防刺破羽绒；高下坡日（千山/凤凰山/龙江第一湾）把护膝拿出来戴上！', tag: '重心与防刺', tone: 'info', critical: false },
-            { id: 'pk-5', code: '顶包外袋', name: '京东京造全包偏光套镜 + #07 雪镜盒 + 防雾剂 + 电工胶带 + UT27(锁键)', note: '顺手放飞狮 AAA 锂铁备电、#38 备用干头巾、#26 密封袋(大×2中×2)、急救毯、唇膏浴帽。', tag: '🔴高频急救区', tone: 'critical', critical: true },
-            { id: 'pk-6', code: '前袋鼠兜', name: '#11 伯希和雪套（常驻！）+ #35 酸柠绿防雨罩 + 暂脱硬壳/黑冰', note: '雪套从此常驻前网兜不回行李箱，只要背包出门就绝不会忘！', tag: '🔴永不遗忘', tone: 'critical', critical: true },
-            { id: 'pk-7', code: '左右侧/腰带', name: '左 #14 FFX-901(压缩带套死) · 右 #13 双杖(大雪托+扎带) · 腰带不冻路餐', note: '腰带袋放牛肉干、坚果、掰块黑巧、软能量胶，边走边补防低血糖。', tag: '供能稳挂', tone: 'ok', critical: false }
+            { id: 'pk-1', code: '右肩带', name: '#40 甲壳虫 V2 挂新 A6700 + #33 适马 30/1.4（务必加细防丢绳二次绑肩带！）', note: '每半天摸一次阿卡板螺丝防冷缩微松；凡卸包/提裤/穿衣/钻窄岩必须先摘机进 #30 P7 包！', tag: '⚡秒拍+双保险', tone: 'critical', critical: true },
+            { id: 'pk-2', code: '左肩带', name: '#39 JJC 手机包 → iPhone 17 PM + 隔布 #27 暖贴 + 备电 NP-FZ100', note: '顶部防滑扣勾死织带环；暖贴用纸巾/薄绒布隔开手机背板，靠封闭袋体蓄热防关机。', tag: '⚡防冻关机', tone: 'critical', critical: true },
+            { id: 'pk-3', code: '主仓最顶', name: '#31 波司登过膝鹅绒服（虚叠置顶）+ #30 P7 包内装 70-350G（锁死 ZOOM LOCK）', note: '停步第 1 分钟一把拽出波司登外披；卸包前先掰腰带 D 环 90° 放长 15 cm。', tag: '⚡15秒秒取', tone: 'critical', critical: true },
+            { id: 'pk-4', code: '主仓中底', name: '#32 鹅绒裤 + #16 PB200 裹绒贴背 + 新 XL 304 焊接冰爪压底 + 护膝×2', note: '冰爪装硬收纳袋压底防刺羽绒；所有下坡/冰阶日务必提前戴上护膝。', tag: '重心与防刺', tone: 'info', critical: false },
+            { id: 'pk-5', code: '顶包内袋', name: '京造 JZ0857 套镜 + 新 OTG 防雾雪镜（软袋！）+ 防雾湿巾(40片) + 电工胶带 + UT27(锁键)', note: '严禁外挂镜盒！同步放飞狮 AAA 备电、#38 备用干头巾、#26 密封袋、急救毯、露得清护手霜、唇膏。', tag: '🔴绝不外挂', tone: 'critical', critical: true },
+            { id: 'pk-6', code: '前网兜/侧腰', name: '前网兜常驻 #11 雪套 + #35 防雨罩 · 左 #14 FFX-901(冲电解质) · 右 #13 双杖(大雪托+胶带)', note: '腰带袋放沙琪玛/威化/每日坚果/猪肉脯；士力架与挤挤花生酱揣贴身抓绒内袋防冻硬！', tag: '🔴供能防遗忘', tone: 'critical', critical: true },
+            { id: 'pk-7', code: '城市双包', name: '转场背 Thule Subterra 2 27L（装 17 寸电脑+相机）；日常逛城背 MUJI 13L 2WAY 单肩包', note: '城市日穿 MUJI 华夫格 + 波司登（自带内置背带）+ 单穿风盾 C26/SH500 软壳裤（不穿打底裤）+ Merrell 靴；去冰雪大世界往包里塞压缩后的 #32 鹅绒裤。', tag: '城市满血', tone: 'ok', critical: false }
           ]
         },
         {
-          title: '✈️ 12/26–27 哈尔滨 → 太原减负分装（顺丰寄家 vs 随身登机 vs 托运）',
-          desc: '结束东北极寒后把 10 斤极寒专装顺丰寄回上海，轻装飞太原并严守民航红线',
+          title: '✈️ 两次民航红线（12/16 CZ6267 飞漠河 & 12/27 龙嘉飞太原减负）',
+          desc: '12/26 在二道白河顺丰甩掉 10 斤极寒专装，轻装无缝飞太原',
           items: [
-            { id: 'tf-1', code: '顺丰寄上海', name: '#10 冰爪 + #11 雪套 + #32 鹅绒裤 + 剩余暖脚贴 + #08 重雪地靴(可选)', note: '12/26 回哈尔滨直接顺丰标快寄回上海家，山西古建行程行李立刻轻一半！', tag: '减负 10 斤', tone: 'info', critical: false },
-            { id: 'tf-2', code: '🔴禁托运', name: '全部锂电池随身登机：#16 PB200、#17 NP-FW50×3、#15 UT27、#37 飞狮AAA', note: '含一次性金属锂铁电池及相机镜头（A6000、30/1.4、70-350G）、iPhone 17 PM 全部随身过安检！', tag: '🔴民航红线', tone: 'critical', critical: true },
-            { id: 'tf-3', code: '🔴必托运', name: '#13 挪客登山杖（若带去山西）+ 超 100 mL 洗漱液四重防漏封口', note: '若带登山杖去山西爬山务必托运；洗漱液遵循“挤气 + 双层保鲜膜封口 + 胶带缠盖 + 双层密封袋”防漏。', tag: '🔴民航红线', tone: 'critical', critical: true },
-            { id: 'tf-4', code: '随身留晋', name: '两套美利奴打底 + 摇粒绒/黑冰 + 双软壳裤 + 硬壳/波司登 + 运动鞋/洞洞鞋', note: '山西 12 月底 -10℃~3℃ 干冷有风，留这套轻冬叠穿刚好无缝适配！', tag: '晋冬刚好', tone: 'ok', critical: false }
+            { id: 'tf-1', code: '12/16 必托运', name: '飞漠河（CZ6267 含 20KG 托运）：XL 冰爪 + #13 登山杖 + 超 100mL 洗漱液进 28 寸托运箱', note: '金属冰爪与带钨钢尖登山杖严禁随身登机；液体四重防漏封口。', tag: '🔴民航红线', tone: 'critical', critical: true },
+            { id: 'tf-2', code: '🔴全程禁托运', name: '所有锂电池与相机镜头 100% 随身登机：PB200、NP-FZ100、UT27、飞狮 AAA、A6700 与双镜', note: '含一次性金属锂铁电池（飞狮 AAA）也必须随身携带过安检，严禁放 28 寸托运箱！', tag: '🔴民航红线', tone: 'critical', critical: true },
+            { id: 'tf-3', code: '12/26 寄上海', name: '二道白河顺丰寄回上海：XL 冰爪 + #11 雪套 + #32 鹅绒裤 + 大雪托 + 多余暖脚贴 + 重靴(可选)', note: '东北极寒一结束立刻寄家，次日乘 C1305（2h12m）直达龙嘉机场轻装飞太原！', tag: '立减 10 斤', tone: 'info', critical: false },
+            { id: 'tf-4', code: '留晋轻冬装', name: '留山西：两套美利奴打底 + MUJI 华夫格 + 摇粒绒/黑冰 + 风盾 C26/SH500 + 硬壳/波司登 + Thule 27L', note: '山西 12 月底 -10℃~3℃ 干冷有风，这套轻冬组合刚好爽穿。', tag: '晋冬刚好', tone: 'ok', critical: false }
           ]
         }
       ]
     };
 
+    const ROADBOOK_GUIDES = [
+      {
+        id: 'rb-c09',
+        shortLabel: '12/13 净月潭',
+        day: '12/13 周日 · D11',
+        code: 'C09 · 护膝恢复首战',
+        title: '长春净月潭国家森林公园（蓝冰 + 瓦萨黑松林半环线）',
+        subtitle: '轻轨 3 号线直达的亚洲最大人工黑松林雪道 · 检验新装备与膝腿恢复的零压力首站',
+        metrics: [
+          ['徒步里程', '9.5 km（精华半环）'],
+          ['累计爬升', '+150 m（极平缓）'],
+          ['预计耗时', '3.0–3.5 h'],
+          ['气温 / 膝盖负荷', '-12°C ~ -22°C · 🟢 极低']
+        ],
+        cutoff: '⏰ 强制折返红线：15:00 前抵达净月雪世界 / 滑雪场站点，凭 ¥20 观光车手环乘暖气车返正门轻轨站（切勿盲走 18.5 km 偏远北段！）。',
+        rules: '冬季 06:00–19:00 开放（建议 09:00–15:00 徒步）；大门票 ¥30 + 环潭观光车不限次手环 ¥20（随时上车零撤退成本）。100% 合规 5A，严禁私自踏入未开放水库中心冰面。',
+        gearTip: '首次实战检验：调至 L 档的 MH500 背负 + 外科医生结靴带 + 新 XL 冰爪 + 新相机。大坝西段开阔风大，提前拉起 #38 头巾护颧骨，晴天直接戴近视镜 + JZ0857 套镜零起雾。',
+        transit: '沈阳北/沈阳站早高铁 1.5h 抵长春站 → 轻轨 3 号线直达「净月潭公园站」步行 3 分钟到正门；傍晚长春站动车 40 min 赴吉林市入住。',
+        foodStay: '长春推荐老昌春饼、元盛居铜锅涮肉、雪衣豆沙；若当晚转吉林市，住吉林站或松江中路沿线方便明早看雾凇。',
+        steps: [
+          ['09:15', '<strong>0.0 km · 净月潭正门（女神广场）</strong>：购 ¥30 门票 + ¥20 观光车手环，轻装热身起步。'],
+          ['09:50', '<strong>2.0 km · 水库大坝西（蒂芙尼蓝冰带）</strong>：上午顺光拍高透明度天然蓝冰砌块与冰湖。'],
+          ['10:40', '<strong>4.2 km · 朝夕水岸 &amp; 森林浴场</strong>：步入厚雪樟子松林，避风静音极度治愈。'],
+          ['11:45', '<strong>6.8 km · 黑松林深处（瓦萨越野雪林 · 325m）</strong>：颜值天花板段，午间阳光穿透黑松极易拍丁达尔光。'],
+          ['13:00', '<strong>9.5 km · 净月雪世界 / 瓦萨木屋</strong>：欣赏北欧木屋与雪雕，热餐后乘观光车轻松返回正门。']
+        ],
+        pois: [
+          { name: '净月潭国家森林公园正门', sub: 'Apple Maps 官方卡片', url: 'https://maps.apple.com/place?place-id=H2710I3F8247EF64B37&coordinate=43.801388%2C125.455345&name=%E5%87%80%E6%9C%88%E6%BD%AD%E5%9B%BD%E5%AE%B6%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9B%AD&address=%E4%B8%AD%E5%9B%BD%E5%90%89%E6%9E%97%E7%9C%81%E9%95%BF%E6%98%A5%E5%B8%82%E5%8D%97%E5%85%B3%E5%8C%BA%E5%87%80%E6%9C%88%E5%A4%A7%E8%A1%975840%E5%8F%B7' }
+        ]
+      },
+      {
+        id: 'rb-jilin',
+        shortLabel: '12/14 吉林雾凇',
+        day: '12/14 周一 · D12',
+        code: '零爬升平路 · 雾凇专场',
+        title: '吉林市松花江雾凇长廊 / 阿什哈达平路慢拍 → 高铁赴哈尔滨',
+        subtitle: '彻底放弃伤膝的蛟河拉法山陡阶，用纯平路百米雾凇江岸零压力衔接哈尔滨',
+        metrics: [
+          ['漫步里程', '4–6 km（全平路）'],
+          ['累计爬升', '+0 m（零台阶）'],
+          ['最佳窗口', '07:30–10:30（日出后不脱落）'],
+          ['气温 / 膝盖负荷', '-15°C ~ -24°C · 🟢 零负荷']
+        ],
+        cutoff: '⏰ 时间节奏：早 06:30 刷「吉林市行」小程序看当日雾凇晨报（哪段 4–5 星直接打车去哪段），11:00 前收工吃满族乌拉火锅，午后高铁 1.5h 轻松抵哈尔滨！',
+        rules: '阿什哈达雾凇观赏带与松江中路江岸均免费开放、100% 合规平路；不冻江水蒸腾湿气重，注意江边石板暗冰防滑，勿盲目跑远去偏僻雾凇岛折腾摆渡。',
+        gearTip: '极佳的长焦试镜场！A6700 + 70-350G 拍不冻松花江蒸汽、红日与垂柳晶莹雾凇层次感拉满；江边湿冷穿 #31 波司登 + 暖脚贴 + 露得清护手霜。',
+        transit: '吉林市区打车至阿什哈达小雾凇岛约 25 分钟（¥35 左右）；下午吉林站高铁经长春/直达哈尔滨西站仅约 1.5–2 小时。',
+        foodStay: '吉林必吃乌拉满族火锅、煎粉、新兴园蒸饺；当晚入住哈尔滨中央大街/索菲亚附近带自助洗烘酒店。',
+        steps: [
+          ['06:30', '<strong>查雾凇晨报</strong>：微信查「吉林市行」实时评级，锁定松江中路或阿什哈达最优观赏段。'],
+          ['07:45', '<strong>江岸蓝调 &amp; 日出金光雾凇</strong>：穿 #31 波司登静态慢拍，70-350G 压缩江面晨雾与玉树琼花。'],
+          ['10:30', '<strong>收工回城吃热火锅</strong>：进店前室外 #26 密封袋封严相机镜头防湿冷冷凝。'],
+          ['14:00', '<strong>高铁北上哈尔滨</strong>：车上补觉休整，傍晚抵达哈尔滨中央大街。']
+        ],
+        pois: [
+          { name: '吉林松江中路雾凇带', sub: 'Apple Maps 搜索导航', url: 'https://maps.apple.com/?q=%E5%90%89%E6%9E%97%E5%B8%82%E6%9D%BE%E6%B1%9F%E4%B8%AD%E8%B7%AF' },
+          { name: '阿什哈达雾凇观赏带', sub: 'Apple Maps 搜索导航', url: 'https://maps.apple.com/?q=%E9%98%BF%E4%BB%80%E5%93%88%E8%BE%BE%E9%9B%BE%E5%87%87%E8%A7%82%E8%B5%8F%E5%B8%A6' }
+        ]
+      },
+      {
+        id: 'rb-a03',
+        shortLabel: '12/17 龙江第一湾',
+        day: '12/17 周四 · D15',
+        code: 'A03 · 极寒压轴大考',
+        title: '漠河龙江第一湾 998 冰阶 + 乌苏里浅滩—卡伦小镇原始雪林',
+        subtitle: '北纬 53°33′ 中国陆地最北端 · 距千山已整休 6 天，全套极寒重装满血释放',
+        metrics: [
+          ['徒步里程', '10.0 km（双点联穿）'],
+          ['累计爬升', '+360 m（998 级冰梯）'],
+          ['预计耗时', '4.5–5.5 h'],
+          ['气温 / 膝盖负荷', '-32°C ~ -42°C（风寒 -50°C）· 🟡 中等']
+        ],
+        cutoff: '⏰ 强制折返红线：14:45 前务必结束卡伦小镇林海环线，15:15 前驶离红旗岭林区！任何单次顶峰暴露拍摄超 20 分钟手脚发麻立刻撤回背风林带或暖车。',
+        rules: '冬季约 08:30–16:00 开放（15:30 清场），联票含景交约 ¥50–110，身份证购票无需边防证。⚠️ 绝对禁止踏入黑龙江中俄界江中心冰面！绝对禁止光手碰金属栏杆或脚架（1 秒粘皮冻伤）！',
+        gearTip: '998 级木梯冬季踩压如同冰滑梯，XL 304 焊接链冰爪 + 护膝 + 压测过的双杖堪称外挂；顶峰 7 级江风必换上 OTG 防雾雪镜（温暖车内提前给框镜擦防雾湿巾）+ 羽绒闷子 + #32 鹅绒裤备包；手机/备电紧贴 JJC 包隔布暖贴！',
+        transit: '距漠河县城约 160 km（车程 3–3.5h，全线冰雪林区公路无公交），务必乘坐 12/15 提前锁定的漠河 3 天 2 晚正规 4 人拼车小团（人均 ¥400–600/3天）。',
+        foodStay: '前晚住北红村（距第一湾仅 1h，银河光污染极低），当晚转住北极村带集中地暖与独立卫浴的口碑民宿；必吃现炖江鱼铁锅、杀猪菜、晨起泼水成冰。',
+        steps: [
+          ['09:15', '<strong>0.0 km · 龙江第一湾木栈道起点</strong>：全套防寒+护膝+XL冰爪就位，匀速鼻吸忌大喘呛肺。'],
+          ['10:05', '<strong>1.2 km · 998 级冰梯登顶一号主观景台（495m）</strong>：俯瞰 30km 冰封黑龙江教科书级 Ω 银湾！'],
+          ['10:40', '<strong>2.2 km · 山脊二/三号延展观景台（510m）</strong>：避开人流独享无遮挡大弯广角，随后稳步下撤至山脚。'],
+          ['11:50', '<strong>3.6 km · 乌苏里浅滩（53°33′43″ 中国陆地最北点）</strong>：打卡最北石碑，远眺对岸俄境村庄（绝不下江）。'],
+          ['12:40', '<strong>5.5 km · 卡伦小镇旧址 &amp; 思索湖</strong>：穿雪套+大雪托沿合法岸线雪径徒步，静谧如无人星球。'],
+          ['14:30', '<strong>10.0 km · 原始白桦落叶松林收官</strong>：返回停车场进暖车前拍净鞋裤干雪，驱车赴北极村。']
+        ],
+        pois: [
+          { name: '龙江第一湾风景区（☎ 198-0457-8850）', sub: 'Apple Maps 官方卡片', url: 'https://maps.apple.com/place?place-id=H2710I3F9267F4B6656&coordinate=53.467114%2C123.251370&name=%E9%BE%99%E6%B1%9F%E7%AC%AC%E4%B8%80%E6%B9%BE%E9%A3%8E%E6%99%AF%E5%8C%BA&address=%E4%B8%AD%E5%9B%BD%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%81%E5%A4%A7%E5%85%B4%E5%AE%89%E5%B2%AD%E5%9C%B0%E5%8C%BA%E6%BC%A0%E6%B2%B3%E5%B8%82' },
+          { name: '乌苏里浅滩（中国最北点）', sub: 'Apple Maps 官方卡片', url: 'https://maps.apple.com/place?place-id=H2710I3F8256CCED0F2&coordinate=53.555484%2C123.283758&name=%E4%B9%8C%E8%8B%8F%E9%87%8C%E6%B5%85%E6%BB%A9&address=%E4%B8%AD%E5%9B%BD%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%81%E5%A4%A7%E5%85%B4%E5%AE%89%E5%B2%AD%E5%9C%B0%E5%8C%BA%E6%BC%A0%E6%B2%B3%E5%B8%82%E5%8C%97%E7%AB%AF%E5%9B%BE%E5%BC%BA%E6%9E%97%E4%B8%9A%E5%B1%80%E6%96%BD%E4%B8%9A%E5%8C%BA%E5%86%85' }
+        ]
+      },
+      {
+        id: 'rb-c01',
+        shortLabel: '12/18 北极村',
+        day: '12/18 周五 · D16',
+        code: 'C01 · 极北找北平路',
+        title: '漠河北极村 — 神州北极广场 — 北极沙洲极寒找北环线',
+        subtitle: '北纬 53°29′ 国家 5A 极寒界江白桦林海 · 全程平路高仪式感慢拍日',
+        metrics: [
+          ['徒步里程', '8.5 km'],
+          ['累计爬升', '+55 m（全平路）'],
+          ['预计耗时', '3.0–4.0 h'],
+          ['气温 / 膝盖负荷', '-28°C ~ -38°C · 🟢 极低']
+        ],
+        cutoff: '⏰ 强制折返红线：14:30 前离开北极沙洲岛返主村，15:15 前回民宿避寒（15:30 日落后降温极快）！别忘今天在「长白山」小程序预约 12/25 北坡门票！',
+        rules: '门票约 ¥68，身份证购票无需边防证；全域有 4G/5G 信号。严禁翻越边境铁丝网或私下黑龙江中心冰面，遵守最北哨所军事管理区拍照规定。',
+        gearTip: '地形平缓但极寒干冷专治冻脚趾！出门前 10 分钟温暖室内把 #36 小林暖脚贴贴羊毛袜外侧，直接穿 #31 波司登 + #32 鹅绒裤（进屋拉开侧拉链通风），过沙洲吊桥木板霜滑戴冰爪。',
+        transit: '次日 12/19 11:30 前乘拼车/班车出北极村（82 km / 1.5h）抵漠河站，无缝衔接 13:55 V3040 或 15:58 V3042 雪国列车返哈尔滨。',
+        foodStay: '住北极村七星广场/黑龙江大街沿线集中地暖民宿；必吃铁锅炖大鹅/冷水江鱼、小鸡炖野生榛蘑、冻梨冻柿子。',
+        steps: [
+          ['09:30', '<strong>0.0 km · 北极村主街 &amp; 最北邮局</strong>：避开黎明 -40℃ 谷底，灌满 95℃ 滚水寄出极北明信片。'],
+          ['10:05', '<strong>1.8 km · 神州北极广场</strong>：沿江岸官方步道北行，打卡巨石碑与冰封界江。'],
+          ['10:45', '<strong>3.5 km · 北极沙洲吊桥入口</strong>：跨悬索木桥入江心沙洲，穿冰爪防木板霜滑，步入纯净樟子松白桦林。'],
+          ['11:40', '<strong>5.6 km · 金鸡之冠 / 玄武广场 / 138 号界碑</strong>：视野极开阔，上午斜射阳光出片巅峰。'],
+          ['12:30', '<strong>7.1 km · 最北哨所观景路外围 → 13:15 七星广场收尾</strong>：进村大口吃铁锅炖回暖。']
+        ],
+        pois: [
+          { name: '北极村旅游风景区（☎ 0457-2858049）', sub: 'Apple Maps 官方卡片', url: 'https://maps.apple.com/place?place-id=H2710I3F8256CCECAF0&coordinate=53.482641%2C122.351947&name=%E5%8C%97%E6%9E%81%E6%9D%91%E6%97%85%E6%B8%B8%E9%A3%8E%E6%99%AF%E5%8C%BA&address=%E4%B8%AD%E5%9B%BD%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%81%E5%A4%A7%E5%85%B4%E5%AE%89%E5%B2%AD%E5%9C%B0%E5%8C%BA%E6%BC%A0%E6%B2%B3%E5%B8%82%E6%BC%A0%E6%B2%B3%E6%9E%97%E5%9C%BA' },
+          { name: '北极沙洲核心徒步区', sub: 'Apple Maps 官方卡片', url: 'https://maps.apple.com/place?place-id=H2710I3F9267FB1276F&coordinate=53.495413%2C122.343940&name=%E5%8C%97%E6%9E%81%E6%B2%99%E6%B4%B2&address=%E4%B8%AD%E5%9B%BD%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%81%E5%A4%A7%E5%85%B4%E5%AE%89%E5%B2%AD%E5%9C%B0%E5%8C%BA%E6%BC%A0%E6%B2%B3%E5%B8%82%E5%8C%97%E6%9E%81%E4%B9%A1%E5%8C%97%E6%9E%81%E6%9D%91%E5%90%8E%E9%9D%A2' },
+          { name: '神州北极广场', sub: 'Apple Maps 官方卡片', url: 'https://maps.apple.com/place?place-id=H2710I3F9755AA8557D&coordinate=53.493980%2C122.360171&name=%E7%A5%9E%E5%B7%9E%E5%8C%97%E6%9E%81%E5%B9%BF%E5%9C%BA&address=%E4%B8%AD%E5%9B%BD%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%81%E5%A4%A7%E5%85%B4%E5%AE%89%E5%B2%AD%E5%9C%B0%E5%8C%BA%E6%BC%A0%E6%B2%B3%E5%B8%82%E5%8C%97%E6%9E%81%E6%9D%91%E6%97%85%E6%B8%B8%E9%A3%8E%E6%99%AF%E5%8C%BA%28%E4%B8%9C%E5%8C%97%E8%A7%92%29' }
+        ]
+      },
+      {
+        id: 'rb-c08',
+        shortLabel: '12/21 镜泊湖',
+        day: '12/21 周一 · D19',
+        code: 'C08 · 火山蓝冰瀑',
+        title: '镜泊湖吊水楼百米蓝冰瀑 — 熔岩台地 — 冰封湖岸环线',
+        subtitle: '玄武岩百米幽蓝冰瀑 + 零下 20℃ 不冻黑龙潭跳水 · 轻徒顺道转赴雪谷',
+        metrics: [
+          ['徒步里程', '6.0 km'],
+          ['累计爬升', '+110 m（平缓）'],
+          ['预计耗时', '3.0–3.5 h'],
+          ['气温 / 膝盖负荷', '-16°C ~ -26°C · 🟢 极低']
+        ],
+        cutoff: '⏰ 强制折返红线：15:00 前结束湖岸步行返抵北门，衔接预约车转赴中国雪谷（东升林场）入住！（⚠️ 火山口地下森林已于 11 月 9 日冬闭，严禁跑空！）',
+        rules: '冬季主景区约 08:30–16:30 开放，门票约 ¥80–100；冰瀑跳水一般上下午各 1 场（约 10:30 / 14:00，入园先核当日时刻）。严格沿栈道与官方划定冰区行走，远离黑龙潭湿滑冰崖与冬捕冰窟。',
+        gearTip: '黑龙潭瀑布水雾在黑色玄武岩栈道凝结成极滑冰膜，务必穿戴新冰爪防滑；湖面开阔横风大，拉紧硬壳防风帽与头巾。',
+        transit: '哈尔滨早高铁 1.5h 抵牡丹江站 → 专线巴士/拼车 1.5h 抵镜泊湖北门；下午出园拼车约 2.5h 直赴雪谷东升林场。',
+        foodStay: '中午北门尝镜泊湖铁锅炖野生大白鱼；当晚入住雪谷东升林场口碑地暖客栈，确认次日 28 寸大箱托运直达雪乡（¥50/件）。',
+        steps: [
+          ['09:15', '<strong>0.0 km · 镜泊湖北门</strong>：入园核对当日悬崖冰瀑跳水时刻。'],
+          ['09:50', '<strong>1.2 km · 吊水楼百米蓝冰瀑 &amp; 黑龙潭</strong>：穿冰爪绕玄武岩栈道拍冰柱冰笋与雾凇，观冰瀑跳水。'],
+          ['11:10', '<strong>2.4 km · 观瀑桥 &amp; 火山熔岩峡谷</strong>：黑色玄武岩裂谷与幽蓝冰帘极致对比。'],
+          ['12:15', '<strong>4.0 km · 红罗女文化园 &amp; 望湖亭（395m）</strong>：缓坡林径俯瞰万里冰封堰塞湖。'],
+          ['13:10', '<strong>5.0 km · 官方开放冰湖观景带 → 14:15 北门收官</strong>：热餐后乘车赴雪谷。']
+        ],
+        pois: [
+          { name: '镜泊湖吊水楼瀑布（☎ 0453-6270180）', sub: 'Apple Maps 官方卡片', url: 'https://maps.apple.com/place?place-id=H2710I3F9268D2C6A18&coordinate=44.056441%2C128.948883&name=%E9%95%9C%E6%B3%8A%E6%B9%96%E5%90%8A%E6%B0%B4%E6%A5%BC%E7%80%91%E5%B8%83&address=%E4%B8%AD%E5%9B%BD%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%81%E7%89%A1%E4%B8%B9%E6%B1%9F%E5%B8%82%E5%AE%81%E5%AE%89%E5%B8%82%E6%B8%A4%E6%B5%B7%E9%95%87%E4%B8%AD%E5%9B%BD%E9%95%9C%E6%B3%8A%E6%B9%96%E4%B8%96%E7%95%8C%E5%9C%B0%E8%B4%A8%E5%85%AC%E5%9B%AD' },
+          { name: '镜泊湖主景区北门', sub: 'Apple Maps 官方卡片', url: 'https://maps.apple.com/place?place-id=H2710I3F8255E6453C8&coordinate=44.063163%2C128.951244&name=%E9%95%9C%E6%B3%8A%E6%B9%96%E5%9B%BD%E5%AE%B6%E7%BA%A7%E9%A3%8E%E6%99%AF%E5%90%8D%E8%83%9C%E5%8C%BA&address=%E4%B8%AD%E5%9B%BD%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%81%E7%89%A1%E4%B8%B9%E6%B1%9F%E5%B8%82%E5%AE%81%E5%AE%89%E5%B8%82%E8%8E%AB%E5%BB%B6%E5%85%AC%E8%B7%AF' }
+        ]
+      },
+      {
+        id: 'rb-a01',
+        shortLabel: '12/22 羊草山雪乡',
+        day: '12/22 周二 · D20',
+        code: 'A01 · 全程王牌穿越',
+        title: '中国雪谷（东升林场）→ 羊草山（1235m）→ 中国雪乡 15 km 正穿',
+        subtitle: '中国冬季单日深雪翻山天花板 · 软粉雪缓下比花岗岩护膝得多，傍晚直抵红灯笼童话雪乡',
+        metrics: [
+          ['徒步里程', '15.0 km（正穿不走回头路）'],
+          ['累计爬升', '+740 m（前 10km 上 / 后 5km 缓下）'],
+          ['预计耗时', '5.5–6.5 h'],
+          ['气温 / 膝盖负荷', '-20°C ~ -32°C（顶风 -40°C）· 🟡 中偏高']
+        ],
+        cutoff: '⏰ 强制折返红线：12:30 前未抵海拔 950m 陡坡中段果断退回雪谷；14:00 前必须离开 1235m 羊草山顶向雪乡下撤（山顶检票口 15:00 清山）！',
+        rules: '雪谷穿越环保费约 ¥40 + 羊草山顶补交雪乡门票及倒站车约 ¥120；大件 28 寸箱前晚客栈直托雪乡（¥50/件）。100% 允许单人无向导纯徒，严禁踏入雪地摩托高速车道！5km 山脚与 10km 山顶均有暖棚与官方摩托/雪圈可随时撤离。',
+        gearTip: '动态热管理终极考场！08:00 Start Cold 出发（美利奴 + #24 摇粒绒 + #25 硬壳全开 29cm 腋下拉链，严禁穿黑冰或羽绒爬坡！），戴护膝 + 雪套 + XL 304 焊接冰爪 + 大雪托；冲出 1235m 林线瞬间风寒暴跌，15 秒内拽出包顶 #31 波司登外披并换 OTG 雪镜！',
+        transit: '次日 12/23 上午慢拍雪乡晨景后，乘官方直通车赴亚布力西站（约 2h）或牡丹江站（约 2.5h）接高铁直达延吉。',
+        foodStay: '当晚住雪乡双峰林场雪韵大街周边正规林场民宿（提前确认独立卫浴与暖气）；认准明码标价的森工官方餐饮吃小鸡炖蘑菇与烤红薯；16:30 亮灯必登免费棒槌山木栈道拍全景。',
+        steps: [
+          ['08:00', '<strong>0.0 km · 东升林场起点（495m）</strong>：核对 28 寸箱已托运，穿雪套轻装 Start Cold 起步。'],
+          ['09:20', '<strong>5.0 km · 山脚缓坡终点（680m）</strong>：热身完毕，喝热电解质水补沙琪玛，全开腋下拉链并穿紧 XL 冰爪。'],
+          ['10:45', '<strong>8.0 km · 高山雾凇冷杉陡坡（990m）</strong>：积雪厚达 1.5m 最美林海，远离摩托道沿踩实主雪径稳步攀升。'],
+          ['11:45', '<strong>10.0 km · 羊草山顶 360° 垭口（1235m）</strong>：立刻秒套 #31 波司登 + 护脸 + OTG 雪镜，补票后俯拍茫茫雪浪。'],
+          ['13:00', '<strong>12.5 km · 雪乡侧宽雪道缓下（960m）</strong>：护膝 + 冰爪 + 双杖控制节奏，厚粉雪缓坡极舒爽。'],
+          ['14:00', '<strong>15.0 km · 雪乡雪韵大街（820m）</strong>：完赛领箱冲热水澡，16:30 登棒槌山木栈道拍红灯笼蓝调雪蘑菇！']
+        ],
+        pois: [
+          { name: '中国雪谷东升林场起点（☎ 151-4644-7289）', sub: 'Apple Maps 官方卡片', url: 'https://maps.apple.com/place?place-id=H2710I3F9773015F4CD&coordinate=44.387731%2C128.141098&name=%E4%B8%AD%E5%9B%BD%E9%9B%AA%E8%B0%B7%E4%B8%9C%E5%8D%87%E6%9E%97%E5%9C%BA&address=%E4%B8%AD%E5%9B%BD%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%81%E5%93%88%E5%B0%94%E6%BB%A8%E5%B8%82%E4%BA%94%E5%B8%B8%E5%B8%82%E5%B1%B1%E6%B2%B3%E5%B1%AF%E6%9E%97%E4%B8%9A%E5%B1%80%E4%B8%9C%E5%8D%87%E6%9E%97%E5%9C%BA' },
+          { name: '羊草山最高垭口（1235m）', sub: 'Apple Maps 官方卡片', url: 'https://maps.apple.com/place?place-id=H2710I3F92689C38DA0&coordinate=44.357497%2C128.182222&name=%E7%BE%8A%E8%8D%89%E5%B1%B1&address=%E4%B8%AD%E5%9B%BD%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%81%E6%B5%B7%E6%9E%97%E5%B8%82%E9%95%BF%E6%B1%80%E9%95%87%E5%A4%A7%E6%B5%B7%E6%9E%97%E6%9E%97%E4%B8%9A%E5%B1%80%E7%BE%8A%E8%8D%89%E5%B1%B1' },
+          { name: '中国雪乡风景区终点（☎ 400-000-0453）', sub: 'Apple Maps 官方卡片', url: 'https://maps.apple.com/place?place-id=H2710I3F9267AA34D1C&coordinate=44.332570%2C128.209900&name=%E9%9B%AA%E4%B9%A1%E5%9B%BD%E5%AE%B6%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9B%AD-%E4%B8%AD%E5%9B%BD%E9%9B%AA%E4%B9%A1%E9%A3%8E%E6%99%AF%E5%8C%BA&address=%E4%B8%AD%E5%9B%BD%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%81%E7%89%A1%E4%B8%B9%E6%B1%9F%E5%B8%82%E6%B5%B7%E6%9E%97%E5%B8%82%E5%A4%A7%E6%B5%B7%E6%9E%97%E6%9E%97%E4%B8%9A%E5%B1%80%E5%8F%8C%E5%B3%B0%E6%9E%97%E5%9C%BA%E9%9B%AA%E9%9F%B5%E5%A4%A7%E8%A1%97' }
+        ]
+      },
+      {
+        id: 'rb-c04',
+        shortLabel: '12/24 老里克湖',
+        day: '12/24 周四 · D22',
+        code: 'C04 · 齐膝粉雪秘境',
+        title: '和龙老里克湖高山湿地齐膝粉雪穿越线',
+        subtitle: '海拔 1470m 东北降雪量之巅 · 商业味极低、比雪乡更纯净的天然冷杉雾凇与雪蘑菇',
+        metrics: [
+          ['徒步里程', '7.0 km（往返纯徒）'],
+          ['累计爬升', '+180 m（松软粉雪）'],
+          ['预计耗时', '3.0–4.0 h'],
+          ['气温 / 膝盖负荷', '-18°C ~ -28°C · 🟢 极低']
+        ],
+        cutoff: '⏰ 强制折返红线：14:00 前必须从湖心雪原折返，15:15 前出景区上预约接驳车赴二道白河（14:30 景区停入）。',
+        rules: '冬季 08:30–16:00 开放，大门票约 ¥120–128（纯徒省下 ¥298 雪地摩托！）；允许单人无向导走官方清雪木栈道与压雪步道，切勿翻越护栏踩未探明湿地冰层。1.5km 雪原驿站有暖屋随时可撤。',
+        gearTip: '平均积雪超 1 米，正是 #11 伯希和雪套 + 新装大雪托 + 电工胶带限位大显身手的主场！后段湖心开阔阳光刺眼，戴紧 JZ0857 偏光套镜防雪盲，勤换 #38 干头巾防呼吸结冰。',
+        transit: '前晚 12/23 在延吉提前约好「延吉 → 老里克湖 → 二道白河（长白山站）」顺风拼车（大箱留车上）；15:15 出园驱车约 1.5h 抵二道白河镇泡火山温泉。',
+        foodStay: '当晚住二道白河镇（长白山池北区）地暖酒店或温泉酒店（蓝景/紫玉/全季/亚朵）；吃高丽火盆烤肉、延边汤饭、参鸡汤。',
+        steps: [
+          ['09:30', '<strong>0.0 km · 老里克湖售票处（1330m）</strong>：系紧雪套、查牢大雪托，避开拉客摩托纯徒起步。'],
+          ['10:15', '<strong>1.5 km · 原始冷杉雾凇走廊（1410m）</strong>：半米厚粉雪压弯针叶形成拱门，阳光极易拍丁达尔光。'],
+          ['10:40', '<strong>2.0 km · 雪原驿站 / 驯鹿林（1440m）</strong>：暖屋热饮休整，随后避开摩托道沿步行雪径入湖心。'],
+          ['11:45', '<strong>3.5 km · 老里克湖心雪原 &amp; 雪蘑菇屋（1470m）</strong>：无痕宽阔雪野远眺长白山群峰，拉紧防风帽慢拍。'],
+          ['13:15', '<strong>5.2 km → 14:30 出口（1330m）</strong>：午后斜阳拍蓝色雪影，轻松下撤乘车直赴二道白河泡温泉！']
+        ],
+        pois: [
+          { name: '老里克湖售票处入口', sub: 'Apple Maps 官方卡片', url: 'https://maps.apple.com/place?place-id=H2710I3F9268E2BD3FC&coordinate=42.505334%2C128.652097&name=%E8%80%81%E9%87%8C%E5%85%8B%E6%B9%96%E5%94%AE%E7%A5%A8%E5%A4%84&address=%E4%B8%AD%E5%9B%BD%E5%90%89%E6%9E%97%E7%9C%81%E5%BB%B6%E8%BE%B9%E6%9C%9D%E9%B2%9C%E6%97%8F%E8%87%AA%E6%B2%BB%E5%B7%9E%E5%92%8C%E9%BE%99%E5%B8%82%E8%80%81%E9%87%8C%E5%85%8B%E6%B9%96%E6%B8%B8%E5%AE%A2%E6%9C%8D%E5%8A%A1%E4%B8%AD%E5%BF%83%E4%B8%9C%E4%BE%A7' },
+          { name: '老里克湖暗河雪原区', sub: 'Apple Maps 官方卡片', url: 'https://maps.apple.com/place?place-id=H2710I3F996AD83E7F2&coordinate=42.504402%2C128.652613&name=%E8%80%81%E9%87%8C%E5%85%8B%E6%B9%96%E6%9A%97%E6%B2%B3%E6%99%AF%E5%8C%BA&address=%E4%B8%AD%E5%9B%BD%E5%90%89%E6%9E%97%E7%9C%81%E5%BB%B6%E8%BE%B9%E6%9C%9D%E9%B2%9C%E6%97%8F%E8%87%AA%E6%B2%BB%E5%B7%9E%E5%92%8C%E9%BE%99%E5%B8%82%E8%80%81%E9%87%8C%E5%85%8B%E6%B9%96%E5%94%AE%E7%A5%A8%E5%A4%84%E4%B8%9C%E5%8D%97%E4%BE%A7110%E7%B1%B3' }
+        ]
+      },
+      {
+        id: 'rb-c03',
+        shortLabel: '12/25 长白山北坡',
+        day: '12/25 周五 · D23',
+        code: 'C03 · 5A 圣山收官',
+        title: '长白山北景区（天池 + 长白瀑布 + 聚龙泉 + 绿渊潭 + 谷底森林）',
+        subtitle: '冰火 83℃ 硫磺温泉瀑布群 + 3 km 断陷地下原始雪林 · 完美压轴无缝衔接龙嘉飞太原',
+        metrics: [
+          ['徒步里程', '7.5 km（四段栈道）'],
+          ['累计爬升', '+260 m'],
+          ['预计耗时', '4.5–5.5 h'],
+          ['气温 / 膝盖负荷', '-18°C ~ -28°C（风口 -35°C）· 🟢 低']
+        ],
+        cutoff: '⏰ 强制折返红线：14:40 前必须从谷底森林终点折返，确保 15:30 前坐上返回山门的末班环保车！（须提前 7 天在「长白山」官方小程序实名预约！）',
+        rules: '冬季约 08:00–16:00 开放；大门票 ¥105 + 环保车 ¥85 + 班车 ¥35（天池主峰开放另购倒站车 ¥80，流水发车不卡单人）。严禁私闯保护区野穿；每个换乘点均有暖气大厅可随时撤出。',
+        gearTip: '聚龙温泉 83℃ 蒸汽遇冷在栈道凝成溜冰场般光滑暗冰，务必穿冰爪走瀑布阶梯！若 12/25 主峰大风未开，12/26 留了一整天机动二刷，下午顺手在二道白河把极寒重装顺丰寄回上海！',
+        transit: '二道白河镇打车 10 分钟到北坡集散中心；12/27 从长白山站乘动车 C1305 仅 2h12m 直插「龙嘉站」无缝进长春龙嘉机场航站楼直飞太原！',
+        foodStay: '北坡温泉区现煮流心温泉鸡蛋补蛋白；回镇泡室外真火山温泉，吃铁锅炖森林笨鸡榛蘑。',
+        steps: [
+          ['07:00', '<strong>刷「长白山」小程序看主峰公告</strong>：开放则 08:30 入园先抢倒站车冲顶看冰封天池！'],
+          ['10:15', '<strong>1.2 km · 聚龙温泉群蒸汽木栈道（1820m）</strong>：-25℃ 空气与 83℃ 沸泉交织巨幅雾凇，吃温泉鸡蛋。'],
+          ['10:55', '<strong>2.8 km · 长白瀑布冰瀑观景台（1920m）</strong>：穿冰爪攀登覆雪阶梯，仰望 68m 蓝白冰瀑。'],
+          ['12:15', '<strong>4.2 km · 绿渊潭 &amp; 小天池（1740m）</strong>：岳桦雪林环潭，蓝景休息区热餐。'],
+          ['13:30', '<strong>6.0 km → 15:10 · 谷底森林 3km 往返（1610m）</strong>：下午游客稀少，独享原始红松雪林，14:40 折返出园！']
+        ],
+        pois: [
+          { name: '长白山北景区集散门', sub: 'Apple Maps 官方卡片', url: 'https://maps.apple.com/place?place-id=H2710I3F95577658BC3&coordinate=42.184631%2C128.187444&name=%E9%95%BF%E7%99%BD%E5%B1%B1%E5%8C%97%E6%99%AF%E5%8C%BA&address=%E4%B8%AD%E5%9B%BD%E5%90%89%E6%9E%97%E7%9C%81%E5%BB%B6%E8%BE%B9%E6%9C%9D%E9%B2%9C%E6%97%8F%E8%87%AA%E6%B2%BB%E5%B7%9E%E5%AE%89%E5%9B%BE%E5%8E%BF%E9%95%BF%E7%99%BD%E5%B1%B1%E6%B1%A0%E5%8C%97%E5%8C%BA%E9%95%BF%E7%99%BD%E5%B1%B1%E6%99%AF%E5%8C%BA' },
+          { name: '长白瀑布冰瀑 &amp; 聚龙温泉', sub: 'Apple Maps 官方卡片', url: 'https://maps.apple.com/place?place-id=H2710I3F86CE31A77C3&coordinate=42.041602%2C128.061574&name=%E9%95%BF%E7%99%BD%E5%B1%B1%E7%80%91%E5%B8%83&address=%E4%B8%AD%E5%9B%BD%E5%90%89%E6%9E%97%E7%9C%81%E5%BB%B6%E8%BE%B9%E6%9C%9D%E9%B2%9C%E6%97%8F%E8%87%AA%E6%B2%BB%E5%B7%9E%E5%AE%89%E5%9B%BE%E5%8E%BF%E9%95%BF%E7%99%BD%E5%B1%B1%E5%8C%97%E5%9D%A1%E8%B7%9D%E5%A4%A9%E6%B1%A01250%E7%B1%B3' },
+          { name: '绿渊潭雪林冰潭', sub: 'Apple Maps 官方卡片', url: 'https://maps.apple.com/place?place-id=H2710I3F926782494E2&coordinate=42.061603%2C128.067218&name=%E7%BB%BF%E6%B8%8A%E6%BD%AD&address=%E4%B8%AD%E5%9B%BD%E5%90%89%E6%9E%97%E7%9C%81%E5%BB%B6%E8%BE%B9%E6%9C%9D%E9%B2%9C%E6%97%8F%E8%87%AA%E6%B2%BB%E5%B7%9E%E5%AE%89%E5%9B%BE%E5%8E%BF%E4%BA%8C%E9%81%93%E7%99%BD%E6%B2%B3%E9%95%87%E9%95%BF%E7%99%BD%E5%B1%B1%E7%81%AB%E5%B1%B1%E5%9B%BD%E5%AE%B6%E5%9C%B0%E8%B4%A8%E5%85%AC%E5%9B%AD%E5%86%85' }
+        ]
+      }
+    ];
+
     const POSTMORTEM_ROWS = [
       {
-        issue: '乌兰浩特→阿尔山大雪停运；阿尔山→海拉尔冬季班车早停运',
-        cause: '冬季东北公路客运极脆弱且攻略/前台未及时告知停班实况',
-        fix: '跨城 100% 优先铁路（卧铺/高铁）；公路段提前 48h 致电客运站核实；今日已借 V3566 软卧反转大环线彻底绕开海拉尔/满归盲盒。'
+        stage: '千山实战 (12/10)',
+        issue: '提裤子锁扣卡死致 A6000 摔毁顶盖；肩袖发炎 + 膝腿全线酸痛',
+        cause: '套厚波司登背 MH500 致腰带未吃力（10kg 吊压斜方肌 7h）+ 未把 D 环掰 90° 解锁 + SH500 勾扣反人类 + 相机悬空未先收包',
+        fix: '换伯希和自动翻盖腰带；背板调 L 档先扣腰带吃胯骨 70%；卸包/提裤前相机必先装包；砍掉凤凰山/五女山在沈阳躺平 2 日用药排酸；相机升级 A6700（五轴防抖+FZ100）。'
       },
       {
-        issue: '白狼峰强制越野车且单人等凑人；原 A02 把南北两线硬塞一天',
-        cause: '淡季独行 + 景区垄断交通，原路书低估 90km 冰雪跨度与单人包车成本',
-        fix: '后续高风险景区全部提前 48h 核实（五女山 024-48196666、拉法山开园、漠河提前约正规 4 人拼车小团），绝不到景区门口再凑人。'
+        stage: '千山实战 (12/10)',
+        issue: '#10 挪客 19 齿冰爪踩断连接钢链；#07 COPOZZ 雪镜外挂带断丢失',
+        cause: '90kg+ 冲击载荷踩裸露花岗岩干石阶拉爆 201 细链 + L 码套 45 码厚靴预紧过大；镜盒细织带低温脆断刮丢',
+        fix: '旧爪已换新寄家，沈阳立刻升级 XL 码 304/锰钢「全焊接链条」冰爪（干石阶提前脱爪）；新 OTG 防雾雪镜放软袋入顶包，光学电子件 100% 永不外挂！'
       },
       {
-        issue: '雪地微刺眼；雪镜内「近视框镜」反复起雾，拆磁吸片擦镜极折磨',
-        cause: '白框银片 VLT ~17% 偏亮；单层冰冷框镜闷在雪镜气囊里遇呼气秒结雾',
-        fix: '晴天 80% 主力换「京东京造全包偏光近视套镜」（UV400+99% 偏光，通风零起雾）；20% 狂风叠戴雪镜前给框镜涂防雾剂 + 露鼻呼气；严禁极寒首次试戴隐形。'
+        stage: '千山实战 (12/10)',
+        issue: '#08 雪地靴后跟上下打滑；#13 登山杖反复越用越短；10:20 晚进山摸黑下撤',
+        cause: '高帮靴张力前泄 + 杖管水油打滑冷缩 + 12 月东北 16:15 日落被低估；啃冻干面包无勺挖花生酱',
+        fix: '靴改「外科医生结 + 反绕挂钩」+ 厚鞋垫；杖抽干酒精擦+猛压 5 次测不缩；严守 08:30 进山 / 14:30 离顶；路餐全换沙琪玛/坚果/猪肉脯/威化/内袋士力架与挤挤酱。'
       },
       {
-        issue: '登山杖外锁承压缩杆 + PE 雪托丢失深雪陷杖',
-        cause: '50℃ 温差致铝管/外锁热胀冷缩变松、内管结冰；螺纹雪托未限位反转脱落',
-        fix: '室外冷透掰开扳手顺拧 1/4–1/2 圈 + 起步猛压 3 次；每晚抽三节擦干内管；京东寄 4–6 只 85mm 大雪托到沈阳，拧死后缠电工胶带限位。'
+        stage: '千山实战 (12/10)',
+        issue: '足部暖贴两条胶粘不住手机手套；外露不热、进兜才热且鼓包',
+        cause: '#36 暖脚贴本就为鞋内袜子透气设计；暖贴功率仅 1–2W 外露被风冷秒吹凉；温差气压致微量鼓包属正常',
+        fix: '暖贴 100% 仅放封闭保暖层内（#36 贴袜外进靴，#27 贴内衣或隔纸塞 JJC 包暖手机备电），鼓包勿扎破勿死压。'
       },
       {
-        issue: '雪套忘酒店 → 深雪灌鞋 → 暖车化水湿袜/内层 + 鞋帮结冰',
-        cause: '雪套留在房内 + 裤脚靴帮缝隙未封口 + 带干雪进暖车融化再遇冷结冰',
-        fix: '雪套常驻 38L 前网兜；SH500 裤脚罩靴帮外并挂金属防雪钩 → 雪套罩最外侧；上暖车前务必拍净鞋帮裤脚干雪！'
+        stage: '阿尔山+沈阳 (12/03–09)',
+        issue: '大雪停班车 / 海拉尔冬停 / 白狼峰凑车难 / 圣诞软卧秒灰',
+        cause: '冬季东北公路极脆弱，哈尔滨→漠河仅 1 节软卧（36 铺）且 12/18 起直飞破千',
+        fix: '跨城 100% 铁路/航班；已抄底锁下 12/16 南航 CZ6267 直飞漠河（¥550 含 20KG），挂 12/19 软卧候补并盯 12/11–12 13:55 免费退票潮，漠河提前约 4 人正规拼车。'
       },
       {
-        issue: '单条 SH500 污渍不好洗 + 次日小腿酸痛 + 17 PM 长焦黑点',
-        cause: '只有一条外穿裤；一日刷双天池台阶 + 深雪拔腿离心负荷过载；镜头模组进灰',
-        fix: '12/08 沈阳一天全解决：Apple 沈阳万象城直营店免费检换模组 + 迪卡侬补第 2 条软壳裤 + 洗烘 SH500；后程绝不背靠背排 700m+ 硬山（千山与凤凰山中间强制插温泉休整日）！'
+        stage: '阿尔山+沈阳 (12/03–09)',
+        issue: '雪镜内框镜起雾 / 忘带雪套灌雪结冰 / 城市穿衣过热冻手',
+        cause: '单层冰冷框镜闷雪镜气囊；雪套放酒店；网面鞋与美利奴打底叠穿不适配暖气房',
+        fix: '80% 晴天戴近视镜+京造 JZ0857 套镜，20% 狂风涂 FIT MOMENT 防雾湿巾+OTG 雪镜；雪套常驻前网兜；城市模式=MUJI 华夫格+波司登+单穿风盾 C26/SH500+Merrell 靴+露得清护手霜。'
       }
     ];
 
     const REFERENCE_CARDS = [
       {
-        title: '🕶️ 近视党极寒护眼分工卡（零起雾方案）',
-        badge: '核心升级',
+        title: '🩺 沈阳伤痛急救与红旗医学底线（12/11–12/12）',
+        badge: '首要优先',
         rows: [
-          ['80% 晴天/爬坡', '近视框镜 + 京东京造全包偏光近视套镜（UV400 / 99% 偏光）+ #38 魔术头巾拉至鼻尖下'],
-          ['20% 狂风/暴雪', '近视框镜（温暖室内双面涂防雾凝胶/湿巾）+ #07 COPOZZ 雪镜 + 面罩压海绵外侧绝不塞入'],
-          ['绝对禁忌', '❌ 不在 -35℃ 首次尝试隐形眼镜；❌ 不在 -30℃ 室外暴力折合塑料套镜铰链；❌ 不干擦雪镜内片']
+          ['肩后硬痛 + 侧平举关节痛', '后三角肌/冈下肌痉挛 + 肩袖急性劳损。禁反复试侧平举、禁背任何包、禁盲人大力按揉或掰脖子！外用氟比洛芬凝胶贴膏/扶他林消炎止痛，肩后硬块温热敷（与药膏错开时间）。'],
+          ['大腿/大腿根/膝周酸痛', '千山陡阶离心过载 DOMS（24–48h 达峰，明下午起明显消退）。绝对零楼梯、平躺垫高双腿、补够水+电解质+高蛋白；膝盖微热发胀用凉敷，不热不肿后明天再去沈阳洗浴温和泡汤。'],
+          ['⚠️ 就医红旗', '若休息 48h 后仍出现：肩膀静止夜间痛醒/完全抬不起手，或膝盖明显红肿积液/卡顿打软腿，立即赴沈阳三甲（医大一院/盛京医院运动医学科）检查。']
         ],
-        rule: '全包偏光套镜的滤雪面眩光能力甚至优于白框银片（VLT ~17%），还能彻底解放你的双手不用再拆磁吸镜片！'
+        rule: '已果断砍掉凤凰山与五女山，换来 6 天无陡台阶超长恢复窗，稳稳保住价值上万的后半程精华！'
       },
       {
-        title: '🌲 林海爬坡 / 动态行进穿衣',
-        badge: '-10°C ~ -25°C',
+        title: '🍫 极寒 -35°C 不冻硬路餐配方（80kg 健身党）',
+        badge: '不崩牙',
         rows: [
-          ['上身', '美利奴打底 (#21/#01) + 黑冰 F1106KH (#03) 单穿（无大风）或 摇粒绒 (#24) + 硬壳 (#25) 全开腋下拉链'],
-          ['下身', '美利奴打底裤 (#22/#02) + 软壳裤 (#23 或沈阳新购备裤，裤脚罩靴外钩鞋带) + #11 雪套'],
-          ['手足', '挪客美利奴内层手套 (#04) + 单双拓路者厚羊毛袜 (#09) + 19 齿冰爪 (#10 冰阶必穿)']
+          ['零水快碳主力', '独立小块沙琪玛（蛋黄/黑糖，-35℃ 仍酥软）+ 夹心威化饼干 / 酥性曲奇（配 FFX-901 滚水绝配）'],
+          ['高脂+高蛋白', '每日坚果小袋（撕角直接倒嘴里，越冷越脆）+ 低水分独立片装猪肉脯 / 软牛肉粒（避开湿鸡胸/卤蛋/火腿肠！）'],
+          ['内袋急救+热饮', '士力架 / 黑巧 / 挤挤装便携花生酱必须揣贴身抓绒内袋防冻成砖；FFX-901 冲独立条装电解质粉防肌酸抽筋（严禁冲蛋白粉）。']
         ],
-        rule: '严禁把黑冰闷在硬壳里爬坡！保持起步微冷、鼻吸匀速、踩实主雪径，绝不暴汗。'
+        rule: '普通软面包、卤蛋、鲜果在 -20℃ 会冻成铁球，全部拉黑！'
       },
       {
-        title: '🌅 观景停顿 & -38°C 极北定点拍摄',
-        badge: '-25°C ~ -40°C',
+        title: '🧥 双模穿衣速查（极寒山地 vs 东北城市）',
+        badge: '实测验证',
         rows: [
-          ['短停 10–20m', '原装不脱，停步第 1 分钟立刻从包顶拽出 #31 波司登过膝鹅绒服外披 + 喝 2 口 FFX-901 滚水'],
-          ['长蹲 >30m', '免脱靴 60 秒全开侧拉链套穿 #32 拓路者鹅绒裤（穿冰爪移步时务必雪套外护或底拉链留 5cm 防钢齿刮破）'],
-          ['摄影护手', '迪卡侬羽绒闷子 (#05) 套防丢腕绳，调参数按快门脱闷子仅戴羊毛内手套；严禁光手碰金属栏杆/脚架']
+          ['🏔️ 极寒山地 (-15~-38℃)', '上身：美利奴 + 摇粒绒 #24 + 硬壳 #25（爬坡全开腋下拉链，严禁黑冰闷硬壳内）→ 停步 15 秒外披 #31 波司登；下身：美利奴打底裤 + 风盾 C26/SH500（裤脚罩靴外挂钩）+ #11 雪套（长静止 60 秒套 #32 鹅绒裤）。'],
+          ['🏙️ 东北城市 (-5~-15℃)', 'MUJI 华夫格单穿 + #31 波司登（进馆用内置双肩背带背身上）+ 单穿风盾 C26 或 SH500（不穿打底裤！）+ #08 Merrell 靴 + 露得清挪威配方护手霜 + 大衣兜揣不撕胶暖贴捂手。'],
+          ['🕶️ 护眼分工', '80% 晴天：近视镜 + 京造 JZ0857 全包偏光套镜；20% 狂风：室内给框镜涂 FIT MOMENT 防雾湿巾 + 新 OTG 防雾雪镜（装软袋放顶包，绝不外挂）。']
         ],
-        rule: '极寒雪景拍冰川白羽绒服加 +0.7~+1.0 EV 曝光补偿防发灰；长焦大片优先 A6000 + 70-350G。'
+        rule: '去 -25℃ 冰雪大世界按城市模式出门，往包里塞压缩后的 #32 鹅绒裤，入园 60 秒外穿！'
       },
       {
-        title: '💪 80kg 体能保护 & 肌肉恢复速查',
-        badge: '防爆腿纪律',
+        title: '🧺 全装备 4 桶洗护红线（官方水洗标）',
+        badge: '防洗坏',
         rows: [
-          ['强度间隔', '千山 (+920m) 与 凤凰山 (+780m) 中间强制插 1 天温泉休整日；羊草山 (+740m) 后接车程休整'],
-          ['每晚排酸', '温水冲淋/泡脚 15 分钟 + 靠墙弓步拉伸小腿（直膝腓肠肌 + 屈膝比目鱼肌各 30s×3 组）'],
-          ['饮食补水', '东北烤肉/铁锅炖/手把肉/牛肉干轻松吃够蛋白；若持续服一水肌酸，极寒干燥每天必额外补水 500–800 mL 防抽筋']
+          ['桶 1 · 机洗+低温烘', '#23 SH500 裤、伯希和风盾 C26（核洗标）、#24 摇粒绒、MUJI 华夫格：拉紧拉链 ≤30℃ 常规洗，≤60℃ 低温烘，禁柔顺剂/漂白。'],
+          ['桶 2 · 温和洗·禁烘干', '美利奴打底 #21/#22/#01/#02、#09 羊毛袜×4、#03 黑冰、#20 护耳帽、#06/#38 头巾：≤30℃ 中性/羊毛洗液，绝对禁烘干（缩水 1–2 码！），毛巾卷压吸水阴干。'],
+          ['桶 3/4 · 手洗或禁水洗', '#04 挪客手套仅轻手洗防硅胶脱胶；#05 羽绒闷子、#08 雪地靴（塞纸阴干禁烤）、#31 波司登、#32 鹅绒裤、#11 雪套、#12 背包均严禁机洗烘烤，局部温湿布擦拭。']
         ],
-        rule: '严禁用 FFX-901 摇蛋白粉留腥味；陡下坡路段（千山/凤凰山/龙江第一湾 998 冰阶）把购杖附赠的护膝戴上！'
+        rule: '#25 硬壳若需洗护恢复防泼水，仅可 30℃ 常规洗后 ≤60℃ 低温滚烘 10 min 热激活，或洗后补喷 DWR 喷雾。'
       }
     ];
 
@@ -1064,13 +1513,12 @@
       const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
       if (saved && typeof saved === 'object') {
         state.checked = saved.checked && typeof saved.checked === 'object' ? saved.checked : { ...DEFAULT_CHECKED };
-        if (saved.tab && ['route', 'supply', 'daily', 'pack', 'review'].includes(saved.tab)) {
+        if (saved.tab && ['route', 'guide', 'supply', 'daily', 'pack', 'review'].includes(saved.tab)) {
           state.tab = saved.tab;
         }
       }
     } catch (e) {}
 
-    // Theme handling
     function applyTheme(t) {
       if (t === 'dark' || t === 'light') {
         document.documentElement.setAttribute('data-theme', t);
@@ -1104,7 +1552,7 @@
       el.textContent = msg;
       el.classList.add('show');
       clearTimeout(window.__toastTimer);
-      window.__toastTimer = setTimeout(() => el.classList.remove('show'), 2100);
+      window.__toastTimer = setTimeout(() => el.classList.remove('show'), 2200);
     }
 
     function countTab(tabKey) {
@@ -1143,12 +1591,25 @@
       document.querySelectorAll('.filter-btn').forEach(btn => {
         btn.classList.toggle('active', btn.dataset.filter === state.filter);
       });
-      document.getElementById('controlsRow').style.display = state.tab === 'review' ? 'none' : 'flex';
+      const isChecklist = ['route', 'supply', 'daily', 'pack'].includes(state.tab);
+      document.getElementById('controlsRow').style.display = isChecklist ? 'flex' : 'none';
       document.getElementById('resetTabBtn').textContent = state.tab === 'daily' ? '重置今日SOP' : '重置本页';
     }
 
     function linkifyPhones(text) {
-      return text.replace(/(400-\d{3}-\d{4}|0\d{2,3}-\d{7,8})/g, '<a class="tel-link" href="tel:$1" onclick="event.stopPropagation()">$1</a>');
+      return text.replace(/(400-\d{3}-\d{4}|0\d{2,3}-\d{7,8}|1[3-9]\d-\d{4}-\d{4})/g, '<a class="tel-link" href="tel:$1" onclick="event.stopPropagation()">$1</a>');
+    }
+
+    function jumpToGuide(guideId) {
+      state.tab = 'guide';
+      save();
+      updateStats();
+      renderControls();
+      renderContent();
+      requestAnimationFrame(() => {
+        const el = document.getElementById(guideId);
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
     }
 
     function renderAlarmBanner() {
@@ -1156,33 +1617,112 @@
       box.className = 'surface alarm-banner';
       box.innerHTML = `
         <div class="alarm-head">
-          <h2 class="alarm-title">🔔 未来 48 小时 &amp; 关键抢票红线看板</h2>
-          <span class="pill info">逆时针满血版 · 12/07 更新</span>
+          <h2 class="alarm-title">🔔 沈阳当前（12/11–12/12）最紧要 3 条作战红线</h2>
+          <span class="pill ok">v3.0 单一路线定版 · 12/11 更新</span>
         </div>
         <div class="alarm-grid">
           <div class="alarm-item">
-            <div class="alarm-k urgent">明早 12/08 周二 · 沈阳修机</div>
-            <div class="alarm-v">10:15 Apple 沈阳万象城直营店</div>
-            <div class="alarm-s">电话确认 17 PM 后摄模组现货：<a class="tel-link" href="tel:400-617-1274">400-617-1274</a>（备选中街大悦城 <a class="tel-link" href="tel:400-617-1252">400-617-1252</a>）</div>
+            <div class="alarm-k urgent">今日 13:55 &amp; 明日 13:55 · 12306 退票潮</div>
+            <div class="alarm-v">紧盯 12/19 &amp; 12/20 V3040 软卧放票</div>
+            <div class="alarm-s">发车前 8 天免费退票截止点！设好 13:50 闹钟核查候补并手动刷两眼软卧/下铺。</div>
           </div>
           <div class="alarm-item">
-            <div class="alarm-k urgent">12/08 &amp; 12/11 · 12306 抢软卧</div>
-            <div class="alarm-v">明抢 12/22 K7039 · 11日抢 12/25 K7042</div>
-            <div class="alarm-s">提前在 12306 预填信息，开售秒抢哈尔滨↔漠河软卧 + 秒开双车次候补。</div>
+            <div class="alarm-k urgent">身体红线 · 肩袖发炎 + DOMS 峰值</div>
+            <div class="alarm-v">12/11–12 零暴走、零背重包、禁试侧平举</div>
+            <div class="alarm-s">美团买药送氟比洛芬贴/扶他林；膝盖微热凉敷、肩后热敷（与药膏错开）；全快递直发太原街酒店。</div>
           </div>
           <div class="alarm-item">
-            <div class="alarm-k info">48h 景区核验 · 绝不再扑空</div>
-            <div class="alarm-v">五女山 &amp; 拉法山提前电话确认</div>
-            <div class="alarm-s">12/10 致电五女山 <a class="tel-link" href="tel:024-48196666">024-48196666</a>（闭园即沈白高铁 1h53m 直抵长白山）。</div>
+            <div class="alarm-k ok">大交通已锁死 · 12/16 直飞漠河</div>
+            <div class="alarm-v">南航 CZ6267（14:05→16:00 · 含 20KG）</div>
+            <div class="alarm-s">13:25 截办值机、机上无餐；新 XL 冰爪与登山杖必托运，全锂电与新相机随身登机。</div>
           </div>
         </div>
       `;
       return box;
     }
 
+    function renderRoadbookTab(container) {
+      const navBox = document.createElement('section');
+      navBox.className = 'surface section';
+      navBox.innerHTML = `
+        <div class="sec-head">
+          <div style="min-width:0">
+            <h2 class="sec-title">📍 后续 ${ROADBOOK_GUIDES.length} 站唯一锁定路书（无分支 · 含 Apple Maps 官方导航）</h2>
+            <p class="sec-desc">点击下方站点直达详卡，iPhone 点击「Apple Maps 官方卡片」一键拉起导航与地址</p>
+          </div>
+          <span class="sec-count">${ROADBOOK_GUIDES.length} 站全收</span>
+        </div>
+        <div class="guide-jumps">
+          ${ROADBOOK_GUIDES.map(g => `<a class="guide-jump-pill" href="#${g.id}">${g.shortLabel}</a>`).join('')}
+        </div>
+      `;
+      container.appendChild(navBox);
+
+      ROADBOOK_GUIDES.forEach(g => {
+        const card = document.createElement('article');
+        card.id = g.id;
+        card.className = 'surface rb-card';
+        card.innerHTML = `
+          <div class="rb-header">
+            <div class="rb-top-tags">
+              <span class="code-tag">${g.day}</span>
+              <span class="pill info">${g.code}</span>
+            </div>
+            <h2 class="rb-title">${g.title}</h2>
+            <p class="rb-sub">${g.subtitle}</p>
+          </div>
+
+          <div class="rb-metrics">
+            ${g.metrics.map(([k, v]) => `<div class="rb-metric"><div class="rb-mk">${k}</div><div class="rb-mv">${v}</div></div>`).join('')}
+          </div>
+
+          <div class="rb-cutoff">${linkifyPhones(g.cutoff)}</div>
+
+          <div class="rb-grid">
+            <div class="rb-box">
+              <div class="rb-box-title">📋 开放规则、门票与安全红线</div>
+              <div>${linkifyPhones(g.rules)}</div>
+            </div>
+            <div class="rb-box">
+              <div class="rb-box-title">🧤 针对性装备与千山复盘执行</div>
+              <div>${linkifyPhones(g.gearTip)}</div>
+            </div>
+            <div class="rb-box">
+              <div class="rb-box-title">🚄 大小交通无缝衔接</div>
+              <div>${linkifyPhones(g.transit)}</div>
+            </div>
+            <div class="rb-box">
+              <div class="rb-box-title">🏨 住宿与地道回血餐饮</div>
+              <div>${linkifyPhones(g.foodStay)}</div>
+            </div>
+          </div>
+
+          <div>
+            <div class="rb-box-title" style="margin-bottom:6px">🧭 步进动线与参考时刻</div>
+            <div class="rb-steps">
+              ${g.steps.map(([t, d]) => `<div class="rb-step"><div class="rb-step-time">${t}</div><div class="rb-step-body">${d}</div></div>`).join('')}
+            </div>
+          </div>
+
+          <div>
+            <div class="rb-box-title" style="margin-bottom:6px"> 一键导航目的地卡片</div>
+            <div class="poi-row">
+              ${g.pois.map(p => `<a class="poi-btn" href="${p.url}" target="_blank" rel="noopener"><span> ${p.name}</span><span class="poi-sub">${p.sub} ↗</span></a>`).join('')}
+            </div>
+          </div>
+        `;
+        container.appendChild(card);
+      });
+    }
+
     function renderContent() {
       const container = document.getElementById('content');
       container.innerHTML = '';
+
+      if (state.tab === 'guide') {
+        renderRoadbookTab(container);
+        return;
+      }
 
       if (state.tab === 'review') {
         const pmSec = document.createElement('section');
@@ -1190,23 +1730,25 @@
         pmSec.innerHTML = `
           <div class="sec-head">
             <div style="min-width:0">
-              <h2 class="sec-title">📋 上海—乌兰浩特—阿尔山实战复盘对照表</h2>
-              <p class="sec-desc">把前 5 天交过的学费全部固化成后 20 天的防踩坑铁律</p>
+              <h2 class="sec-title">📋 阿尔山 + 沈阳 + 千山三战全量复盘对照表</h2>
+              <p class="sec-desc">把前 8 天交过的所有学费一次闭环，后半程 17 天零重演</p>
             </div>
-            <span class="sec-count">6 项闭环</span>
+            <span class="sec-count">6 大闭环</span>
           </div>
           <div class="table-wrap">
             <table>
               <thead>
                 <tr>
-                  <th style="width:27%">实战暴露问题</th>
-                  <th style="width:28%">根本原因</th>
-                  <th style="width:45%">已落地的根治方案</th>
+                  <th style="width:15%">阶段</th>
+                  <th style="width:24%">实战暴露问题</th>
+                  <th style="width:25%">根本原因</th>
+                  <th style="width:36%">已落地的永久根治方案</th>
                 </tr>
               </thead>
               <tbody>
                 ${POSTMORTEM_ROWS.map(r => `
                   <tr>
+                    <td><span class="code-tag">${r.stage}</span></td>
                     <td><strong>${r.issue}</strong></td>
                     <td>${r.cause}</td>
                     <td>${linkifyPhones(r.fix)}</td>
@@ -1294,7 +1836,12 @@
                 <span class="pill ${toneClass}">${it.tag}</span>
               </div>
               <p class="item-note ${checked ? 'checked' : ''}">${linkifyPhones(it.note)}</p>
-              ${it.meta ? `<div class="item-meta-line"><span>📌 ${linkifyPhones(it.meta)}</span></div>` : ''}
+              ${(it.meta || it.guideId) ? `
+                <div class="item-meta-line">
+                  ${it.meta ? `<span>📌 ${linkifyPhones(it.meta)}</span>` : ''}
+                  ${it.guideId ? `<button type="button" class="jump-guide-btn" data-guide="${it.guideId}">📍 查看本站路书 &amp; 导航 →</button>` : ''}
+                </div>
+              ` : ''}
             </div>
           `;
           row.querySelector('input').addEventListener('change', (e) => {
@@ -1303,6 +1850,14 @@
             updateStats();
             renderContent();
           });
+          const jBtn = row.querySelector('.jump-guide-btn');
+          if (jBtn) {
+            jBtn.addEventListener('click', (e) => {
+              e.preventDefault();
+              e.stopPropagation();
+              jumpToGuide(jBtn.dataset.guide);
+            });
+          }
           listEl.appendChild(row);
         });
 
@@ -1381,7 +1936,7 @@
         await navigator.clipboard.writeText(text);
         showToast(lines.length ? `已复制 ${lines.filter(l => l.startsWith('-')).length} 条待办` : '本页已全部完成！');
       } catch (e) {
-        showToast('当前浏览器限制剪贴板，可直接查看页面');
+        showToast('当前环境不支持自动复制，请长按选取');
       }
     });
 
